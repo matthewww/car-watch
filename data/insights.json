@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T12:21:21.121Z",
+ "generatedAt": "2026-11-29T07:23:28.961Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -76,7 +76,7 @@
    },
    "supply": {
     "newPerWeek": 0.7,
-    "gonePerWeek": 2
+    "gonePerWeek": 1.9
    }
   },
   "creta": {
@@ -91,8 +91,8 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 4.5,
-    "gonePerWeek": 5
+    "newPerWeek": 4.4,
+    "gonePerWeek": 4.9
    }
   },
   "hr-v": {
@@ -183,12 +183,12 @@
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 28,
+ "dataDays": 29,
  "validation": {
   "goneMedian": 2251.5,
-  "liveMedian": -1854,
+  "liveMedian": -1711,
   "goneN": 50,
   "liveN": 89,
-  "delta": 4106
+  "delta": 3963
  }
 }
