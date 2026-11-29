@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:23:28.961Z",
+ "generatedAt": "2026-11-29T15:15:13.695Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -13,8 +13,8 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 1.5,
-    "gonePerWeek": 1.5
+    "newPerWeek": 1.4,
+    "gonePerWeek": 1.4
    }
   },
   "corolla-cross": {
@@ -30,7 +30,7 @@
    },
    "supply": {
     "newPerWeek": 2.2,
-    "gonePerWeek": 2.7
+    "gonePerWeek": 2.6
    }
   },
   "haval-h6": {
@@ -66,7 +66,7 @@
   "seltos": {
    "daysOnMarket": {
     "median": 18.2,
-    "n": 8
+    "n": 9
    },
    "trend": {
     "first": 274990,
@@ -76,7 +76,7 @@
    },
    "supply": {
     "newPerWeek": 0.7,
-    "gonePerWeek": 1.9
+    "gonePerWeek": 2.2
    }
   },
   "creta": {
@@ -91,8 +91,8 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 4.4,
-    "gonePerWeek": 4.9
+    "newPerWeek": 4.3,
+    "gonePerWeek": 4.8
    }
   },
   "hr-v": {
@@ -185,10 +185,10 @@
  "dataStart": "2026-10-31T11:42:23.714Z",
  "dataDays": 29,
  "validation": {
-  "goneMedian": 2251.5,
-  "liveMedian": -1711,
-  "goneN": 50,
-  "liveN": 89,
-  "delta": 3963
+  "goneMedian": 1789,
+  "liveMedian": -1593.5,
+  "goneN": 51,
+  "liveN": 88,
+  "delta": 3383
  }
 }
