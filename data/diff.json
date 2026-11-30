@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:15:03.461Z",
- "total": 2,
+ "generatedAt": "2026-11-30T09:17:47.180Z",
+ "total": 1,
  "searches": {
   "duster": {
    "total": 0,
@@ -43,14 +43,12 @@
    "gone": []
   },
   "seltos": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28697026"
-   ]
+   "gone": []
   },
   "creta": {
    "total": 0,

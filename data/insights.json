@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T15:15:13.695Z",
+ "generatedAt": "2026-11-30T09:18:01.147Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -29,7 +29,7 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 2.2,
+    "newPerWeek": 2.1,
     "gonePerWeek": 2.6
    }
   },
@@ -76,7 +76,7 @@
    },
    "supply": {
     "newPerWeek": 0.7,
-    "gonePerWeek": 2.2
+    "gonePerWeek": 2.1
    }
   },
   "creta": {
@@ -91,8 +91,8 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 4.3,
-    "gonePerWeek": 4.8
+    "newPerWeek": 4.2,
+    "gonePerWeek": 4.7
    }
   },
   "hr-v": {
@@ -108,7 +108,7 @@
    },
    "trend": {
     "first": 274850,
-    "last": 269990,
+    "last": 269895,
     "pct": -1.8,
     "weeks": 5
    },
@@ -132,8 +132,8 @@
   "proton-x70": {
    "trend": {
     "first": 239900,
-    "last": 249950,
-    "pct": 4.2,
+    "last": 244970,
+    "pct": 2.1,
     "weeks": 5
    },
    "supply": {
@@ -183,12 +183,12 @@
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 29,
+ "dataDays": 30,
  "validation": {
   "goneMedian": 1789,
-  "liveMedian": -1593.5,
+  "liveMedian": -1353,
   "goneN": 51,
   "liveN": 88,
-  "delta": 3383
+  "delta": 3142
  }
 }
