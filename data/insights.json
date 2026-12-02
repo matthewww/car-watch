@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T03:59:17.908Z",
+ "generatedAt": "2026-12-02T13:34:30.321Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -30,7 +30,7 @@
    },
    "supply": {
     "newPerWeek": 2,
-    "gonePerWeek": 2.7
+    "gonePerWeek": 2.6
    }
   },
   "haval-h6": {
@@ -65,8 +65,8 @@
   },
   "seltos": {
    "daysOnMarket": {
-    "median": 18.2,
-    "n": 9
+    "median": 20,
+    "n": 10
    },
    "trend": {
     "first": 274990,
@@ -76,7 +76,7 @@
    },
    "supply": {
     "newPerWeek": 0.9,
-    "gonePerWeek": 2
+    "gonePerWeek": 2.2
    }
   },
   "creta": {
@@ -91,7 +91,7 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 4.2,
+    "newPerWeek": 4.1,
     "gonePerWeek": 4.6
    }
   },
@@ -171,8 +171,8 @@
   },
   "jimny": {
    "daysOnMarket": {
-    "median": 6.1,
-    "n": 3
+    "median": 10.6,
+    "n": 4
    },
    "trend": {
     "first": 289890,
@@ -182,17 +182,17 @@
    },
    "supply": {
     "newPerWeek": 1.3,
-    "gonePerWeek": 0.7
+    "gonePerWeek": 0.9
    }
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
  "dataDays": 32,
  "validation": {
-  "goneMedian": 1720.5,
-  "liveMedian": -748.5,
-  "goneN": 54,
-  "liveN": 98,
-  "delta": 2469
+  "goneMedian": 1652,
+  "liveMedian": -888,
+  "goneN": 55,
+  "liveN": 97,
+  "delta": 2540
  }
 }

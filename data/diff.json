@@ -1,35 +1,22 @@
 {
- "generatedAt": "2026-12-02T03:59:08.536Z",
- "total": 5,
+ "generatedAt": "2026-12-02T13:34:16.313Z",
+ "total": 4,
  "searches": {
   "duster": {
-   "total": 2,
-   "baseline": false,
-   "new": [],
-   "dropped": [
-    {
-     "id": "28728171",
-     "from": 234900,
-     "to": 229900
-    },
-    {
-     "id": "28745083",
-     "from": 279900,
-     "to": 274900
-    }
-   ],
-   "increased": [],
-   "gone": []
-  },
-  "corolla-cross": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28819615"
-   ]
+   "gone": []
+  },
+  "corolla-cross": {
+   "total": 0,
+   "baseline": false,
+   "new": [],
+   "dropped": [],
+   "increased": [],
+   "gone": []
   },
   "haval-h6": {
    "total": 0,
@@ -56,22 +43,22 @@
    "gone": []
   },
   "seltos": {
-   "total": 0,
-   "baseline": false,
-   "new": [],
-   "dropped": [],
-   "increased": [],
-   "gone": []
-  },
-  "creta": {
    "total": 1,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
    "gone": [
-    "28850793"
+    "28818644"
    ]
+  },
+  "creta": {
+   "total": 0,
+   "baseline": false,
+   "new": [],
+   "dropped": [],
+   "increased": [],
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -120,20 +107,28 @@
    "gone": []
   },
   "caddy": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
    "dropped": [],
-   "increased": [],
+   "increased": [
+    {
+     "id": "28858276",
+     "from": 239790,
+     "to": 269790
+    }
+   ],
    "gone": []
   },
   "jimny": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": []
+   "gone": [
+    "28840393"
+   ]
   }
  }
 }
