@@ -1,11 +1,13 @@
 {
- "generatedAt": "2026-12-02T13:34:16.313Z",
- "total": 4,
+ "generatedAt": "2026-12-03T13:39:15.594Z",
+ "total": 8,
  "searches": {
   "duster": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28547722"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -19,10 +21,18 @@
    "gone": []
   },
   "haval-h6": {
-   "total": 0,
+   "total": 2,
    "baseline": false,
-   "new": [],
-   "dropped": [],
+   "new": [
+    "28696040"
+   ],
+   "dropped": [
+    {
+     "id": "28731026",
+     "from": 289900,
+     "to": 279900
+    }
+   ],
    "increased": [],
    "gone": []
   },
@@ -47,16 +57,28 @@
    "baseline": false,
    "new": [],
    "dropped": [],
-   "increased": [],
-   "gone": [
-    "28818644"
-   ]
+   "increased": [
+    {
+     "id": "28564368",
+     "from": 199900,
+     "to": 238900
+    }
+   ],
+   "gone": []
   },
   "creta": {
-   "total": 0,
+   "total": 2,
    "baseline": false,
-   "new": [],
-   "dropped": [],
+   "new": [
+    "28850793"
+   ],
+   "dropped": [
+    {
+     "id": "28706374",
+     "from": 269900,
+     "to": 269000
+    }
+   ],
    "increased": [],
    "gone": []
   },
@@ -69,9 +91,11 @@
    "gone": []
   },
   "mg-zs": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28870631"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -107,28 +131,20 @@
    "gone": []
   },
   "caddy": {
-   "total": 1,
-   "baseline": false,
-   "new": [],
-   "dropped": [],
-   "increased": [
-    {
-     "id": "28858276",
-     "from": 239790,
-     "to": 269790
-    }
-   ],
-   "gone": []
-  },
-  "jimny": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28840393"
-   ]
+   "gone": []
+  },
+  "jimny": {
+   "total": 0,
+   "baseline": false,
+   "new": [],
+   "dropped": [],
+   "increased": [],
+   "gone": []
   }
  }
 }
