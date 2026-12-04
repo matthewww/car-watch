@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:39:36.689Z",
+ "generatedAt": "2026-12-04T17:32:44.144Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -8,13 +8,13 @@
    },
    "trend": {
     "first": 246500,
-    "last": 244900,
-    "pct": -0.6,
-    "weeks": 5
+    "last": 242445,
+    "pct": -1.6,
+    "weeks": 6
    },
    "supply": {
-    "newPerWeek": 1.3,
-    "gonePerWeek": 1.5
+    "newPerWeek": 1.2,
+    "gonePerWeek": 1.4
    }
   },
   "corolla-cross": {
@@ -26,19 +26,19 @@
     "first": 289990,
     "last": 294990,
     "pct": 1.7,
-    "weeks": 5
+    "weeks": 6
    },
    "supply": {
-    "newPerWeek": 1.9,
+    "newPerWeek": 2.2,
     "gonePerWeek": 2.5
    }
   },
   "haval-h6": {
    "trend": {
     "first": 293935,
-    "last": 289990,
-    "pct": -1.3,
-    "weeks": 5
+    "last": 284990,
+    "pct": -3,
+    "weeks": 6
    },
    "supply": {
     "newPerWeek": 0.8,
@@ -54,12 +54,12 @@
   "tiggo-7-pro": {
    "trend": {
     "first": 289990,
-    "last": 289990,
-    "pct": 0,
-    "weeks": 4
+    "last": 298500,
+    "pct": 2.9,
+    "weeks": 5
    },
    "supply": {
-    "newPerWeek": 1.3,
+    "newPerWeek": 1.2,
     "gonePerWeek": 0.4
    }
   },
@@ -70,34 +70,34 @@
    },
    "trend": {
     "first": 274990,
-    "last": 269800,
-    "pct": -1.9,
-    "weeks": 5
+    "last": 267350,
+    "pct": -2.8,
+    "weeks": 6
    },
    "supply": {
-    "newPerWeek": 0.8,
-    "gonePerWeek": 2.1
+    "newPerWeek": 1,
+    "gonePerWeek": 2
    }
   },
   "creta": {
    "daysOnMarket": {
-    "median": 5.2,
-    "n": 21
+    "median": 6.2,
+    "n": 22
    },
    "trend": {
     "first": 279990,
-    "last": 269990,
+    "last": 269945,
     "pct": -3.6,
-    "weeks": 5
+    "weeks": 6
    },
    "supply": {
-    "newPerWeek": 4.2,
-    "gonePerWeek": 4.4
+    "newPerWeek": 4.1,
+    "gonePerWeek": 4.5
    }
   },
   "hr-v": {
    "supply": {
-    "newPerWeek": 0,
+    "newPerWeek": 0.2,
     "gonePerWeek": 0
    }
   },
@@ -108,12 +108,12 @@
    },
    "trend": {
     "first": 274850,
-    "last": 269800,
-    "pct": -1.8,
-    "weeks": 5
+    "last": 259990,
+    "pct": -5.4,
+    "weeks": 6
    },
    "supply": {
-    "newPerWeek": 0.6,
+    "newPerWeek": 1.2,
     "gonePerWeek": 0.6
    }
   },
@@ -122,7 +122,7 @@
     "first": 249990,
     "last": 249950,
     "pct": 0,
-    "weeks": 5
+    "weeks": 6
    },
    "supply": {
     "newPerWeek": 0,
@@ -130,15 +130,19 @@
    }
   },
   "proton-x70": {
+   "daysOnMarket": {
+    "median": 21.7,
+    "n": 3
+   },
    "trend": {
     "first": 239900,
     "last": 239990,
     "pct": 0,
-    "weeks": 5
+    "weeks": 6
    },
    "supply": {
     "newPerWeek": 0.6,
-    "gonePerWeek": 0.4
+    "gonePerWeek": 0.6
    }
   },
   "x-trail": {
@@ -165,8 +169,8 @@
     "weeks": 2
    },
    "supply": {
-    "newPerWeek": 1.3,
-    "gonePerWeek": 1.1
+    "newPerWeek": 1.6,
+    "gonePerWeek": 1
    }
   },
   "jimny": {
@@ -178,21 +182,21 @@
     "first": 289890,
     "last": 295995,
     "pct": 2.1,
-    "weeks": 4
+    "weeks": 5
    },
    "supply": {
-    "newPerWeek": 1.3,
+    "newPerWeek": 1.2,
     "gonePerWeek": 0.8
    }
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 33,
+ "dataDays": 34,
  "validation": {
-  "goneMedian": 1652,
-  "liveMedian": -122,
-  "goneN": 55,
-  "liveN": 108,
-  "delta": 1774
+  "goneMedian": 1789,
+  "liveMedian": -1145,
+  "goneN": 57,
+  "liveN": 105,
+  "delta": 2934
  }
 }
