@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T17:32:44.144Z",
+ "generatedAt": "2026-12-05T05:49:00.102Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -24,16 +24,20 @@
    },
    "trend": {
     "first": 289990,
-    "last": 294990,
-    "pct": 1.7,
+    "last": 292494.5,
+    "pct": 0.9,
     "weeks": 6
    },
    "supply": {
     "newPerWeek": 2.2,
-    "gonePerWeek": 2.5
+    "gonePerWeek": 2.4
    }
   },
   "haval-h6": {
+   "daysOnMarket": {
+    "median": 23.9,
+    "n": 3
+   },
    "trend": {
     "first": 293935,
     "last": 284990,
@@ -42,7 +46,7 @@
    },
    "supply": {
     "newPerWeek": 0.8,
-    "gonePerWeek": 0.4
+    "gonePerWeek": 0.6
    }
   },
   "tiggo-5-pro": {
@@ -70,8 +74,8 @@
    },
    "trend": {
     "first": 274990,
-    "last": 267350,
-    "pct": -2.8,
+    "last": 269800,
+    "pct": -1.9,
     "weeks": 6
    },
    "supply": {
@@ -86,13 +90,13 @@
    },
    "trend": {
     "first": 279990,
-    "last": 269945,
+    "last": 269990,
     "pct": -3.6,
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 4.1,
-    "gonePerWeek": 4.5
+    "newPerWeek": 4,
+    "gonePerWeek": 4.4
    }
   },
   "hr-v": {
@@ -108,8 +112,8 @@
    },
    "trend": {
     "first": 274850,
-    "last": 259990,
-    "pct": -5.4,
+    "last": 264900,
+    "pct": -3.6,
     "weeks": 6
    },
    "supply": {
@@ -120,8 +124,8 @@
   "peugeot-2008": {
    "trend": {
     "first": 249990,
-    "last": 249950,
-    "pct": 0,
+    "last": 244950,
+    "pct": -2,
     "weeks": 6
    },
    "supply": {
@@ -164,9 +168,9 @@
    },
    "trend": {
     "first": 249900,
-    "last": 239790,
-    "pct": -4,
-    "weeks": 2
+    "last": 284970,
+    "pct": 14,
+    "weeks": 3
    },
    "supply": {
     "newPerWeek": 1.6,
@@ -191,12 +195,12 @@
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 34,
+ "dataDays": 35,
  "validation": {
-  "goneMedian": 1789,
-  "liveMedian": -1145,
-  "goneN": 57,
-  "liveN": 105,
-  "delta": 2934
+  "goneMedian": 1720.5,
+  "liveMedian": -1107,
+  "goneN": 58,
+  "liveN": 104,
+  "delta": 2828
  }
 }
