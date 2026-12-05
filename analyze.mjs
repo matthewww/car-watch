@@ -44,6 +44,12 @@ const CRITERIA = {
     "434 L boot, 2020+ gen2 only (all in-cap autos are 6AT); PureTech 1.2T wet-belt engine — service history is critical; strong cabin; resale knock; trading in a 2014 Duster 1.5 dCi 4x4",
   "proton-x70":
     "512-515 L boot qualifies; big C-SUV (4.53 m); 1.5T 7-speed wet-clutch DCT — check heat behaviour in traffic; Proton SA 5-yr warranty; launched late 2020 so 2021-22 units sit under R300k; CMH Proton group dealers for trade; trading in a 2014 Duster 1.5 dCi 4x4",
+  "crossland":
+    "STEP-DOWN from the Duster (4.21 m, sub-R250k): 410-520 L sliding-bench boot is bigger than the Duster's — luggage covered without a roofbox; 1.2T PureTech wet-belt engine — service proof is critical; 6AT; line discontinued but Stellantis SA dealer network is fine; only a handful exist in KZN so good ones move fast; long trips planned with roofbox/trailer; wants LOWEST-PRICED mechanically viable; trading in a 2014 Duster 1.5 dCi 4x4",
+  "tiggo-4-pro":
+    "STEP-DOWN from the Duster (4.28 m, sub-R250k): 380 L boot; 1.5 NA or 1.5T auto, well specced for the money; Chery SA long warranty helps resale risk; check trim level (Comfort base vs LiT up-spec) when comparing prices; long trips planned with roofbox/trailer; wants LOWEST-PRICED mechanically viable; trading in a 2014 Duster 1.5 dCi 4x4",
+  "proton-x50":
+    "STEP-DOWN-value play (same 4.33 m length as the Duster, sub-R250k): 330 L boot so roofbox/trailer needed for luggage; 1.5T ~130kW + 7-speed wet-clutch DCT, auto-only — check DCT heat/judder in traffic; big kit per Rand; Proton SA 5-yr warranty; CMH Proton group dealers for trade; wants LOWEST-PRICED mechanically viable; trading in a 2014 Duster 1.5 dCi 4x4",
 };
 
 async function askModel(prompt, maxTokens) {

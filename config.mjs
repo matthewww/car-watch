@@ -114,6 +114,35 @@ export const SEARCHES = [
     priceCap: 300000,
     pageCap: 8,
   },
+  // step-down cluster: smaller than the Duster — roofbox/trailer covers luggage,
+  // so boot >= ~330L is fine; budget sub-R250k, ideally ~R200k
+  {
+    key: "crossland",
+    make: "opel",
+    model: "crossland",
+    label: "Opel Crossland",
+    filters: "price=less-than-250000&year=more-than-2019&mileage=less-than-100000",
+    priceCap: 250000,
+    pageCap: 8,
+  },
+  {
+    key: "tiggo-4-pro",
+    make: "chery",
+    model: "tiggo-4-pro",
+    label: "Chery Tiggo 4 Pro",
+    filters: "price=less-than-250000&year=more-than-2019&mileage=less-than-100000",
+    priceCap: 250000,
+    pageCap: 8,
+  },
+  {
+    key: "proton-x50",
+    make: "proton",
+    model: "x50",
+    label: "Proton X50",
+    filters: "price=less-than-250000&year=more-than-2019&mileage=less-than-100000",
+    priceCap: 250000,
+    pageCap: 8,
+  },
   // landscape watches at the end
   {
     key: "caddy",
