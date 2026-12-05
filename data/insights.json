@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T11:04:53.381Z",
+ "generatedAt": "2026-12-05T11:30:33.945Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -19,8 +19,8 @@
   },
   "corolla-cross": {
    "daysOnMarket": {
-    "median": 15.9,
-    "n": 12
+    "median": 17.1,
+    "n": 13
    },
    "trend": {
     "first": 289990,
@@ -30,7 +30,7 @@
    },
    "supply": {
     "newPerWeek": 2.2,
-    "gonePerWeek": 2.4
+    "gonePerWeek": 2.6
    }
   },
   "haval-h6": {
@@ -215,10 +215,10 @@
  "dataStart": "2026-10-31T11:42:23.714Z",
  "dataDays": 35,
  "validation": {
-  "goneMedian": 1652,
-  "liveMedian": -95,
-  "goneN": 59,
-  "liveN": 129,
-  "delta": 1747
+  "goneMedian": 1720.5,
+  "liveMedian": -24,
+  "goneN": 60,
+  "liveN": 130,
+  "delta": 1745
  }
 }
