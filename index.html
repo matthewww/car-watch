@@ -3,33 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c0f14">
 <title>Car Watch — KZN</title>
 <style>
-  :root { --ink:#1a1d21; --mut:#6b7280; --line:#e5e7eb; --bg:#f6f7f8; --card:#fff;
-          --new:#2563eb; --drop:#059669; --up:#b45309; --gone:#9ca3af; }
+  :root { --ink:#e6e9f0; --mut:#8f98a8; --line:#232a38; --bg:#0c0f14; --card:#141925;
+          --new:#60a5fa; --drop:#34d399; --up:#fbbf24; --gone:#5b6472; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
+  ::selection { background:rgba(96,165,250,.35); }
+  body { margin:0; color:var(--ink);
+         background:radial-gradient(1100px 360px at 50% -120px, #1a2334 0%, var(--bg) 62%) fixed var(--bg);
          font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  header { position:sticky; top:0; z-index:9; background:var(--card); border-bottom:1px solid var(--line);
-           padding:10px 14px 8px; }
+  header { position:sticky; top:0; z-index:9; background:rgba(17,22,33,.86); backdrop-filter:blur(10px);
+           border-bottom:1px solid var(--line); padding:10px 14px 8px; }
   h1 { font-size:17px; margin:0; display:flex; justify-content:space-between; align-items:baseline; }
   h1 small { font-weight:400; color:var(--mut); font-size:12px; }
   #banner { display:none; margin-top:6px; font-size:13px; padding:6px 10px; border-radius:8px;
-            background:#eff6ff; color:var(--new); }
+            background:rgba(96,165,250,.12); border:1px solid rgba(96,165,250,.25); color:#93c5fd; }
   .controls { padding:8px 14px; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
   .chips { display:flex; gap:6px; overflow-x:auto; flex:1; scrollbar-width:none; }
-  .chip { border:1px solid var(--line); background:var(--card); border-radius:999px;
-          padding:5px 12px; font-size:13px; white-space:nowrap; cursor:pointer; }
-  .chip.on { background:var(--ink); color:#fff; border-color:var(--ink); }
-  select { border:1px solid var(--line); border-radius:8px; padding:5px 6px; font-size:13px; background:var(--card); }
+  .chip { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
+          padding:5px 12px; font-size:13px; white-space:nowrap; cursor:pointer; transition:border-color .15s, background .15s; }
+  .chip:hover { border-color:#3b4658; }
+  .chip.on { background:#e8ecf4; color:#0c0f14; border-color:transparent; font-weight:600; }
+  select { border:1px solid var(--line); border-radius:8px; padding:5px 6px; font-size:13px;
+           background:var(--card); color:var(--ink); }
   main { padding:0 14px 40px; }
-  details.group { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:10px 0; }
+  details.group { background:var(--card); border:1px solid var(--line); border-radius:14px; margin:10px 0; }
   details.group > summary { padding:10px 14px; font-weight:600; font-size:14px; cursor:pointer;
                             list-style:none; display:flex; justify-content:space-between; }
   details.group > summary::-webkit-details-marker { display:none; }
   details.group > summary::after { content:"▾"; color:var(--mut); }
   details.group[open] > summary::after { content:"▴"; }
-  .card { display:block; border-top:1px solid var(--line); padding:10px 14px; text-decoration:none; color:inherit; }
+  .card { display:block; border-top:1px solid var(--line); padding:10px 14px; text-decoration:none; color:inherit;
+          transition:background .12s; }
+  a.card:hover { background:#18202f; }
   .row1 { display:flex; justify-content:space-between; gap:8px; align-items:baseline; }
   .price { font-weight:700; font-size:17px; white-space:nowrap; }
   .title { font-size:14px; }
@@ -37,20 +45,20 @@
   .deal { font-size:12.5px; margin-top:3px; }
   .b { display:inline-block; font-size:11px; font-weight:600; border-radius:5px; padding:1px 6px;
        margin-right:4px; vertical-align:1px; }
-  .b.flag-great { background:#dcfce7; color:#15803d; }
-  .b.flag-fair  { background:#fef9c3; color:#a16207; }
-  .b.flag-high  { background:#fee2e2; color:#b91c1c; }
-  .b.under { background:#dcfce7; color:#15803d; }
-  .b.over  { background:#ffedd5; color:#c2410c; }
-  .b.new  { background:var(--new); color:#fff; }
-  .b.drop { background:var(--drop); color:#fff; }
-  .b.up   { background:#fef3c7; color:var(--up); }
+  .b.flag-great { background:rgba(52,211,153,.15); color:#6ee7b7; }
+  .b.flag-fair  { background:rgba(251,191,36,.15); color:#fcd34d; }
+  .b.flag-high  { background:rgba(248,113,113,.15); color:#fca5a5; }
+  .b.under { background:rgba(52,211,153,.15); color:#6ee7b7; }
+  .b.over  { background:rgba(251,146,60,.15); color:#fdba74; }
+  .b.new  { background:#3b82f6; color:#fff; }
+  .b.drop { background:#0ea371; color:#fff; }
+  .b.up   { background:rgba(251,191,36,.15); color:#fcd34d; }
   .gone { opacity:.45; }
   .gone .price { text-decoration:line-through; }
   .spark { flex-shrink:0; opacity:.9; }
   .cchip { display:inline-block; margin-left:6px; padding:0 6px; border-radius:999px;
            font-size:10.5px; line-height:15px; vertical-align:1px; white-space:nowrap;
-           border:1px solid rgba(0,0,0,.12); }
+           border:1px solid rgba(255,255,255,.22); }
   footer { text-align:center; color:var(--mut); font-size:12px; padding:12px; }
   .empty { color:var(--mut); font-size:13px; padding:20px; text-align:center; }
 </style>
@@ -103,7 +111,7 @@ const FILTERS = {
 
 function badges(l) {
   let b = l.src
-    ? `<span class="b" style="background:#e0e7ff;color:#3730a3">${l.src}</span>`
+    ? `<span class="b" style="background:rgba(129,140,248,.16);color:#a5b4fc">${l.src}</span>`
     : "";
   if (l.estUnder != null && Math.abs(l.estUnder) >= 3000)
     b += l.estUnder > 0
@@ -139,8 +147,8 @@ function colourChip(l) {
   const name = (l.colour ?? "").replace(/[^A-Za-z ]/g, "").trim();
   if (!name) return "";
   const key = Object.keys(COLOUR_HEX).find((k) => name.toLowerCase().includes(k));
-  const bg = key ? COLOUR_HEX[key] : "#e5e7eb";
-  const fg = DARK_HEX.has(bg) ? "#fff" : "#111827";
+  const bg = key ? COLOUR_HEX[key] : "#2b3444";
+  const fg = bg === "#2b3444" ? "#cbd5e1" : (DARK_HEX.has(bg) ? "#fff" : "#111827");
   return `<span class="cchip" title="Colour: ${name}" style="background:${bg};color:${fg}">${name}</span>`;
 }
 
