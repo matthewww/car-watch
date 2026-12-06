@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T11:30:33.945Z",
+ "generatedAt": "2026-12-06T08:35:28.070Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -29,8 +29,8 @@
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 2.2,
-    "gonePerWeek": 2.6
+    "newPerWeek": 2.1,
+    "gonePerWeek": 2.5
    }
   },
   "haval-h6": {
@@ -95,8 +95,8 @@
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 4,
-    "gonePerWeek": 4.4
+    "newPerWeek": 3.9,
+    "gonePerWeek": 4.3
    }
   },
   "hr-v": {
@@ -213,12 +213,12 @@
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 35,
+ "dataDays": 36,
  "validation": {
   "goneMedian": 1720.5,
-  "liveMedian": -24,
+  "liveMedian": -35.5,
   "goneN": 60,
   "liveN": 130,
-  "delta": 1745
+  "delta": 1756
  }
 }

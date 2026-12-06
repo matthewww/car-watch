@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-05T11:30:23.028Z",
- "total": 4,
+ "generatedAt": "2026-12-06T08:35:16.777Z",
+ "total": 1,
  "searches": {
   "duster": {
    "total": 0,
@@ -11,14 +11,12 @@
    "gone": []
   },
   "corolla-cross": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28776932"
-   ]
+   "gone": []
   },
   "haval-h6": {
    "total": 0,
@@ -115,12 +113,9 @@
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 2,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28631637",
-    "28786402"
-   ],
+   "new": [],
    "dropped": [],
    "increased": [],
    "gone": []
