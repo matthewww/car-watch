@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-07T03:55:25.169Z",
- "total": 2,
+ "generatedAt": "2026-12-07T11:10:33.417Z",
+ "total": 4,
  "searches": {
   "duster": {
    "total": 0,
@@ -113,13 +113,16 @@
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 1,
+   "total": 3,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28551441",
+    "28786402"
+   ],
    "dropped": [],
    "increased": [],
    "gone": [
-    "28551441"
+    "28631637"
    ]
   },
   "proton-x50": {

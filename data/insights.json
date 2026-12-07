@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:55:37.844Z",
+ "generatedAt": "2026-12-07T11:10:48.431Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -79,7 +79,7 @@
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 1,
+    "newPerWeek": 0.9,
     "gonePerWeek": 1.9
    }
   },
@@ -169,12 +169,12 @@
   },
   "tiggo-4-pro": {
    "daysOnMarket": {
-    "median": 1.2,
-    "n": 3
+    "median": 1.4,
+    "n": 4
    },
    "supply": {
     "newPerWeek": 0,
-    "gonePerWeek": 0.6
+    "gonePerWeek": 0.8
    }
   },
   "proton-x50": {
@@ -196,7 +196,7 @@
    },
    "supply": {
     "newPerWeek": 1.5,
-    "gonePerWeek": 1
+    "gonePerWeek": 0.9
    }
   },
   "jimny": {
@@ -219,10 +219,10 @@
  "dataStart": "2026-10-31T11:42:23.714Z",
  "dataDays": 37,
  "validation": {
-  "goneMedian": 1720.5,
-  "liveMedian": -35.5,
-  "goneN": 64,
-  "liveN": 128,
-  "delta": 1756
+  "goneMedian": 1789,
+  "liveMedian": -267,
+  "goneN": 65,
+  "liveN": 129,
+  "delta": 2056
  }
 }
