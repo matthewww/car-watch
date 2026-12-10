@@ -1,41 +1,34 @@
 {
- "generatedAt": "2026-12-10T11:33:12.254Z",
- "total": 19,
+ "generatedAt": "2026-12-10T18:39:16.245Z",
+ "total": 11,
  "searches": {
   "duster": {
    "total": 1,
    "baseline": false,
    "new": [
-    "28879343"
+    "28882905"
    ],
    "dropped": [],
    "increased": [],
    "gone": []
   },
   "corolla-cross": {
-   "total": 3,
-   "baseline": false,
-   "new": [
-    "28879978",
-    "28881618"
-   ],
-   "dropped": [
-    {
-     "id": "28691769",
-     "from": 299990,
-     "to": 294990
-    }
-   ],
-   "increased": [],
-   "gone": []
-  },
-  "haval-h6": {
    "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
    "gone": []
+  },
+  "haval-h6": {
+   "total": 1,
+   "baseline": false,
+   "new": [],
+   "dropped": [],
+   "increased": [],
+   "gone": [
+    "28731026"
+   ]
   },
   "tiggo-5-pro": {
    "total": 0,
@@ -46,73 +39,16 @@
    "gone": []
   },
   "tiggo-7-pro": {
-   "total": 2,
-   "baseline": false,
-   "new": [
-    "28881688",
-    "28351988"
-   ],
-   "dropped": [],
-   "increased": [],
-   "gone": []
-  },
-  "seltos": {
-   "total": 3,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28564368",
-     "from": 238900,
-     "to": 219900
-    },
-    {
-     "id": "28706134",
-     "from": 279990,
-     "to": 264990
-    },
-    {
-     "id": "28682700",
-     "from": 249900,
-     "to": 219900
-    }
-   ],
+   "dropped": [],
    "increased": [],
-   "gone": []
+   "gone": [
+    "28799551"
+   ]
   },
-  "creta": {
-   "total": 5,
-   "baseline": false,
-   "new": [
-    "28841634"
-   ],
-   "dropped": [
-    {
-     "id": "28749921",
-     "from": 299990,
-     "to": 279990
-    },
-    {
-     "id": "28320991",
-     "from": 269900,
-     "to": 260900
-    },
-    {
-     "id": "28246606",
-     "from": 269900,
-     "to": 230000
-    }
-   ],
-   "increased": [
-    {
-     "id": "28479041",
-     "from": 229990,
-     "to": 239990
-    }
-   ],
-   "gone": []
-  },
-  "hr-v": {
+  "seltos": {
    "total": 0,
    "baseline": false,
    "new": [],
@@ -120,19 +56,44 @@
    "increased": [],
    "gone": []
   },
+  "creta": {
+   "total": 4,
+   "baseline": false,
+   "new": [
+    "28378284",
+    "28823242"
+   ],
+   "dropped": [
+    {
+     "id": "28479041",
+     "from": 239990,
+     "to": 219990
+    }
+   ],
+   "increased": [],
+   "gone": [
+    "28829741"
+   ]
+  },
+  "hr-v": {
+   "total": 1,
+   "baseline": false,
+   "new": [],
+   "dropped": [],
+   "increased": [],
+   "gone": [
+    "28564553"
+   ]
+  },
   "mg-zs": {
    "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28872446",
-     "from": 264900,
-     "to": 254900
-    }
-   ],
+   "dropped": [],
    "increased": [],
-   "gone": []
+   "gone": [
+    "28870631"
+   ]
   },
   "peugeot-2008": {
    "total": 0,
@@ -157,11 +118,9 @@
    "gone": []
   },
   "x-trail": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28881174"
-   ],
+   "new": [],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -177,24 +136,18 @@
   "tiggo-4-pro": {
    "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28551441"
+   ],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28631637"
-   ]
+   "gone": []
   },
   "proton-x50": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "27922550",
-     "from": 229000,
-     "to": 224900
-    }
-   ],
+   "dropped": [],
    "increased": [],
    "gone": []
   },

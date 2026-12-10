@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:33:26.794Z",
+ "generatedAt": "2026-12-10T18:39:30.803Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -8,12 +8,12 @@
    },
    "trend": {
     "first": 246500,
-    "last": 242445,
-    "pct": -1.6,
-    "weeks": 6
+    "last": 239990,
+    "pct": -2.6,
+    "weeks": 7
    },
    "supply": {
-    "newPerWeek": 1.2,
+    "newPerWeek": 1.4,
     "gonePerWeek": 1.2
    }
   },
@@ -24,9 +24,9 @@
    },
    "trend": {
     "first": 289990,
-    "last": 289999,
+    "last": 289990,
     "pct": 0,
-    "weeks": 6
+    "weeks": 7
    },
    "supply": {
     "newPerWeek": 2.3,
@@ -35,18 +35,18 @@
   },
   "haval-h6": {
    "daysOnMarket": {
-    "median": 23.9,
-    "n": 3
+    "median": 25.3,
+    "n": 4
    },
    "trend": {
     "first": 293935,
-    "last": 279990,
-    "pct": -4.7,
-    "weeks": 6
+    "last": 279945,
+    "pct": -4.8,
+    "weeks": 7
    },
    "supply": {
     "newPerWeek": 0.9,
-    "gonePerWeek": 0.5
+    "gonePerWeek": 0.7
    }
   },
   "tiggo-5-pro": {
@@ -56,15 +56,19 @@
    }
   },
   "tiggo-7-pro": {
+   "daysOnMarket": {
+    "median": 13,
+    "n": 3
+   },
    "trend": {
     "first": 289990,
-    "last": 298500,
-    "pct": 2.9,
-    "weeks": 5
+    "last": 299200,
+    "pct": 3.2,
+    "weeks": 6
    },
    "supply": {
     "newPerWeek": 1.6,
-    "gonePerWeek": 0.4
+    "gonePerWeek": 0.5
    }
   },
   "seltos": {
@@ -74,51 +78,57 @@
    },
    "trend": {
     "first": 274990,
-    "last": 269800,
-    "pct": -1.9,
-    "weeks": 6
+    "last": 264990,
+    "pct": -3.6,
+    "weeks": 7
    },
    "supply": {
     "newPerWeek": 0.9,
-    "gonePerWeek": 1.8
+    "gonePerWeek": 1.7
    }
   },
   "creta": {
    "daysOnMarket": {
-    "median": 7.2,
-    "n": 23
+    "median": 8.2,
+    "n": 24
    },
    "trend": {
     "first": 279990,
-    "last": 269990,
-    "pct": -3.6,
-    "weeks": 6
+    "last": 274567.5,
+    "pct": -1.9,
+    "weeks": 7
    },
    "supply": {
-    "newPerWeek": 3.9,
-    "gonePerWeek": 4
+    "newPerWeek": 4.2,
+    "gonePerWeek": 4.2
    }
   },
   "hr-v": {
+   "trend": {
+    "first": 259900,
+    "last": 259900,
+    "pct": 0,
+    "weeks": 2
+   },
    "supply": {
     "newPerWeek": 0.2,
-    "gonePerWeek": 0
+    "gonePerWeek": 0.2
    }
   },
   "mg-zs": {
    "daysOnMarket": {
-    "median": 20.4,
-    "n": 4
+    "median": 18,
+    "n": 5
    },
    "trend": {
     "first": 274850,
-    "last": 264900,
-    "pct": -3.6,
-    "weeks": 6
+    "last": 259890,
+    "pct": -5.4,
+    "weeks": 7
    },
    "supply": {
-    "newPerWeek": 1.1,
-    "gonePerWeek": 0.7
+    "newPerWeek": 1,
+    "gonePerWeek": 0.9
    }
   },
   "peugeot-2008": {
@@ -126,11 +136,11 @@
     "first": 249990,
     "last": 239950,
     "pct": -4,
-    "weeks": 6
+    "weeks": 7
    },
    "supply": {
     "newPerWeek": 0,
-    "gonePerWeek": 0.4
+    "gonePerWeek": 0.3
    }
   },
   "proton-x70": {
@@ -140,9 +150,9 @@
    },
    "trend": {
     "first": 239900,
-    "last": 239990,
-    "pct": 0,
-    "weeks": 6
+    "last": 234990,
+    "pct": -2,
+    "weeks": 7
    },
    "supply": {
     "newPerWeek": 0.5,
@@ -152,16 +162,22 @@
   "x-trail": {
    "trend": {
     "first": 279990,
-    "last": 279990,
-    "pct": 0,
-    "weeks": 2
+    "last": 249990,
+    "pct": -10.7,
+    "weeks": 3
    },
    "supply": {
-    "newPerWeek": 0.4,
+    "newPerWeek": 0.3,
     "gonePerWeek": 0.2
    }
   },
   "crossland": {
+   "trend": {
+    "first": 219000,
+    "last": 219000,
+    "pct": 0,
+    "weeks": 2
+   },
    "supply": {
     "newPerWeek": 0,
     "gonePerWeek": 0
@@ -172,8 +188,14 @@
     "median": 3,
     "n": 9
    },
+   "trend": {
+    "first": 229950,
+    "last": 229950,
+    "pct": 0,
+    "weeks": 2
+   },
    "supply": {
-    "newPerWeek": 0.4,
+    "newPerWeek": 0.3,
     "gonePerWeek": 1.6
    },
    "drops": {
@@ -183,6 +205,12 @@
    }
   },
   "proton-x50": {
+   "trend": {
+    "first": 229000,
+    "last": 224900,
+    "pct": -1.8,
+    "weeks": 2
+   },
    "supply": {
     "newPerWeek": 0,
     "gonePerWeek": 0
@@ -197,11 +225,11 @@
     "first": 249900,
     "last": 299990,
     "pct": 20,
-    "weeks": 3
+    "weeks": 4
    },
    "supply": {
     "newPerWeek": 1.4,
-    "gonePerWeek": 1.1
+    "gonePerWeek": 1
    }
   },
   "jimny": {
@@ -211,9 +239,9 @@
    },
    "trend": {
     "first": 289890,
-    "last": 295995,
-    "pct": 2.1,
-    "weeks": 5
+    "last": 299990,
+    "pct": 3.5,
+    "weeks": 6
    },
    "supply": {
     "newPerWeek": 1.2,
@@ -225,9 +253,9 @@
  "dataDays": 40,
  "validation": {
   "goneMedian": 3169.5,
-  "liveMedian": -201,
-  "goneN": 72,
+  "liveMedian": 490,
+  "goneN": 76,
   "liveN": 133,
-  "delta": 3371
+  "delta": 2680
  }
 }
