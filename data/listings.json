@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-10T18:39:16.245Z",
+ "generatedAt": "2026-12-11T19:05:54.575Z",
  "searches": {
   "duster": {
    "label": "Renault Duster",
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/renault/duster?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 20
+    "kznTotal": 21
    },
    "listings": [
     {
@@ -27,11 +27,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Gold",
-     "estUnder": -5457
+     "estUnder": -7057
     },
     {
      "id": "28074226",
@@ -51,11 +51,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -35280
+     "estUnder": -36798
     },
     {
      "id": "28097930",
@@ -99,11 +99,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": -5014
+     "estUnder": -3994
     },
     {
      "id": "28466968",
@@ -123,11 +123,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-24T15:10:27.872Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 2724
+     "estUnder": 535
     },
     {
      "id": "28505612",
@@ -147,11 +147,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 6634
+     "estUnder": 3078
     },
     {
      "id": "28508505",
@@ -171,11 +171,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": 2870
+     "estUnder": 807
     },
     {
      "id": "28547722",
@@ -201,11 +201,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 18426
+     "estUnder": 15081
     },
     {
      "id": "28547722",
@@ -236,6 +236,26 @@
      "removedAt": "2026-12-01T18:58:47.563Z",
      "colour": "White",
      "estUnder": 14217
+    },
+    {
+     "id": "28644243",
+     "url": "https://www.autotrader.co.za/car-for-sale/renault/duster/techroad/28644243",
+     "price": 189000,
+     "year": 2020,
+     "variant": "1.5dCi TechRoad Auto",
+     "condition": "Used",
+     "km": 98700,
+     "transmission": "Automatic",
+     "fuel": "Diesel",
+     "priceFlag": "Great Price",
+     "group": "Other",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "Silver",
+     "estUnder": 24697
     },
     {
      "id": "28666537",
@@ -272,11 +292,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 27258
+     "estUnder": 24877
     },
     {
      "id": "28727695",
@@ -302,11 +322,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Burgundy",
-     "estUnder": 4107
+     "estUnder": -51
     },
     {
      "id": "28728171",
@@ -337,11 +357,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": 25600
+     "estUnder": 27273
     },
     {
      "id": "28729328",
@@ -390,11 +410,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 5286
+     "estUnder": 5191
     },
     {
      "id": "28742440",
@@ -414,11 +434,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -6075
+     "estUnder": -7542
     },
     {
      "id": "28745083",
@@ -449,11 +469,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -22293
+     "estUnder": -22111
     },
     {
      "id": "28764732",
@@ -473,11 +493,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 280
+     "estUnder": -893
     },
     {
      "id": "28774832",
@@ -531,11 +551,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -20374
+     "estUnder": -19556
     },
     {
      "id": "28822140",
@@ -566,11 +586,11 @@
       }
      ],
      "firstSeen": "2026-11-03T13:35:56.664Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -8787
+     "estUnder": -9450
     },
     {
      "id": "28834781",
@@ -590,11 +610,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 17350
+     "estUnder": 19894
     },
     {
      "id": "28839413",
@@ -614,11 +634,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": 14511
+     "estUnder": 13332
     },
     {
      "id": "28840706",
@@ -658,11 +678,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -12457
+     "estUnder": -14307
     },
     {
      "id": "28882905",
@@ -682,11 +702,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-10T18:39:16.245Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -9509
+     "estUnder": -13210
     }
    ]
   },
@@ -695,7 +715,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/toyota/corolla-cross?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 12
+    "kznTotal": 13
    },
    "listings": [
     {
@@ -716,11 +736,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Maroon",
-     "estUnder": 3058
+     "estUnder": 3231
     },
     {
      "id": "28433108",
@@ -762,11 +782,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -1536
+     "estUnder": 98
     },
     {
      "id": "28633563",
@@ -814,11 +834,11 @@
       }
      ],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -2767
+     "estUnder": -7968
     },
     {
      "id": "28737617",
@@ -843,11 +863,11 @@
       }
      ],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -3444
+     "estUnder": -1942
     },
     {
      "id": "28738734",
@@ -868,7 +888,7 @@
      "priceHistory": [],
      "firstSeen": "2026-10-31T17:35:59.886Z",
      "lastSeen": "2026-12-10T18:39:16.245Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
      "removedAt": null,
      "colour": "White",
      "estUnder": -6417
@@ -972,35 +992,40 @@
       }
      ],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 10773
+     "estUnder": 11622
     },
     {
      "id": "28777439",
      "url": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-cross/1.8/28777439",
-     "price": 279990,
+     "price": 269990,
      "year": 2024,
      "variant": "1.8 Xi",
      "condition": "Used",
      "km": 70085,
      "transmission": "Automatic",
      "fuel": "Petrol",
-     "priceFlag": "Great Price",
      "dealerRating": 3.8,
      "dealerReviews": 59,
      "dealer": "Premium Auto S.A",
      "area": "Morningside, Durban",
      "group": "Durban",
-     "priceHistory": [],
+     "priceHistory": [
+      {
+       "date": "2026-12-11T19:05:54.575Z",
+       "from": 279990,
+       "to": 269990
+      }
+     ],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 8856
+     "estUnder": 14319
     },
     {
      "id": "28788680",
@@ -1020,11 +1045,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 1793
+     "estUnder": 2653
     },
     {
      "id": "28796647",
@@ -1267,11 +1292,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-19T18:57:58.970Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": -4898
+     "estUnder": -4002
     },
     {
      "id": "28873785",
@@ -1311,11 +1336,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -5981
+     "estUnder": -5123
     },
     {
      "id": "28879978",
@@ -1335,11 +1360,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 3006
+     "estUnder": 3879
     },
     {
      "id": "28881618",
@@ -1359,11 +1384,59 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -2607
+     "estUnder": -1797
+    },
+    {
+     "id": "28883401",
+     "url": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-cross/xs/28883401",
+     "price": 299990,
+     "year": 2023,
+     "variant": "1.8 XS",
+     "condition": "Used",
+     "km": 67000,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "dealerRating": null,
+     "dealerReviews": null,
+     "dealer": "Hyundai Sherwood",
+     "area": "Sherwood, Durban",
+     "group": "Durban",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": -8469
+    },
+    {
+     "id": "28884874",
+     "url": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-cross/1.8/28884874",
+     "price": 289990,
+     "year": 2023,
+     "variant": "1.8 Xi",
+     "condition": "Used",
+     "km": 88000,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Fair Price",
+     "dealerRating": 3.9,
+     "dealerReviews": 35,
+     "dealer": "Just Cars",
+     "area": "New Town Centre, Umhlanga",
+     "group": "North Coast & Outer",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": -6658
     }
    ]
   },
@@ -1403,7 +1476,7 @@
       }
      ],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Brown"
@@ -1426,7 +1499,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -1455,7 +1528,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -1478,7 +1551,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Maroon"
@@ -1494,14 +1567,10 @@
      "transmission": "Automatic",
      "fuel": "Petrol",
      "priceFlag": "Great Price",
-     "dealerRating": 3.9,
-     "dealerReviews": 33,
-     "dealer": "Cars On Ridge",
-     "area": "Essenwood, Durban",
-     "group": "Durban",
+     "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -1523,7 +1592,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-03T13:39:15.594Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -1651,7 +1720,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -1669,7 +1738,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/chery/tiggo-7-pro?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 13
+    "kznTotal": 14
    },
    "listings": [
     {
@@ -1689,11 +1758,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -2365
+     "estUnder": -4135
     },
     {
      "id": "28598642",
@@ -1717,11 +1786,11 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -9390
+     "estUnder": -8939
     },
     {
      "id": "28735889",
@@ -1766,11 +1835,11 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -4024
+     "estUnder": -3694
     },
     {
      "id": "28753855",
@@ -1790,11 +1859,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -11796
+     "estUnder": -17495
     },
     {
      "id": "28771947",
@@ -1814,11 +1883,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -15554
+     "estUnder": -15236
     },
     {
      "id": "28777018",
@@ -1838,11 +1907,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -610
+     "estUnder": 1039
     },
     {
      "id": "28779782",
@@ -1866,16 +1935,16 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 862
+     "estUnder": 1273
     },
     {
      "id": "28798303",
      "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-7-pro/distinction/28798303",
-     "price": 279900,
+     "price": 269900,
      "year": 2024,
      "variant": "1.5T Distinction",
      "condition": "Used",
@@ -1893,14 +1962,19 @@
        "date": "2026-11-20T16:16:51.275Z",
        "from": 299900,
        "to": 279900
+      },
+      {
+       "date": "2026-12-11T19:05:54.575Z",
+       "from": 279900,
+       "to": 269900
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 10023
+     "estUnder": 14338
     },
     {
      "id": "28799551",
@@ -1944,11 +2018,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": 2522
+     "estUnder": -945
     },
     {
      "id": "28841984",
@@ -1968,11 +2042,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-27T13:53:16.076Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 2559
+     "estUnder": 1967
     },
     {
      "id": "28848820",
@@ -2015,11 +2089,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-01T18:58:47.563Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 3998
+     "estUnder": 3418
     },
     {
      "id": "28877375",
@@ -2038,11 +2112,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": 21042
+     "estUnder": 21332
     },
     {
      "id": "28881688",
@@ -2062,11 +2136,35 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 2559
+     "estUnder": 1967
+    },
+    {
+     "id": "28884709",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-7-pro/distinction/28884709",
+     "price": 279990,
+     "year": 2024,
+     "variant": "1.5T Distinction",
+     "condition": "Used",
+     "km": 30000,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "dealerRating": 3.2,
+     "dealerReviews": 28,
+     "dealer": "Alpine Volkswagen Pinetown",
+     "area": "Pinetown Central, Pinetown",
+     "group": "Hillcrest & Pinetown",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "Grey",
+     "estUnder": 4922
     }
    ]
   },
@@ -2075,7 +2173,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/kia/seltos?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 17
+    "kznTotal": 16
    },
    "listings": [
     {
@@ -2094,11 +2192,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": -4960
+     "estUnder": -5166
     },
     {
      "id": "28333220",
@@ -2117,11 +2215,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -17108
+     "estUnder": -20405
     },
     {
      "id": "28340222",
@@ -2143,11 +2241,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -7866
+     "estUnder": -7444
     },
     {
      "id": "28564368",
@@ -2179,11 +2277,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Maroon",
-     "estUnder": 10934
+     "estUnder": 11320
     },
     {
      "id": "28569428",
@@ -2203,11 +2301,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -10993
+     "estUnder": -7500
     },
     {
      "id": "28631175",
@@ -2280,11 +2378,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 32947
+     "estUnder": 32959
     },
     {
      "id": "28691583",
@@ -2331,11 +2429,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 803
+     "estUnder": 2442
     },
     {
      "id": "28697026",
@@ -2395,11 +2493,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 11415
+     "estUnder": 13073
     },
     {
      "id": "28731021",
@@ -2453,11 +2551,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 6781
+     "estUnder": 10922
     },
     {
      "id": "28742881",
@@ -2501,11 +2599,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -3282
+     "estUnder": -1899
     },
     {
      "id": "28791470",
@@ -2548,11 +2646,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -25516
+     "estUnder": -21163
     },
     {
      "id": "28799273",
@@ -2646,7 +2744,7 @@
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
      "lastSeen": "2026-12-10T18:39:16.245Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
      "removedAt": null,
      "colour": "Red",
      "estUnder": 31414
@@ -2669,11 +2767,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -6090
+     "estUnder": -4786
     },
     {
      "id": "28847611",
@@ -2693,11 +2791,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-19T18:57:58.970Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -10082
+     "estUnder": -6133
     },
     {
      "id": "28855486",
@@ -2715,11 +2813,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-24T15:10:27.872Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": 5516
+     "estUnder": 9901
     },
     {
      "id": "28864088",
@@ -2739,11 +2837,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 4299
+     "estUnder": 7812
     },
     {
      "id": "28872441",
@@ -2759,11 +2857,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -18319
+     "estUnder": -14042
     }
    ]
   },
@@ -2772,7 +2870,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/hyundai/creta?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 40
+    "kznTotal": 41
    },
    "listings": [
     {
@@ -2793,7 +2891,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-05T13:36:02.601Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -2817,7 +2915,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -2867,8 +2965,8 @@
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
      "lastSeen": "2026-12-10T11:33:12.254Z",
-     "lastMissing": "2026-12-10T18:39:16.245Z",
-     "removedAt": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
+     "removedAt": "2026-12-11T19:05:54.575Z",
      "colour": "White",
      "estUnder": -24464
     },
@@ -2897,7 +2995,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
@@ -2927,7 +3025,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
@@ -2951,7 +3049,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-10T18:39:16.245Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3033,7 +3131,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
@@ -3081,7 +3179,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3147,7 +3245,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -3224,7 +3322,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
@@ -3248,7 +3346,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3284,7 +3382,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
@@ -3331,7 +3429,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3377,7 +3475,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
@@ -3407,7 +3505,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3500,7 +3598,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3524,7 +3622,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
@@ -3571,7 +3669,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3647,7 +3745,7 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -3671,7 +3769,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-02T13:24:58.416Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -3691,7 +3789,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-10T18:39:16.245Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
@@ -3833,7 +3931,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -3857,7 +3955,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
@@ -3881,7 +3979,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-18T18:10:54.565Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -3953,7 +4051,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-23T13:36:55.051Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4025,7 +4123,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -4050,8 +4148,8 @@
      "priceHistory": [],
      "firstSeen": "2026-12-06T15:46:11.193Z",
      "lastSeen": "2026-12-10T11:33:12.254Z",
-     "lastMissing": "2026-12-10T18:39:16.245Z",
-     "removedAt": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
+     "removedAt": "2026-12-11T19:05:54.575Z",
      "colour": "White",
      "estUnder": 13155
     }
@@ -4112,7 +4210,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange"
@@ -4135,7 +4233,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -4160,11 +4258,7 @@
      "km": 23082,
      "transmission": "Automatic",
      "fuel": "Petrol",
-     "dealerRating": 2.9,
-     "dealerReviews": 10,
-     "dealer": "CMH Kempster Ford Durban",
-     "area": "Springfield, Durban",
-     "group": "North Coast & Outer",
+     "group": "Other",
      "priceHistory": [
       {
        "date": "2026-11-04T06:51:42.436Z",
@@ -4178,7 +4272,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
@@ -4195,11 +4289,7 @@
      "transmission": "Automatic",
      "fuel": "Petrol",
      "priceFlag": "Fair Price",
-     "dealerRating": 2.9,
-     "dealerReviews": 10,
-     "dealer": "CMH Kempster Ford Durban",
-     "area": "Springfield, Durban",
-     "group": "North Coast & Outer",
+     "group": "Other",
      "priceHistory": [
       {
        "date": "2026-11-04T06:51:42.436Z",
@@ -4208,7 +4298,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4262,7 +4352,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -4286,7 +4376,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4309,7 +4399,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4386,7 +4476,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4421,7 +4511,7 @@
       }
      ],
      "firstSeen": "2026-11-18T18:10:54.565Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4445,7 +4535,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4498,7 +4588,7 @@
       }
      ],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4546,7 +4636,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
@@ -4585,7 +4675,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -4613,7 +4703,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -4692,7 +4782,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -4747,11 +4837,7 @@
      "km": 76863,
      "transmission": "Automatic",
      "fuel": "Petrol",
-     "dealerRating": 2.9,
-     "dealerReviews": 10,
-     "dealer": "CMH Kempster Ford Durban",
-     "area": "Springfield, Durban",
-     "group": "North Coast & Outer",
+     "group": "Other",
      "priceHistory": [
       {
        "date": "2026-11-04T06:51:42.436Z",
@@ -4760,7 +4846,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -4784,7 +4870,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4916,10 +5002,15 @@
        "date": "2026-12-10T18:39:16.245Z",
        "from": 239900,
        "to": 239990
+      },
+      {
+       "date": "2026-12-11T19:05:54.575Z",
+       "from": 239900,
+       "to": 239990
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -5051,6 +5142,11 @@
        "date": "2026-12-10T18:39:16.245Z",
        "from": 239900,
        "to": 239990
+      },
+      {
+       "date": "2026-12-11T19:05:54.575Z",
+       "from": 239900,
+       "to": 239990
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
@@ -5089,7 +5185,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -5119,7 +5215,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5143,7 +5239,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-28T12:21:10.086Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5167,7 +5263,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5197,7 +5293,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5244,13 +5340,13 @@
      "fuel": "Petrol",
      "priceFlag": "Great Price",
      "dealerRating": 4.5,
-     "dealerReviews": 38,
+     "dealerReviews": 39,
      "dealer": "Peach Garage",
      "area": "Hilton Central, Hilton",
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -5273,7 +5369,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-24T15:10:27.872Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -5324,7 +5420,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange"
@@ -5353,7 +5449,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -5375,7 +5471,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red"
@@ -5397,7 +5493,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red"
@@ -5409,7 +5505,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/chery/tiggo-4-pro?price=less-than-250000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 34
+    "kznTotal": 35
    },
    "listings": [
     {
@@ -5427,8 +5523,8 @@
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
      "lastSeen": "2026-12-10T11:33:12.254Z",
-     "lastMissing": "2026-12-10T18:39:16.245Z",
-     "removedAt": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
+     "removedAt": "2026-12-11T19:05:54.575Z",
      "colour": "White",
      "estUnder": 8564
     },
@@ -5443,18 +5539,14 @@
      "transmission": "Automatic",
      "fuel": "Petrol",
      "priceFlag": "Fair Price",
-     "dealerRating": 3.4,
-     "dealerReviews": 34,
-     "dealer": "SMG Chery Umhlanga",
-     "area": "New Town Centre, Umhlanga",
-     "group": "North Coast & Outer",
+     "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -12441
+     "estUnder": -9501
     },
     {
      "id": "28551441",
@@ -5475,7 +5567,7 @@
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
      "lastSeen": "2026-12-10T18:39:16.245Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
      "removedAt": null,
      "colour": "Silver",
      "estUnder": -9416
@@ -5622,11 +5714,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 1849
+     "estUnder": 2441
     },
     {
      "id": "28691400",
@@ -5646,11 +5738,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 6332
+     "estUnder": 4423
     },
     {
      "id": "28696531",
@@ -5670,11 +5762,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -3180
+     "estUnder": -3450
     },
     {
      "id": "28707714",
@@ -5694,11 +5786,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -11787
+     "estUnder": -13823
     },
     {
      "id": "28725550",
@@ -5714,11 +5806,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": -2828
+     "estUnder": -1580
     },
     {
      "id": "28765956",
@@ -5738,11 +5830,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 10769
+     "estUnder": 6794
     },
     {
      "id": "28767468",
@@ -5762,11 +5854,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 490
+     "estUnder": -3912
     },
     {
      "id": "28769624",
@@ -5786,11 +5878,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 668
+     "estUnder": -2956
     },
     {
      "id": "28776648",
@@ -5810,11 +5902,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -8688
+     "estUnder": -11197
     },
     {
      "id": "28785778",
@@ -5834,11 +5926,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 10674
+     "estUnder": 7077
     },
     {
      "id": "28786402",
@@ -5929,11 +6021,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 712
+     "estUnder": -2717
     },
     {
      "id": "28829991",
@@ -5953,11 +6045,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 6907
+     "estUnder": 8186
     },
     {
      "id": "28833814",
@@ -5977,11 +6069,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 17253
+     "estUnder": 15284
     },
     {
      "id": "28835016",
@@ -6001,11 +6093,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -8317
+     "estUnder": -7832
     },
     {
      "id": "28837241",
@@ -6025,11 +6117,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 5629
+     "estUnder": 2622
     },
     {
      "id": "28838405",
@@ -6049,11 +6141,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": 7168
+     "estUnder": 8005
     },
     {
      "id": "28840033",
@@ -6073,11 +6165,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -13453
+     "estUnder": -13783
     },
     {
      "id": "28851743",
@@ -6120,11 +6212,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 12885
+     "estUnder": 14110
     },
     {
      "id": "28863313",
@@ -6144,11 +6236,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -14327
+     "estUnder": -17319
     },
     {
      "id": "28863779",
@@ -6168,11 +6260,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 7581
+     "estUnder": 11235
     },
     {
      "id": "28871119",
@@ -6192,11 +6284,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -8218
+     "estUnder": -8715
     },
     {
      "id": "28877057",
@@ -6217,7 +6309,7 @@
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
      "lastSeen": "2026-12-10T18:39:16.245Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-11T19:05:54.575Z",
      "removedAt": null,
      "colour": "Silver",
      "estUnder": 6763
@@ -6240,11 +6332,82 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -3303
+     "estUnder": -3351
+    },
+    {
+     "id": "28883545",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28883545",
+     "price": 209990,
+     "year": 2023,
+     "variant": "1.5T Elite Manual",
+     "condition": "Used",
+     "km": 68500,
+     "transmission": "Manual",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "dealerRating": 3.4,
+     "dealerReviews": 34,
+     "dealer": "SMG Chery Umhlanga",
+     "area": "New Town Centre, Umhlanga",
+     "group": "North Coast & Outer",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "Red",
+     "estUnder": 4176
+    },
+    {
+     "id": "28883556",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/lit/28883556",
+     "price": 209990,
+     "year": 2025,
+     "variant": "1.5 LiT Manual",
+     "condition": "Used",
+     "km": 33000,
+     "transmission": "Manual",
+     "fuel": "Petrol",
+     "dealerRating": 3.4,
+     "dealerReviews": 34,
+     "dealer": "SMG Chery Umhlanga",
+     "area": "New Town Centre, Umhlanga",
+     "group": "North Coast & Outer",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": 15380
+    },
+    {
+     "id": "28885329",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28885329",
+     "price": 245000,
+     "year": 2024,
+     "variant": "1.5T Elite Auto (CVT)",
+     "condition": "Used",
+     "km": 65000,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "dealerRating": 2.8,
+     "dealerReviews": 30,
+     "dealer": "Mercedes-Benz Empangeni",
+     "area": "Empangeni Rail, Empangeni",
+     "group": "North Coast & Outer",
+     "priceHistory": [],
+     "firstSeen": "2026-12-11T19:05:54.575Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": 120
     }
    ]
   },
@@ -6273,7 +6436,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6295,7 +6458,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6323,7 +6486,7 @@
       }
      ],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6346,7 +6509,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6368,7 +6531,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6391,7 +6554,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6399,22 +6562,28 @@
     {
      "id": "28825405",
      "url": "https://www.autotrader.co.za/car-for-sale/proton/x50/standard/28825405",
-     "price": 229990,
+     "price": 219990,
      "year": 2023,
      "variant": "1.5T Standard",
      "condition": "Used",
      "km": 64000,
      "transmission": "Automatic",
      "fuel": "Petrol",
-     "priceFlag": "Fair Price",
+     "priceFlag": "Great Price",
      "dealerRating": 3.8,
      "dealerReviews": 10,
      "dealer": "Hyundai Amanzimtoti",
      "area": "Amanzimtoti, Amanzimtoti",
      "group": "Other",
-     "priceHistory": [],
+     "priceHistory": [
+      {
+       "date": "2026-12-11T19:05:54.575Z",
+       "from": 229990,
+       "to": 219990
+      }
+     ],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6570,7 +6739,7 @@
       }
      ],
      "firstSeen": "2026-11-26T15:17:44.173Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -6592,7 +6761,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -6632,13 +6801,13 @@
      "fuel": "Petrol",
      "priceFlag": "Fair Price",
      "dealerRating": 4.4,
-     "dealerReviews": 80,
+     "dealerReviews": 81,
      "dealer": "Kloof Car Sales",
      "area": "Kloof, Kloof",
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -6667,7 +6836,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:00:59.610Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -6712,7 +6881,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Beige"
@@ -6803,7 +6972,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-26T15:17:44.173Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Green"
@@ -6845,7 +7014,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-01T18:58:47.563Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -6868,7 +7037,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-10T18:39:16.245Z",
+     "lastSeen": "2026-12-11T19:05:54.575Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"

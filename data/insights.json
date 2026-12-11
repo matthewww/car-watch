@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:39:30.803Z",
+ "generatedAt": "2026-12-11T19:06:08.187Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -13,7 +13,7 @@
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 1.4,
+    "newPerWeek": 1.5,
     "gonePerWeek": 1.2
    }
   },
@@ -29,8 +29,8 @@
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 2.3,
-    "gonePerWeek": 2.6
+    "newPerWeek": 2.5,
+    "gonePerWeek": 2.5
    }
   },
   "haval-h6": {
@@ -40,12 +40,12 @@
    },
    "trend": {
     "first": 293935,
-    "last": 279945,
-    "pct": -4.8,
+    "last": 279990,
+    "pct": -4.7,
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 0.9,
+    "newPerWeek": 0.8,
     "gonePerWeek": 0.7
    }
   },
@@ -62,12 +62,12 @@
    },
    "trend": {
     "first": 289990,
-    "last": 299200,
-    "pct": 3.2,
+    "last": 298500,
+    "pct": 2.9,
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 1.6,
+    "newPerWeek": 1.7,
     "gonePerWeek": 0.5
    }
   },
@@ -83,24 +83,24 @@
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 0.9,
+    "newPerWeek": 0.8,
     "gonePerWeek": 1.7
    }
   },
   "creta": {
    "daysOnMarket": {
     "median": 8.2,
-    "n": 24
+    "n": 26
    },
    "trend": {
     "first": 279990,
-    "last": 274567.5,
-    "pct": -1.9,
+    "last": 279140,
+    "pct": -0.3,
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 4.2,
-    "gonePerWeek": 4.2
+    "newPerWeek": 4.1,
+    "gonePerWeek": 4.4
    }
   },
   "hr-v": {
@@ -128,7 +128,7 @@
    },
    "supply": {
     "newPerWeek": 1,
-    "gonePerWeek": 0.9
+    "gonePerWeek": 0.8
    }
   },
   "peugeot-2008": {
@@ -185,8 +185,8 @@
   },
   "tiggo-4-pro": {
    "daysOnMarket": {
-    "median": 3,
-    "n": 9
+    "median": 3.3,
+    "n": 10
    },
    "trend": {
     "first": 229950,
@@ -195,8 +195,8 @@
     "weeks": 2
    },
    "supply": {
-    "newPerWeek": 0.3,
-    "gonePerWeek": 1.6
+    "newPerWeek": 0.8,
+    "gonePerWeek": 1.7
    },
    "drops": {
     "n": 5,
@@ -245,17 +245,17 @@
    },
    "supply": {
     "newPerWeek": 1.2,
-    "gonePerWeek": 0.9
+    "gonePerWeek": 0.8
    }
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 40,
+ "dataDays": 41,
  "validation": {
-  "goneMedian": 3169.5,
-  "liveMedian": 490,
-  "goneN": 76,
-  "liveN": 133,
-  "delta": 2680
+  "goneMedian": 3625,
+  "liveMedian": -267,
+  "goneN": 79,
+  "liveN": 137,
+  "delta": 3892
  }
 }
