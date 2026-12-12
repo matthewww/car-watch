@@ -1,31 +1,20 @@
 {
- "generatedAt": "2026-12-11T19:05:54.575Z",
- "total": 14,
+ "generatedAt": "2026-12-12T06:26:26.171Z",
+ "total": 3,
  "searches": {
   "duster": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28644243"
-   ],
+   "new": [],
    "dropped": [],
    "increased": [],
    "gone": []
   },
   "corolla-cross": {
-   "total": 3,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28884874",
-    "28883401"
-   ],
-   "dropped": [
-    {
-     "id": "28777439",
-     "from": 279990,
-     "to": 269990
-    }
-   ],
+   "new": [],
+   "dropped": [],
    "increased": [],
    "gone": []
   },
@@ -46,18 +35,10 @@
    "gone": []
   },
   "tiggo-7-pro": {
-   "total": 2,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28884709"
-   ],
-   "dropped": [
-    {
-     "id": "28798303",
-     "from": 279900,
-     "to": 269900
-    }
-   ],
+   "new": [],
+   "dropped": [],
    "increased": [],
    "gone": []
   },
@@ -70,15 +51,12 @@
    "gone": []
   },
   "creta": {
-   "total": 2,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28242355",
-    "28875284"
-   ]
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -89,10 +67,16 @@
    "gone": []
   },
   "mg-zs": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [],
+   "dropped": [
+    {
+     "id": "28846437",
+     "from": 249990,
+     "to": 228990
+    }
+   ],
    "increased": [],
    "gone": []
   },
@@ -135,30 +119,20 @@
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 4,
+   "total": 1,
    "baseline": false,
    "new": [
-    "28883556",
-    "28883545",
-    "28885329"
+    "28551441"
    ],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28479409"
-   ]
+   "gone": []
   },
   "proton-x50": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28825405",
-     "from": 229990,
-     "to": 219990
-    }
-   ],
+   "dropped": [],
    "increased": [],
    "gone": []
   },
