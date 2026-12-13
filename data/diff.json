@@ -1,19 +1,32 @@
 {
- "generatedAt": "2026-12-12T06:26:26.171Z",
- "total": 3,
+ "generatedAt": "2026-12-13T19:24:40.168Z",
+ "total": 6,
  "searches": {
   "duster": {
-   "total": 0,
+   "total": 2,
    "baseline": false,
    "new": [],
-   "dropped": [],
+   "dropped": [
+    {
+     "id": "28728171",
+     "from": 229900,
+     "to": 219900
+    },
+    {
+     "id": "28745083",
+     "from": 274900,
+     "to": 269900
+    }
+   ],
    "increased": [],
    "gone": []
   },
   "corolla-cross": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28886047"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -51,9 +64,11 @@
    "gone": []
   },
   "creta": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28242355"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -67,16 +82,10 @@
    "gone": []
   },
   "mg-zs": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28846437",
-     "from": 249990,
-     "to": 228990
-    }
-   ],
+   "dropped": [],
    "increased": [],
    "gone": []
   },
@@ -121,10 +130,14 @@
   "tiggo-4-pro": {
    "total": 1,
    "baseline": false,
-   "new": [
-    "28551441"
+   "new": [],
+   "dropped": [
+    {
+     "id": "28885329",
+     "from": 245000,
+     "to": 239000
+    }
    ],
-   "dropped": [],
    "increased": [],
    "gone": []
   },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:26:37.428Z",
+ "generatedAt": "2026-12-13T19:24:51.441Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -14,7 +14,7 @@
    },
    "supply": {
     "newPerWeek": 1.5,
-    "gonePerWeek": 1.2
+    "gonePerWeek": 1.1
    }
   },
   "corolla-cross": {
@@ -29,8 +29,8 @@
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 2.5,
-    "gonePerWeek": 2.7
+    "newPerWeek": 2.6,
+    "gonePerWeek": 2.6
    }
   },
   "haval-h6": {
@@ -46,7 +46,7 @@
    },
    "supply": {
     "newPerWeek": 0.8,
-    "gonePerWeek": 0.7
+    "gonePerWeek": 0.6
    }
   },
   "tiggo-5-pro": {
@@ -67,7 +67,7 @@
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 1.7,
+    "newPerWeek": 1.6,
     "gonePerWeek": 0.5
    }
   },
@@ -99,8 +99,8 @@
     "weeks": 7
    },
    "supply": {
-    "newPerWeek": 4,
-    "gonePerWeek": 4.4
+    "newPerWeek": 3.9,
+    "gonePerWeek": 4.2
    }
   },
   "hr-v": {
@@ -196,19 +196,19 @@
    },
    "supply": {
     "newPerWeek": 0.8,
-    "gonePerWeek": 2
+    "gonePerWeek": 1.9
    },
    "drops": {
     "n": 5,
     "medianPct": 0,
-    "sharePct": 0
+    "sharePct": 4
    }
   },
   "proton-x50": {
    "trend": {
     "first": 229000,
-    "last": 224900,
-    "pct": -1.8,
+    "last": 222445,
+    "pct": -2.9,
     "weeks": 2
    },
    "supply": {
@@ -244,18 +244,18 @@
     "weeks": 6
    },
    "supply": {
-    "newPerWeek": 1.2,
+    "newPerWeek": 1.1,
     "gonePerWeek": 0.8
    }
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 42,
+ "dataDays": 43,
  "validation": {
   "goneMedian": 3625,
-  "liveMedian": -159,
+  "liveMedian": 75,
   "goneN": 83,
-  "liveN": 134,
-  "delta": 3784
+  "liveN": 136,
+  "delta": 3550
  }
 }
