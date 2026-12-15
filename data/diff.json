@@ -1,28 +1,24 @@
 {
- "generatedAt": "2026-12-14T12:49:01.475Z",
+ "generatedAt": "2026-12-15T18:35:30.372Z",
  "total": 9,
  "searches": {
   "duster": {
    "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28889121"
+   ],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28694134"
-   ]
+   "gone": []
   },
   "corolla-cross": {
    "total": 1,
    "baseline": false,
-   "new": [],
-   "dropped": [
-    {
-     "id": "28517783",
-     "from": 299990,
-     "to": 289990
-    }
+   "new": [
+    "28888852"
    ],
+   "dropped": [],
    "increased": [],
    "gone": []
   },
@@ -51,24 +47,28 @@
    "gone": []
   },
   "seltos": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28883630"
-   ],
+   "new": [],
    "dropped": [],
    "increased": [],
    "gone": []
   },
   "creta": {
-   "total": 1,
+   "total": 2,
    "baseline": false,
-   "new": [],
-   "dropped": [],
+   "new": [
+    "28666888"
+   ],
+   "dropped": [
+    {
+     "id": "28666888",
+     "from": 279990,
+     "to": 249990
+    }
+   ],
    "increased": [],
-   "gone": [
-    "28680625"
-   ]
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -95,16 +95,10 @@
    "gone": []
   },
   "proton-x70": {
-   "total": 2,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28604114",
-     "from": 264990,
-     "to": 254990
-    }
-   ],
+   "dropped": [],
    "increased": [
     {
      "id": "28049099",
@@ -131,24 +125,15 @@
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 3,
+   "total": 2,
    "baseline": false,
-   "new": [],
-   "dropped": [
-    {
-     "id": "28885329",
-     "from": 239000,
-     "to": 235000
-    },
-    {
-     "id": "28871119",
-     "from": 249890,
-     "to": 239890
-    }
+   "new": [
+    "28889037"
    ],
+   "dropped": [],
    "increased": [],
    "gone": [
-    "28837241"
+    "28551441"
    ]
   },
   "proton-x50": {
@@ -160,17 +145,21 @@
    "gone": []
   },
   "caddy": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28889915"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
   },
   "jimny": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28888093"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
