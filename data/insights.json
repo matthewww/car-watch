@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T18:35:42.609Z",
+ "generatedAt": "2026-12-16T06:17:35.055Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -19,8 +19,8 @@
   },
   "corolla-cross": {
    "daysOnMarket": {
-    "median": 15.9,
-    "n": 16
+    "median": 17.1,
+    "n": 17
    },
    "trend": {
     "first": 289990,
@@ -30,7 +30,7 @@
    },
    "supply": {
     "newPerWeek": 2.6,
-    "gonePerWeek": 2.5
+    "gonePerWeek": 2.6
    }
   },
   "haval-h6": {
@@ -57,8 +57,8 @@
   },
   "tiggo-7-pro": {
    "daysOnMarket": {
-    "median": 13,
-    "n": 3
+    "median": 9.4,
+    "n": 4
    },
    "trend": {
     "first": 289990,
@@ -68,7 +68,7 @@
    },
    "supply": {
     "newPerWeek": 1.5,
-    "gonePerWeek": 0.5
+    "gonePerWeek": 0.6
    }
   },
   "seltos": {
@@ -89,8 +89,8 @@
   },
   "creta": {
    "daysOnMarket": {
-    "median": 9.1,
-    "n": 27
+    "median": 10.3,
+    "n": 28
    },
    "trend": {
     "first": 279990,
@@ -100,12 +100,12 @@
    },
    "supply": {
     "newPerWeek": 3.7,
-    "gonePerWeek": 4.2
+    "gonePerWeek": 4.3
    },
    "drops": {
-    "n": 4,
-    "medianPct": 9.1,
-    "sharePct": 31
+    "n": 5,
+    "medianPct": 10.3,
+    "sharePct": 32
    }
   },
   "hr-v": {
@@ -201,7 +201,7 @@
    },
    "supply": {
     "newPerWeek": 0.9,
-    "gonePerWeek": 2.2
+    "gonePerWeek": 2.1
    },
    "drops": {
     "n": 5,
@@ -255,12 +255,12 @@
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 45,
+ "dataDays": 46,
  "validation": {
-  "goneMedian": 4025,
+  "goneMedian": 3825,
   "liveMedian": 732,
-  "goneN": 87,
-  "liveN": 137,
-  "delta": 3293
+  "goneN": 90,
+  "liveN": 134,
+  "delta": 3093
  }
 }
