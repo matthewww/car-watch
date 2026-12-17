@@ -1,29 +1,39 @@
 {
- "generatedAt": "2026-12-16T06:17:23.472Z",
- "total": 6,
+ "generatedAt": "2026-12-17T14:13:09.985Z",
+ "total": 11,
  "searches": {
   "duster": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [],
+   "dropped": [
+    {
+     "id": "28879343",
+     "from": 221000,
+     "to": 209000
+    }
+   ],
    "increased": [],
    "gone": []
   },
   "corolla-cross": {
-   "total": 1,
+   "total": 2,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28892677"
+   ],
    "dropped": [],
    "increased": [],
    "gone": [
-    "28219351"
+    "28886047"
    ]
   },
   "haval-h6": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28892559"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -37,14 +47,12 @@
    "gone": []
   },
   "tiggo-7-pro": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28351988"
-   ]
+   "gone": []
   },
   "seltos": {
    "total": 0,
@@ -57,18 +65,18 @@
   "creta": {
    "total": 2,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28825400"
+   ],
    "dropped": [
     {
-     "id": "28666888",
+     "id": "28825400",
      "from": 279990,
-     "to": 249990
+     "to": 259990
     }
    ],
    "increased": [],
-   "gone": [
-    "28749043"
-   ]
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -79,12 +87,14 @@
    "gone": []
   },
   "mg-zs": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": []
+   "gone": [
+    "28260879"
+   ]
   },
   "peugeot-2008": {
    "total": 0,
@@ -125,9 +135,13 @@
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 0,
+   "total": 3,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28631637",
+    "28891332",
+    "28892162"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -149,16 +163,10 @@
    "gone": []
   },
   "jimny": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28888093",
-     "from": 229990,
-     "to": 219990
-    }
-   ],
+   "dropped": [],
    "increased": [],
    "gone": []
   }

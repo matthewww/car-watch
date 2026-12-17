@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:17:23.472Z",
+ "generatedAt": "2026-12-17T14:13:09.985Z",
  "searches": {
   "duster": {
    "label": "Renault Duster",
@@ -27,11 +27,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Gold",
-     "estUnder": -6926
+     "estUnder": -8486
     },
     {
      "id": "28074226",
@@ -51,11 +51,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -36407
+     "estUnder": -36131
     },
     {
      "id": "28097930",
@@ -99,11 +99,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": -12092
+     "estUnder": -12037
     },
     {
      "id": "28466968",
@@ -123,11 +123,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-24T15:10:27.872Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 2955
+     "estUnder": 2516
     },
     {
      "id": "28505612",
@@ -147,11 +147,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 2564
+     "estUnder": 436
     },
     {
      "id": "28508505",
@@ -171,11 +171,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": 10105
+     "estUnder": 11626
     },
     {
      "id": "28547722",
@@ -201,11 +201,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 18066
+     "estUnder": 16860
     },
     {
      "id": "28547722",
@@ -251,11 +251,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 29336
+     "estUnder": 28617
     },
     {
      "id": "28666537",
@@ -322,11 +322,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Burgundy",
-     "estUnder": 2503
+     "estUnder": 681
     },
     {
      "id": "28728171",
@@ -362,11 +362,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": 30166
+     "estUnder": 31001
     },
     {
      "id": "28729328",
@@ -415,11 +415,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 3328
+     "estUnder": 1687
     },
     {
      "id": "28742440",
@@ -439,11 +439,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -339
+     "estUnder": 565
     },
     {
      "id": "28745083",
@@ -479,11 +479,11 @@
       }
      ],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -19513
+     "estUnder": -19051
     },
     {
      "id": "28764732",
@@ -503,11 +503,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 4534
+     "estUnder": 5958
     },
     {
      "id": "28774832",
@@ -562,11 +562,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-10-31T11:42:23.714Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -19745
+     "estUnder": -18294
     },
     {
      "id": "28822140",
@@ -597,11 +597,11 @@
       }
      ],
      "firstSeen": "2026-11-03T13:35:56.664Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -8376
+     "estUnder": -9768
     },
     {
      "id": "28834781",
@@ -621,11 +621,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 12231
+     "estUnder": 9794
     },
     {
      "id": "28839413",
@@ -645,11 +645,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": 4492
+     "estUnder": 4547
     },
     {
      "id": "28840706",
@@ -678,7 +678,7 @@
     {
      "id": "28879343",
      "url": "https://www.autotrader.co.za/car-for-sale/renault/duster/techroad/28879343",
-     "price": 221000,
+     "price": 209000,
      "year": 2019,
      "variant": "1.5dCi TechRoad Auto",
      "condition": "Used",
@@ -687,13 +687,19 @@
      "fuel": "Diesel",
      "priceFlag": "Great Price",
      "group": "Other",
-     "priceHistory": [],
+     "priceHistory": [
+      {
+       "date": "2026-12-17T14:13:09.985Z",
+       "from": 221000,
+       "to": 209000
+      }
+     ],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -19881
+     "estUnder": -12100
     },
     {
      "id": "28882905",
@@ -713,11 +719,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-10T18:39:16.245Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -10868
+     "estUnder": -11068
     },
     {
      "id": "28889121",
@@ -737,11 +743,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-15T18:35:30.372Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 13691
+     "estUnder": 12476
     }
    ]
   },
@@ -822,11 +828,11 @@
       }
      ],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 5104
+     "estUnder": 7096
     },
     {
      "id": "28633563",
@@ -874,11 +880,11 @@
       }
      ],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -8216
+     "estUnder": -2644
     },
     {
      "id": "28737617",
@@ -903,11 +909,11 @@
       }
      ],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -1271
+     "estUnder": 7234
     },
     {
      "id": "28738734",
@@ -1032,11 +1038,11 @@
       }
      ],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 12881
+     "estUnder": 8147
     },
     {
      "id": "28777439",
@@ -1062,7 +1068,7 @@
      ],
      "firstSeen": "2026-10-31T17:35:59.886Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "White",
      "estUnder": 13083
@@ -1085,11 +1091,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T17:35:59.886Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 3427
+     "estUnder": -1865
     },
     {
      "id": "28796647",
@@ -1332,11 +1338,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-19T18:57:58.970Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": -4760
+     "estUnder": -11812
     },
     {
      "id": "28873785",
@@ -1376,11 +1382,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -4271
+     "estUnder": -9473
     },
     {
      "id": "28879978",
@@ -1400,11 +1406,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 4076
+     "estUnder": -1879
     },
     {
      "id": "28881618",
@@ -1420,11 +1426,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 1113
+     "estUnder": -1723
     },
     {
      "id": "28883401",
@@ -1443,11 +1449,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -9432
+     "estUnder": -2806
     },
     {
      "id": "28884874",
@@ -1467,11 +1473,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -5170
+     "estUnder": 2398
     },
     {
      "id": "28886047",
@@ -1492,8 +1498,8 @@
      "priceHistory": [],
      "firstSeen": "2026-12-13T19:24:40.168Z",
      "lastSeen": "2026-12-15T18:35:30.372Z",
-     "lastMissing": "2026-12-16T06:17:23.472Z",
-     "removedAt": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
+     "removedAt": "2026-12-17T14:13:09.985Z",
      "colour": "Blue",
      "estUnder": -5780
     },
@@ -1510,11 +1516,34 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-15T18:35:30.372Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -6717
+     "estUnder": -1854
+    },
+    {
+     "id": "28892677",
+     "url": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-cross/xs/28892677",
+     "price": 269990,
+     "year": 2021,
+     "variant": "1.8 XS",
+     "condition": "Used",
+     "km": 75325,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "dealerRating": 2.7,
+     "dealerReviews": 39,
+     "dealer": "Rj Cars",
+     "area": "Morningside, Durban",
+     "group": "Durban",
+     "priceHistory": [],
+     "firstSeen": "2026-12-17T14:13:09.985Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "Red",
+     "estUnder": 9056
     }
    ]
   },
@@ -1523,7 +1552,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/haval/h6?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 7
+    "kznTotal": 8
    },
    "listings": [
     {
@@ -1554,10 +1583,11 @@
       }
      ],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "Brown"
+     "colour": "Brown",
+     "estUnder": 12
     },
     {
      "id": "28502503",
@@ -1577,10 +1607,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "Grey"
+     "colour": "Grey",
+     "estUnder": -13886
     },
     {
      "id": "28522952",
@@ -1605,10 +1636,11 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "White"
+     "colour": "White",
+     "estUnder": 209
     },
     {
      "id": "28560950",
@@ -1628,10 +1660,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "Maroon"
+     "colour": "Maroon",
+     "estUnder": -10197
     },
     {
      "id": "28626123",
@@ -1647,10 +1680,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "White"
+     "colour": "White",
+     "estUnder": -7959
     },
     {
      "id": "28696040",
@@ -1669,10 +1703,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-03T13:39:15.594Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "White"
+     "colour": "White",
+     "estUnder": 7284
     },
     {
      "id": "28731026",
@@ -1796,10 +1831,35 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
-     "colour": "Grey"
+     "colour": "Grey",
+     "estUnder": 20700
+    },
+    {
+     "id": "28892559",
+     "url": "https://www.autotrader.co.za/car-for-sale/haval/h6/premium/28892559",
+     "price": 289990,
+     "year": 2022,
+     "variant": "2.0T Premium",
+     "condition": "Used",
+     "km": 76850,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Fair Price",
+     "dealerRating": 3.7,
+     "dealerReviews": 24,
+     "dealer": "GWM Haval Hillcrest",
+     "area": "Hillcrest Central, Hillcrest",
+     "group": "Hillcrest & Pinetown",
+     "priceHistory": [],
+     "firstSeen": "2026-12-17T14:13:09.985Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": 3824
     }
    ]
   },
@@ -1814,7 +1874,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/chery/tiggo-7-pro?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 13
+    "kznTotal": 12
    },
    "listings": [
     {
@@ -1862,11 +1922,11 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -9118
+     "estUnder": -9016
     },
     {
      "id": "28735889",
@@ -1911,7 +1971,7 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
@@ -1935,11 +1995,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -18090
+     "estUnder": -18051
     },
     {
      "id": "28771947",
@@ -1959,11 +2019,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -15609
+     "estUnder": -15619
     },
     {
      "id": "28777018",
@@ -1983,11 +2043,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 2147
+     "estUnder": 2227
     },
     {
      "id": "28779782",
@@ -2011,11 +2071,11 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 1038
+     "estUnder": 1107
     },
     {
      "id": "28798303",
@@ -2046,11 +2106,11 @@
       }
      ],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 13764
+     "estUnder": 13815
     },
     {
      "id": "28799551",
@@ -2094,11 +2154,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": 790
+     "estUnder": 645
     },
     {
      "id": "28841984",
@@ -2118,11 +2178,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-27T13:53:16.076Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 732
+     "estUnder": 988
     },
     {
      "id": "28848820",
@@ -2165,11 +2225,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-01T18:58:47.563Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 2200
+     "estUnder": 2466
     },
     {
      "id": "28877375",
@@ -2188,11 +2248,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": 20917
+     "estUnder": 20884
     },
     {
      "id": "28881688",
@@ -2213,7 +2273,7 @@
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "White",
      "estUnder": 732
@@ -2236,11 +2296,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 4357
+     "estUnder": 4413
     }
    ]
   },
@@ -2249,7 +2309,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/kia/seltos?price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 17
+    "kznTotal": 16
    },
    "listings": [
     {
@@ -2268,11 +2328,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": -5879
+     "estUnder": -6547
     },
     {
      "id": "28333220",
@@ -2291,11 +2351,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -19327
+     "estUnder": -20183
     },
     {
      "id": "28340222",
@@ -2318,7 +2378,7 @@
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "Black",
      "estUnder": -6433
@@ -2353,11 +2413,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Maroon",
-     "estUnder": 12337
+     "estUnder": 10099
     },
     {
      "id": "28569428",
@@ -2377,11 +2437,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -10111
+     "estUnder": -9324
     },
     {
      "id": "28631175",
@@ -2454,11 +2514,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 32208
+     "estUnder": 31994
     },
     {
      "id": "28691583",
@@ -2505,11 +2565,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 3236
+     "estUnder": 3606
     },
     {
      "id": "28697026",
@@ -2569,11 +2629,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 13864
+     "estUnder": 14274
     },
     {
      "id": "28731021",
@@ -2627,11 +2687,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 10031
+     "estUnder": 9363
     },
     {
      "id": "28742881",
@@ -2675,11 +2735,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -1059
+     "estUnder": -1224
     },
     {
      "id": "28791470",
@@ -2722,11 +2782,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -22092
+     "estUnder": -22318
     },
     {
      "id": "28799273",
@@ -2843,11 +2903,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -3932
+     "estUnder": -4260
     },
     {
      "id": "28847611",
@@ -2867,11 +2927,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-19T18:57:58.970Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -6990
+     "estUnder": -8057
     },
     {
      "id": "28855486",
@@ -2889,11 +2949,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-24T15:10:27.872Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": 8966
+     "estUnder": 8806
     },
     {
      "id": "28864088",
@@ -2913,11 +2973,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 7032
+     "estUnder": 5057
     },
     {
      "id": "28872441",
@@ -2933,11 +2993,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -14958
+     "estUnder": -15343
     },
     {
      "id": "28883630",
@@ -2957,11 +3017,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-14T12:49:01.475Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 3000
+     "estUnder": 3947
     }
    ]
   },
@@ -2991,11 +3051,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-05T13:36:02.601Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -14128
+     "estUnder": -12924
     },
     {
      "id": "28127836",
@@ -3015,11 +3075,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -23328
+     "estUnder": -22587
     },
     {
      "id": "28242355",
@@ -3064,11 +3124,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -15549
+     "estUnder": -16985
     },
     {
      "id": "28242355",
@@ -3144,11 +3204,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 42211
+     "estUnder": 40198
     },
     {
      "id": "28320991",
@@ -3174,11 +3234,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 7804
+     "estUnder": 8141
     },
     {
      "id": "28378284",
@@ -3198,11 +3258,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-10T18:39:16.245Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -26030
+     "estUnder": -29218
     },
     {
      "id": "28433155",
@@ -3280,11 +3340,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 45440
+     "estUnder": 47970
     },
     {
      "id": "28497118",
@@ -3328,11 +3388,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 8188
+     "estUnder": 8877
     },
     {
      "id": "28597538",
@@ -3394,11 +3454,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 11810
+     "estUnder": 11852
     },
     {
      "id": "28666888",
@@ -3430,7 +3490,7 @@
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "Silver",
      "estUnder": 25015
@@ -3541,11 +3601,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 4865
+     "estUnder": 4726
     },
     {
      "id": "28706374",
@@ -3577,11 +3637,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
-     "estUnder": 14254
+     "estUnder": 16168
     },
     {
      "id": "28717838",
@@ -3624,11 +3684,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -25265
+     "estUnder": -23239
     },
     {
      "id": "28730217",
@@ -3700,11 +3760,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -12327
+     "estUnder": -11293
     },
     {
      "id": "28754047",
@@ -3793,11 +3853,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -24482
+     "estUnder": -23276
     },
     {
      "id": "28770421",
@@ -3817,11 +3877,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": -12903
+     "estUnder": -11483
     },
     {
      "id": "28782717",
@@ -3864,11 +3924,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -7716
+     "estUnder": -7988
     },
     {
      "id": "28796898",
@@ -3940,11 +4000,11 @@
       }
      ],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 4814
+     "estUnder": 5515
     },
     {
      "id": "28816421",
@@ -3964,11 +4024,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-02T13:24:58.416Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 221
+     "estUnder": 4234
     },
     {
      "id": "28823242",
@@ -3984,11 +4044,41 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-10T18:39:16.245Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange",
-     "estUnder": -34623
+     "estUnder": -32054
+    },
+    {
+     "id": "28825400",
+     "url": "https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28825400",
+     "price": 259990,
+     "year": 2021,
+     "variant": "1.5D Executive",
+     "condition": "Used",
+     "km": 34000,
+     "transmission": "Automatic",
+     "fuel": "Diesel",
+     "priceFlag": "Great Price",
+     "dealerRating": 3.8,
+     "dealerReviews": 10,
+     "dealer": "Hyundai Amanzimtoti",
+     "area": "Amanzimtoti, Amanzimtoti",
+     "group": "Other",
+     "priceHistory": [
+      {
+       "date": "2026-12-17T14:13:09.985Z",
+       "from": 279990,
+       "to": 259990
+      }
+     ],
+     "firstSeen": "2026-11-05T13:36:02.601Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": 10440
     },
     {
      "id": "28825400",
@@ -4006,7 +4096,13 @@
      "dealer": "Hyundai Amanzimtoti",
      "area": "Amanzimtoti, Amanzimtoti",
      "group": "Other",
-     "priceHistory": [],
+     "priceHistory": [
+      {
+       "date": "2026-12-17T14:13:09.985Z",
+       "from": 279990,
+       "to": 259990
+      }
+     ],
      "firstSeen": "2026-11-05T13:36:02.601Z",
      "lastSeen": "2026-11-19T18:57:58.970Z",
      "lastMissing": "2026-11-22T12:24:49.955Z",
@@ -4126,11 +4222,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 11073
+     "estUnder": 9655
     },
     {
      "id": "28841634",
@@ -4150,11 +4246,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": -10944
+     "estUnder": -9501
     },
     {
      "id": "28846548",
@@ -4174,11 +4270,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-18T18:10:54.565Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 4131
+     "estUnder": 5230
     },
     {
      "id": "28850793",
@@ -4246,11 +4342,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-23T13:36:55.051Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 219
+     "estUnder": -1155
     },
     {
      "id": "28856943",
@@ -4318,11 +4414,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 27077
+     "estUnder": 28510
     },
     {
      "id": "28875284",
@@ -4405,7 +4501,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:24:11.801Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange"
@@ -4428,7 +4524,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -4468,8 +4564,8 @@
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
      "lastSeen": "2026-12-15T18:35:30.372Z",
-     "lastMissing": "2026-12-16T06:17:23.472Z",
-     "removedAt": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
+     "removedAt": "2026-12-17T14:13:09.985Z",
      "colour": "Blue",
      "estUnder": 23454
     },
@@ -4493,7 +4589,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4547,7 +4643,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -4571,7 +4667,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4594,7 +4690,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4671,7 +4767,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4710,7 +4806,7 @@
       }
      ],
      "firstSeen": "2026-11-18T18:10:54.565Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -4734,7 +4830,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4787,7 +4883,7 @@
       }
      ],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
@@ -4835,7 +4931,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Blue",
@@ -4874,7 +4970,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -4902,7 +4998,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -4981,7 +5077,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:19:45.199Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -5046,7 +5142,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -5070,7 +5166,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5237,10 +5333,15 @@
        "date": "2026-12-16T06:17:23.472Z",
        "from": 239900,
        "to": 239990
+      },
+      {
+       "date": "2026-12-17T14:13:09.985Z",
+       "from": 239900,
+       "to": 239990
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -5407,6 +5508,11 @@
        "date": "2026-12-16T06:17:23.472Z",
        "from": 239900,
        "to": 239990
+      },
+      {
+       "date": "2026-12-17T14:13:09.985Z",
+       "from": 239900,
+       "to": 239990
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
@@ -5445,7 +5551,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
@@ -5475,7 +5581,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5499,7 +5605,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-28T12:21:10.086Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5523,7 +5629,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5558,7 +5664,7 @@
       }
      ],
      "firstSeen": "2026-10-31T18:26:11.234Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
@@ -5611,7 +5717,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-11-05T19:12:36.940Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -5634,7 +5740,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-11-24T15:10:27.872Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -5685,7 +5791,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-10T11:33:12.254Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Orange"
@@ -5714,7 +5820,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -5736,7 +5842,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red"
@@ -5758,7 +5864,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red"
@@ -5770,7 +5876,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/chery/tiggo-4-pro?price=less-than-250000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 36
+    "kznTotal": 37
    },
    "listings": [
     {
@@ -5807,11 +5913,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -8236
+     "estUnder": -8091
     },
     {
      "id": "28551441",
@@ -5900,6 +6006,37 @@
      "removedAt": "2026-12-07T03:55:25.169Z",
      "colour": "Silver",
      "estUnder": -10390
+    },
+    {
+     "id": "28631637",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/urban/28631637",
+     "price": 209990,
+     "year": 2024,
+     "variant": "1.5 Urban",
+     "condition": "Used",
+     "km": 32000,
+     "transmission": "Manual",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "group": "Other",
+     "priceHistory": [
+      {
+       "date": "2026-12-06T15:47:50.037Z",
+       "from": 209990,
+       "to": 209900
+      },
+      {
+       "date": "2026-12-08T09:53:54.463Z",
+       "from": 209990,
+       "to": 209900
+      }
+     ],
+     "firstSeen": "2026-12-05T11:30:23.028Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "White",
+     "estUnder": 11010
     },
     {
      "id": "28631637",
@@ -6003,11 +6140,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 3297
+     "estUnder": 3031
     },
     {
      "id": "28691400",
@@ -6027,11 +6164,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 7429
+     "estUnder": 5542
     },
     {
      "id": "28696531",
@@ -6051,11 +6188,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -5211
+     "estUnder": -6303
     },
     {
      "id": "28707714",
@@ -6075,11 +6212,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -12179
+     "estUnder": -13580
     },
     {
      "id": "28725550",
@@ -6095,11 +6232,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": -1910
+     "estUnder": -2416
     },
     {
      "id": "28765956",
@@ -6119,11 +6256,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 7405
+     "estUnder": 5398
     },
     {
      "id": "28767468",
@@ -6143,11 +6280,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -4600
+     "estUnder": -5420
     },
     {
      "id": "28769624",
@@ -6167,11 +6304,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -2912
+     "estUnder": -3432
     },
     {
      "id": "28776648",
@@ -6191,11 +6328,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": -15518
+     "estUnder": -16796
     },
     {
      "id": "28785778",
@@ -6215,11 +6352,11 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 7147
+     "estUnder": 6638
     },
     {
      "id": "28786402",
@@ -6310,11 +6447,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -2489
+     "estUnder": -2934
     },
     {
      "id": "28829991",
@@ -6334,11 +6471,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 9243
+     "estUnder": 9919
     },
     {
      "id": "28833814",
@@ -6358,11 +6495,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": 13726
+     "estUnder": 12474
     },
     {
      "id": "28835016",
@@ -6382,11 +6519,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": -7974
+     "estUnder": -6928
     },
     {
      "id": "28837241",
@@ -6430,11 +6567,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": 7286
+     "estUnder": 6621
     },
     {
      "id": "28840033",
@@ -6454,11 +6591,11 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Black",
-     "estUnder": -14245
+     "estUnder": -14190
     },
     {
      "id": "28851743",
@@ -6502,7 +6639,7 @@
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "White",
      "estUnder": 12412
@@ -6525,11 +6662,11 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -17127
+     "estUnder": -16727
     },
     {
      "id": "28863779",
@@ -6549,11 +6686,11 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver",
-     "estUnder": 12277
+     "estUnder": 14050
     },
     {
      "id": "28871119",
@@ -6579,11 +6716,11 @@
       }
      ],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -1139
+     "estUnder": -1642
     },
     {
      "id": "28877057",
@@ -6628,7 +6765,7 @@
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "Grey",
      "estUnder": -3098
@@ -6651,11 +6788,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Red",
-     "estUnder": 2847
+     "estUnder": 47
     },
     {
      "id": "28883556",
@@ -6675,11 +6812,11 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 14218
+     "estUnder": 13204
     },
     {
      "id": "28885329",
@@ -6710,11 +6847,11 @@
       }
      ],
      "firstSeen": "2026-12-11T19:05:54.575Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White",
-     "estUnder": 6507
+     "estUnder": 6378
     },
     {
      "id": "28889037",
@@ -6728,17 +6865,65 @@
      "fuel": "Petrol",
      "priceFlag": "Great Price",
      "dealerRating": 4.7,
-     "dealerReviews": 63,
+     "dealerReviews": 64,
      "dealer": "Trade Marc",
      "area": "Ballito Commercial District, Ballito",
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-15T18:35:30.372Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey",
-     "estUnder": -7442
+     "estUnder": -7155
+    },
+    {
+     "id": "28891332",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/comfort/28891332",
+     "price": 219990,
+     "year": 2023,
+     "variant": "1.5 Comfort",
+     "condition": "Used",
+     "km": 66000,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "dealerRating": 4.2,
+     "dealerReviews": 55,
+     "dealer": "Audi Centre Pinetown",
+     "area": "Pinetown North Industria, Pinetown",
+     "group": "Hillcrest & Pinetown",
+     "priceHistory": [],
+     "firstSeen": "2026-12-17T14:13:09.985Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "Black",
+     "estUnder": -3371
+    },
+    {
+     "id": "28892162",
+     "url": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/lit/28892162",
+     "price": 229900,
+     "year": 2024,
+     "variant": "1.5 LiT Auto",
+     "condition": "Used",
+     "km": 52550,
+     "transmission": "Automatic",
+     "fuel": "Petrol",
+     "priceFlag": "Great Price",
+     "dealerRating": 4.6,
+     "dealerReviews": 90,
+     "dealer": "Chery Pinetown Pre-Owned",
+     "area": "Pinetown North Industria, Pinetown",
+     "group": "Hillcrest & Pinetown",
+     "priceHistory": [],
+     "firstSeen": "2026-12-17T14:13:09.985Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
+     "lastMissing": null,
+     "removedAt": null,
+     "colour": "Silver",
+     "estUnder": 14389
     }
    ]
   },
@@ -6747,7 +6932,7 @@
    "url": "https://www.autotrader.co.za/cars-for-sale/kwazulu-natal/p-2/proton/x50?price=less-than-250000&year=more-than-2019&mileage=less-than-100000",
    "meta": {
     "kznPage": 2,
-    "kznTotal": 7
+    "kznTotal": 6
    },
    "listings": [
     {
@@ -6767,7 +6952,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6790,7 +6975,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6819,7 +7004,7 @@
       }
      ],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6842,7 +7027,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6864,7 +7049,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -6888,7 +7073,7 @@
      "priceHistory": [],
      "firstSeen": "2026-12-05T11:04:40.043Z",
      "lastSeen": "2026-12-16T06:17:23.472Z",
-     "lastMissing": null,
+     "lastMissing": "2026-12-17T14:13:09.985Z",
      "removedAt": null,
      "colour": "Silver"
     },
@@ -6916,7 +7101,7 @@
       }
      ],
      "firstSeen": "2026-12-05T11:04:40.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Silver"
@@ -7072,7 +7257,7 @@
       }
      ],
      "firstSeen": "2026-11-26T15:17:44.173Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -7094,7 +7279,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-01T03:26:16.043Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -7140,7 +7325,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-04T17:32:34.644Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -7163,7 +7348,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-12-15T18:35:30.372Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -7192,7 +7377,7 @@
      "group": "Other",
      "priceHistory": [],
      "firstSeen": "2026-10-31T14:00:59.610Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -7237,7 +7422,7 @@
      "group": "North Coast & Outer",
      "priceHistory": [],
      "firstSeen": "2026-11-17T10:19:59.204Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Beige"
@@ -7328,7 +7513,7 @@
      "group": "Durban",
      "priceHistory": [],
      "firstSeen": "2026-11-26T15:17:44.173Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Green"
@@ -7370,7 +7555,7 @@
      "group": "Hillcrest & Pinetown",
      "priceHistory": [],
      "firstSeen": "2026-12-01T18:58:47.563Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "White"
@@ -7393,7 +7578,7 @@
      "group": "Pietermaritzburg",
      "priceHistory": [],
      "firstSeen": "2026-12-08T09:53:54.463Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Grey"
@@ -7422,7 +7607,7 @@
       }
      ],
      "firstSeen": "2026-12-15T18:35:30.372Z",
-     "lastSeen": "2026-12-16T06:17:23.472Z",
+     "lastSeen": "2026-12-17T14:13:09.985Z",
      "lastMissing": null,
      "removedAt": null,
      "colour": "Gold"
