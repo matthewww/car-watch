@@ -27,14 +27,18 @@ Repo: <https://github.com/matthewww/car-watch>
   (the fetcher only writes alert.txt when something changed).
 - `.github/workflows/update.yml` — manual/backup runner: **AutoTrader
   503-blocks GitHub-hosted runners**, so the regular schedule is the local
-  Windows Task Scheduler task **CarWatch** (`run-local.ps1`): fetch → analyse
-  → commit → push, triggered at logon with a 6 h throttle.
+  market-watches tray app (WATCH 5, `market-watch-tray.py` in the sibling
+  `market-watches` folder): it invokes this repo's `run-local.ps1` (fetch →
+  analyse → commit → push) on its check cycle; the script self-throttles to
+  6 h and the tray reports failures. The old standalone **CarWatch** Task
+  Scheduler task was removed 20 Dec 2026 when the job moved into the tray.
 
 ## Setup (done)
 1. Repo + Pages deploy from `main` / root (above).
 2. ntfy app → subscribe to topic `duster-watch-1r7tipbh8l`
    (repo secret `NTFY_TOPIC`).
-3. Local task: `schtasks /query /tn CarWatch`.
+3. Local schedule: the market-watches tray app (WATCH 5) — started from the
+   Startup folder; "Check now" also triggers a throttled run.
 4. Repo secret `ANALYZE_API_KEY` (Together AI key) enables the analyst.
 
 ## Notes
