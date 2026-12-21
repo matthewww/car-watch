@@ -90,6 +90,9 @@
 <div class="controls" id="arearow">
   <div class="chips" id="areachips"></div>
 </div>
+<div class="controls" id="suburbrow">
+  <div class="chips" id="suburbchips"></div>
+</div>
 <div id="notes"></div>
 <div id="market"></div>
 <main id="out"><div class="empty">Loading…</div></main>
@@ -100,7 +103,7 @@ const GROUP_ORDER = ["Durban", "Hillcrest & Pinetown", "Pietermaritzburg", "Nort
 const GROUP_SHORT = { "Hillcrest & Pinetown": "Hillcrest/Pinetown", "North Coast & Outer": "N-Coast/Outer" };
 const fmt = (n) => n == null ? "?" : "R" + n.toLocaleString("en-ZA");
 const days = (iso) => (Date.now() - Date.parse(iso)) / 864e5;
-let filter = "all", area = "all", sort = "price", data = null, cur = null, disc = false, discovery = null, analystData = null, insights = null;
+let filter = "all", area = "all", suburb = "all", sort = "price", data = null, cur = null, disc = false, discovery = null, analystData = null, insights = null;
 
 const FILTERS = {
   all: (l) => !l.removedAt,
@@ -207,6 +210,8 @@ function render() {
   document.getElementById("arearow").style.display = "";
   const live = s.listings.filter(FILTERS[filter])
     .filter((l) => area === "all" || (l.group ?? "Other") === area);
+  renderSuburbChips(live);
+  const picked = live.filter((l) => suburb === "all" || suburbOf(l) === suburb);
   const cmp = {
     price: (a, b) => (a.price ?? 9e9) - (b.price ?? 9e9),
     "price-desc": (a, b) => (b.price ?? 0) - (a.price ?? 0),
@@ -222,11 +227,14 @@ function render() {
   const linkEl = document.getElementById("searchlink");
   if (s.url) { linkEl.style.display = ""; linkEl.href = s.url; }
   else linkEl.style.display = "none";
-  const groups = GROUP_ORDER.map((g) => ({ name: g, items: live.filter((l) => (l.group ?? "Other") === g).sort(cmp) }));
-  if (live.length && groups.every((g) => !g.items.length))
+  const groups = suburb === "all"
+    ? GROUP_ORDER.map((g) => ({ name: g, items: picked.filter((l) => (l.group ?? "Other") === g).sort(cmp) }))
+    : [{ name: suburb, items: picked.slice().sort(cmp) }];
+  if (suburb === "all" && live.length && groups.every((g) => !g.items.length))
     groups.push({ name: "Unmatched area", items: live.filter((l) => !GROUP_ORDER.includes(l.group)).sort(cmp) });
   const removedRecent = s.listings
     .filter((l) => l.removedAt && days(l.removedAt) < 7)
+    .filter((l) => suburb === "all" || suburbOf(l) === suburb)
     .sort(cmp);
   document.getElementById("out").innerHTML = groups
     .filter((g) => g.items.length)
@@ -325,6 +333,7 @@ function renderDiscovery() {
   document.getElementById("market").replaceChildren();
   document.getElementById("searchlink").style.display = "none";
   document.getElementById("arearow").style.display = "none";
+  document.getElementById("suburbrow").style.display = "none";
   const cands = (discovery?.candidates ?? []).map((c) => ({ ...c, bootNum: bootNum(c.boot) }));
   const good = cands.filter((c) => c.bootNum >= 400).sort((a, b) => b.bootNum - a.bootNum || b.autos - a.autos);
   const ruled = cands.filter((c) => c.bootNum < 400).sort((a, b) => b.autos - a.autos);
@@ -352,6 +361,23 @@ function renderDiscovery() {
     + (ruled.length ? `<details class="group"><summary><span>Ruled out on boot <small style="font-weight:400;color:var(--mut)">(&lt;400 L or unknown, ${ruled.length})</small></span></summary>${ruled.map(card).join("")}</details>` : "")
     || `<div class="empty">No candidates.</div>`;
   document.getElementById("notes").replaceChildren();
+}
+
+/** Suburb key of a listing: the part of `area` before the comma
+ * (e.g. "Mobeni, Durban" → "Mobeni"). */
+function suburbOf(l) {
+  return (l.area ?? "").split(",")[0].trim();
+}
+
+function renderSuburbChips(items) {
+  const set = [...new Set(items.map(suburbOf).filter(Boolean))].sort();
+  if (suburb !== "all" && !set.includes(suburb)) suburb = "all";
+  document.getElementById("suburbrow").style.display = set.length > 1 ? "" : "none";
+  document.getElementById("suburbchips").innerHTML =
+    [{ v: "all", t: "All suburbs" }]
+      .concat(set.map((v) => ({ v, t: v })))
+      .map((o) => `<button class="chip${suburb === o.v ? " on" : ""}" data-s="${o.v}">${o.t}</button>`)
+      .join("");
 }
 
 function renderAreaChips() {
@@ -432,6 +458,12 @@ document.getElementById("areachips").addEventListener("click", (e) => {
   if (!a) return;
   area = a;
   renderAreaChips();
+  render();
+});
+document.getElementById("suburbchips").addEventListener("click", (e) => {
+  const sv = e.target.dataset.s;
+  if (!sv) return;
+  suburb = sv;
   render();
 });
 document.getElementById("sort").addEventListener("change", (e) => { sort = e.target.value; render(); });

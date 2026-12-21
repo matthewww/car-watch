@@ -20,7 +20,9 @@ Repo: <https://github.com/matthewww/car-watch>
   `ANALYZE_API_KEY` is set; skips if nothing changed and analysis < 22 h old.
 - `index.html` — static page (GitHub Pages): All-models tab + per-search tabs,
   area-group filter (Durban / Hillcrest & Pinetown / Pietermaritzburg /
-  North Coast & Outer / Other), filters (Auto only, 2020+, both), sorting
+  North Coast & Outer / Other), suburb filter (suburb chips, e.g. Mobeni —
+  groups listings by dealer suburb across all searches in the current view),
+  filters (Auto only, 2020+, both), sorting
   (incl. Value ↑), price sparklines, colour chips, NEW / price-drop / GONE
   badges, per-search landscape stats, "since your last visit" banner.
 - `.github/workflows/push-alert.yml` — relays `data/alert.txt` to ntfy on push
