@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:27:30.538Z",
+ "generatedAt": "2026-12-21T10:15:32.847Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -14,7 +14,7 @@
    },
    "supply": {
     "newPerWeek": 1.4,
-    "gonePerWeek": 1.3
+    "gonePerWeek": 1.2
    },
    "drops": {
     "n": 3,
@@ -36,8 +36,8 @@
     "weeks": 8
    },
    "supply": {
-    "newPerWeek": 2.8,
-    "gonePerWeek": 2.8
+    "newPerWeek": 2.7,
+    "gonePerWeek": 2.7
    },
    "drops": {
     "n": 4,
@@ -103,13 +103,13 @@
    },
    "supply": {
     "newPerWeek": 0.8,
-    "gonePerWeek": 1.7
+    "gonePerWeek": 1.6
    }
   },
   "creta": {
    "daysOnMarket": {
-    "median": 11.5,
-    "n": 29
+    "median": 12.3,
+    "n": 30
    },
    "trend": {
     "first": 279990,
@@ -122,9 +122,11 @@
     "gonePerWeek": 4.1
    },
    "drops": {
-    "n": 11,
-    "medianPct": 7.8,
-    "sharePct": 35
+    "n": 16,
+    "medianPct": 10.5,
+    "sharePct": 32,
+    "goneAfterMedianDays": 14.2,
+    "goneAfterN": 3
    }
   },
   "hr-v": {
@@ -203,8 +205,8 @@
   "crossland": {
    "trend": {
     "first": 219000,
-    "last": 209475,
-    "pct": -4.3,
+    "last": 199950,
+    "pct": -8.7,
     "weeks": 3
    },
    "supply": {
@@ -214,8 +216,8 @@
   },
   "tiggo-4-pro": {
    "daysOnMarket": {
-    "median": 5,
-    "n": 19
+    "median": 5.7,
+    "n": 20
    },
    "trend": {
     "first": 229950,
@@ -259,34 +261,34 @@
     "weeks": 5
    },
    "supply": {
-    "newPerWeek": 1.3,
+    "newPerWeek": 1.2,
     "gonePerWeek": 0.8
    }
   },
   "jimny": {
    "daysOnMarket": {
-    "median": 8.9,
-    "n": 6
+    "median": 11.6,
+    "n": 7
    },
    "trend": {
     "first": 289890,
-    "last": 297992.5,
-    "pct": 2.8,
+    "last": 299990,
+    "pct": 3.5,
     "weeks": 7
    },
    "supply": {
     "newPerWeek": 1.1,
-    "gonePerWeek": 0.8
+    "gonePerWeek": 1
    }
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 50,
+ "dataDays": 51,
  "validation": {
   "goneMedian": 3625,
-  "liveMedian": -342,
-  "goneN": 107,
-  "liveN": 131,
-  "delta": 3967
+  "liveMedian": -126,
+  "goneN": 109,
+  "liveN": 130,
+  "delta": 3751
  }
 }
