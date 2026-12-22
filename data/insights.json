@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:15:32.847Z",
+ "generatedAt": "2026-12-22T07:28:14.406Z",
  "searches": {
   "duster": {
    "daysOnMarket": {
@@ -19,7 +19,7 @@
    "drops": {
     "n": 3,
     "medianPct": 8.9,
-    "sharePct": 30,
+    "sharePct": 35,
     "goneAfterMedianDays": 22.8,
     "goneAfterN": 3
    }
@@ -36,13 +36,13 @@
     "weeks": 8
    },
    "supply": {
-    "newPerWeek": 2.7,
+    "newPerWeek": 2.8,
     "gonePerWeek": 2.7
    },
    "drops": {
     "n": 4,
     "medianPct": 3.6,
-    "sharePct": 21,
+    "sharePct": 20,
     "goneAfterMedianDays": 8.8,
     "goneAfterN": 3
    }
@@ -59,8 +59,8 @@
     "weeks": 8
    },
    "supply": {
-    "newPerWeek": 1,
-    "gonePerWeek": 1
+    "newPerWeek": 0.9,
+    "gonePerWeek": 0.9
    },
    "drops": {
     "n": 4,
@@ -118,12 +118,12 @@
     "weeks": 8
    },
    "supply": {
-    "newPerWeek": 3.6,
+    "newPerWeek": 3.5,
     "gonePerWeek": 4.1
    },
    "drops": {
-    "n": 16,
-    "medianPct": 10.5,
+    "n": 17,
+    "medianPct": 10.3,
     "sharePct": 32,
     "goneAfterMedianDays": 14.2,
     "goneAfterN": 3
@@ -153,13 +153,13 @@
     "weeks": 8
    },
    "supply": {
-    "newPerWeek": 0.8,
+    "newPerWeek": 0.9,
     "gonePerWeek": 0.8
    },
    "drops": {
     "n": 3,
     "medianPct": 7.7,
-    "sharePct": 56
+    "sharePct": 50
    }
   },
   "peugeot-2008": {
@@ -232,7 +232,7 @@
    "drops": {
     "n": 7,
     "medianPct": 0,
-    "sharePct": 7,
+    "sharePct": 11,
     "goneAfterMedianDays": 2.1,
     "goneAfterN": 3
    }
@@ -278,17 +278,17 @@
    },
    "supply": {
     "newPerWeek": 1.1,
-    "gonePerWeek": 1
+    "gonePerWeek": 0.9
    }
   }
  },
  "dataStart": "2026-10-31T11:42:23.714Z",
- "dataDays": 51,
+ "dataDays": 52,
  "validation": {
   "goneMedian": 3625,
-  "liveMedian": -126,
+  "liveMedian": -212,
   "goneN": 109,
-  "liveN": 130,
-  "delta": 3751
+  "liveN": 133,
+  "delta": 3837
  }
 }

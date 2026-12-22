@@ -1,21 +1,35 @@
 {
- "generatedAt": "2026-12-21T10:15:19.035Z",
- "total": 7,
+ "generatedAt": "2026-12-22T07:27:59.835Z",
+ "total": 10,
  "searches": {
   "duster": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [],
+   "dropped": [
+    {
+     "id": "28882905",
+     "from": 219995,
+     "to": 209995
+    }
+   ],
    "increased": [],
    "gone": []
   },
   "corolla-cross": {
-   "total": 0,
+   "total": 2,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28882990"
+   ],
    "dropped": [],
-   "increased": [],
+   "increased": [
+    {
+     "id": "28691769",
+     "from": 294990,
+     "to": 299990
+    }
+   ],
    "gone": []
   },
   "haval-h6": {
@@ -51,7 +65,7 @@
    "gone": []
   },
   "creta": {
-   "total": 2,
+   "total": 1,
    "baseline": false,
    "new": [],
    "dropped": [
@@ -62,9 +76,7 @@
     }
    ],
    "increased": [],
-   "gone": [
-    "28666888"
-   ]
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -75,9 +87,11 @@
    "gone": []
   },
   "mg-zs": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28870631"
+   ],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -105,10 +119,16 @@
    "gone": []
   },
   "x-trail": {
-   "total": 0,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [],
+   "dropped": [
+    {
+     "id": "28796120",
+     "from": 279990,
+     "to": 249990
+    }
+   ],
    "increased": [],
    "gone": []
   },
@@ -124,13 +144,17 @@
    "total": 2,
    "baseline": false,
    "new": [
-    "28857996"
-   ],
-   "dropped": [],
-   "increased": [],
-   "gone": [
     "28828659"
-   ]
+   ],
+   "dropped": [
+    {
+     "id": "28689001",
+     "from": 209990,
+     "to": 199990
+    }
+   ],
+   "increased": [],
+   "gone": []
   },
   "proton-x50": {
    "total": 1,
@@ -155,14 +179,12 @@
    "gone": []
   },
   "jimny": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28877845"
-   ]
+   "gone": []
   }
  }
 }
