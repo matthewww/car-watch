@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T06:19:10.587Z",
+ "generatedAt": "2026-12-28T13:56:28.493Z",
  "filters": "price=less-than-300000&year=more-than-2019&mileage=less-than-100000",
  "makes": {
   "baic": {
-   "kznTotal": 8,
+   "kznTotal": 6,
    "models": {
     "beijing-x55": {
-     "count": 8,
-     "autos": 8,
-     "min": 239990,
+     "count": 6,
+     "autos": 6,
+     "min": 269990,
      "max": 299990,
      "sample": "https://www.autotrader.co.za/car-for-sale/baic/beijing-x55/1.5/28883994"
     }
@@ -19,73 +19,80 @@
    "models": {}
   },
   "chery": {
-   "kznTotal": 119,
+   "kznTotal": 122,
    "models": {
-    "tiggo-cross": {
-     "count": 6,
-     "autos": 5,
-     "min": 264900,
-     "max": 299995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-cross/lit/28562799"
-    },
     "tiggo-4-pro": {
-     "count": 15,
-     "autos": 10,
-     "min": 209990,
+     "count": 21,
+     "autos": 16,
+     "min": 189999,
      "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/lit/28767468"
+     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/urban/28631637"
+    },
+    "tiggo-cross": {
+     "count": 4,
+     "autos": 3,
+     "min": 264900,
+     "max": 288995,
+     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-cross/lit/28761778"
     },
     "tiggo-7-pro": {
-     "count": 6,
-     "autos": 6,
-     "min": 269900,
+     "count": 2,
+     "autos": 2,
+     "min": 288500,
      "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-7-pro/distinction/28753855"
+     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-7-pro/executive/28777018"
+    },
+    "tiggo-8-pro": {
+     "count": 1,
+     "autos": 1,
+     "min": 289990,
+     "max": 289990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-8-pro/executive/28891888"
     }
    }
   },
   "changan": {
-   "kznTotal": 15,
+   "kznTotal": 18,
    "models": {
-    "alsvin": {
-     "count": 9,
-     "autos": 6,
-     "min": 199500,
-     "max": 247900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/changan/alsvin/1.4/28758877"
-    },
     "star": {
-     "count": 6,
+     "count": 8,
      "autos": 0,
-     "min": 189000,
+     "min": 177999,
      "max": 219000,
      "sample": "https://www.autotrader.co.za/car-for-sale/changan/star/1.3/28776783"
+    },
+    "alsvin": {
+     "count": 10,
+     "autos": 7,
+     "min": 199500,
+     "max": 247900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/changan/alsvin/1.5/28892310"
     }
    }
   },
   "citroen": {
-   "kznTotal": 36,
+   "kznTotal": 35,
    "models": {
-    "c3": {
-     "count": 15,
-     "autos": 7,
-     "min": 159950,
-     "max": 279990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/citroen/c3/max/28641813"
-    },
     "aircross": {
      "count": 9,
      "autos": 7,
      "min": 199950,
-     "max": 299900,
+     "max": 299990,
      "sample": "https://www.autotrader.co.za/car-for-sale/citroen/aircross/plus/28641865"
+    },
+    "c3": {
+     "count": 14,
+     "autos": 7,
+     "min": 159950,
+     "max": 249990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/citroen/c3/max/28726424"
     },
     "basalt": {
      "count": 3,
      "autos": 3,
      "min": 299950,
      "max": 299950,
-     "sample": "https://www.autotrader.co.za/car-for-sale/citroen/basalt/max/28833761"
+     "sample": "https://www.autotrader.co.za/car-for-sale/citroen/basalt/max/28803313"
     },
     "c3-aircross": {
      "count": 1,
@@ -106,52 +113,52 @@
      "max": 289990,
      "sample": "https://www.autotrader.co.za/car-for-sale/fiat/500/1.2/28858652"
     },
+    "500x": {
+     "count": 4,
+     "autos": 1,
+     "min": 189900,
+     "max": 299990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/fiat/500x/cult/28698742"
+    },
     "tipo": {
      "count": 2,
      "autos": 2,
      "min": 159990,
      "max": 199990,
      "sample": "https://www.autotrader.co.za/car-for-sale/fiat/tipo/city-life/28277838"
-    },
-    "500x": {
-     "count": 4,
-     "autos": 1,
-     "min": 189900,
-     "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/fiat/500x/sport/28872810"
     }
    }
   },
   "ford": {
-   "kznTotal": 49,
+   "kznTotal": 44,
    "models": {
-    "figo": {
-     "count": 6,
-     "autos": 2,
-     "min": 149900,
-     "max": 169990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/ford/figo/ambiente/28710795"
-    },
     "ecosport": {
-     "count": 11,
-     "autos": 7,
-     "min": 179900,
+     "count": 10,
+     "autos": 6,
+     "min": 179880,
      "max": 269900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/ford/ecosport/trend/27971970"
-    },
-    "fiesta": {
-     "count": 4,
-     "autos": 2,
-     "min": 149900,
-     "max": 229990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/ford/fiesta/trend/28590647"
+     "sample": "https://www.autotrader.co.za/car-for-sale/ford/ecosport/titanium/28769055"
     },
     "ranger": {
      "count": 5,
      "autos": 0,
      "min": 269990,
      "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/ford/ranger/2.2/28877266"
+     "sample": "https://www.autotrader.co.za/car-for-sale/ford/ranger/2.2tdci/28806690"
+    },
+    "figo": {
+     "count": 6,
+     "autos": 3,
+     "min": 149900,
+     "max": 199900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/ford/figo/trend/28757336"
+    },
+    "fiesta": {
+     "count": 3,
+     "autos": 2,
+     "min": 149900,
+     "max": 229990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/ford/fiesta/trend/28590647"
     },
     "kuga": {
      "count": 1,
@@ -163,54 +170,40 @@
    }
   },
   "gwm": {
-   "kznTotal": 9,
+   "kznTotal": 10,
    "models": {
-    "p-series": {
-     "count": 3,
-     "autos": 0,
-     "min": 267990,
-     "max": 279900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/gwm/p-series/dlx/28841493"
-    },
     "steed-5": {
-     "count": 6,
+     "count": 7,
      "autos": 0,
      "min": 189990,
      "max": 249990,
      "sample": "https://www.autotrader.co.za/car-for-sale/gwm/steed-5/2.0/28820735"
+    },
+    "p-series": {
+     "count": 3,
+     "autos": 0,
+     "min": 267990,
+     "max": 299990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/gwm/p-series/sx/28880236"
     }
    }
   },
   "haval": {
-   "kznTotal": 81,
+   "kznTotal": 80,
    "models": {
     "jolion": {
      "count": 21,
      "autos": 16,
      "min": 224900,
      "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/haval/jolion/super-luxury/28417537"
+     "sample": "https://www.autotrader.co.za/car-for-sale/haval/jolion/city-plus/28790450"
     },
     "h6": {
      "count": 3,
-     "autos": 2,
-     "min": 119990,
-     "max": 297880,
-     "sample": "https://www.autotrader.co.za/car-for-sale/haval/h6/premium/28877702"
-    },
-    "h1": {
-     "count": 2,
-     "autos": 0,
-     "min": 159900,
-     "max": 159900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/haval/h1/1.5/28795678"
-    },
-    "h2": {
-     "count": 1,
-     "autos": 1,
-     "min": 199990,
-     "max": 199990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/haval/h2/luxury/28886749"
+     "autos": 3,
+     "min": 289990,
+     "max": 299990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/haval/h6/premium/28893564"
     },
     "h9": {
      "count": 1,
@@ -218,32 +211,46 @@
      "min": 259990,
      "max": 259990,
      "sample": "https://www.autotrader.co.za/car-for-sale/haval/h9/luxury/28889211"
+    },
+    "h2": {
+     "count": 1,
+     "autos": 0,
+     "min": 159990,
+     "max": 159990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/haval/h2/city/28894892"
+    },
+    "jolion-pro": {
+     "count": 1,
+     "autos": 1,
+     "min": 299900,
+     "max": 299900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/haval/jolion-pro/premium/28814306"
+    },
+    "h1": {
+     "count": 2,
+     "autos": 0,
+     "min": 139950,
+     "max": 159900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/haval/h1/1.5/28892433"
     }
    }
   },
   "honda": {
-   "kznTotal": 41,
+   "kznTotal": 37,
    "models": {
+    "elevate": {
+     "count": 3,
+     "autos": 0,
+     "min": 279900,
+     "max": 289850,
+     "sample": "https://www.autotrader.co.za/car-for-sale/honda/elevate/1.5/28640006"
+    },
     "brio": {
      "count": 2,
      "autos": 2,
      "min": 154700,
      "max": 154800,
      "sample": "https://www.autotrader.co.za/car-for-sale/honda/brio/comfort/28590591"
-    },
-    "amaze": {
-     "count": 9,
-     "autos": 2,
-     "min": 189900,
-     "max": 259900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/honda/amaze/1.2/28703086"
-    },
-    "ballade": {
-     "count": 2,
-     "autos": 2,
-     "min": 259990,
-     "max": 269990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/honda/ballade/rs/28773760"
     },
     "cr-v": {
      "count": 1,
@@ -252,12 +259,26 @@
      "max": 269880,
      "sample": "https://www.autotrader.co.za/car-for-sale/honda/cr-v/comfort/28884803"
     },
-    "elevate": {
+    "amaze": {
+     "count": 9,
+     "autos": 2,
+     "min": 199990,
+     "max": 259900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/honda/amaze/1.2/28875578"
+    },
+    "fit": {
      "count": 3,
-     "autos": 1,
-     "min": 289800,
-     "max": 295949,
-     "sample": "https://www.autotrader.co.za/car-for-sale/honda/elevate/1.5/28885742"
+     "autos": 3,
+     "min": 249990,
+     "max": 299800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/honda/fit/comfort/28703089"
+    },
+    "ballade": {
+     "count": 2,
+     "autos": 2,
+     "min": 259990,
+     "max": 269990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/honda/ballade/rs/28855370"
     },
     "wr-v": {
      "count": 4,
@@ -265,13 +286,6 @@
      "min": 199990,
      "max": 249990,
      "sample": "https://www.autotrader.co.za/car-for-sale/honda/wr-v/comfort/28685729"
-    },
-    "fit": {
-     "count": 3,
-     "autos": 3,
-     "min": 249990,
-     "max": 299800,
-     "sample": "https://www.autotrader.co.za/car-for-sale/honda/fit/elegance/28865731"
     },
     "hr-v": {
      "count": 1,
@@ -283,75 +297,82 @@
    }
   },
   "hyundai": {
-   "kznTotal": 567,
+   "kznTotal": 570,
    "models": {
-    "tucson": {
-     "count": 1,
-     "autos": 0,
-     "min": 254990,
-     "max": 254990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/tucson/2.0/28333963"
+    "exter": {
+     "count": 3,
+     "autos": 1,
+     "min": 199000,
+     "max": 229900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/exter/1.2/28375092"
     },
     "grand-i10": {
-     "count": 17,
-     "autos": 4,
+     "count": 14,
+     "autos": 5,
      "min": 159990,
-     "max": 249900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/grand-i10/premium/28746709"
+     "max": 249890,
+     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/grand-i10/motion/28809418"
     },
     "h-100": {
-     "count": 1,
+     "count": 2,
      "autos": 0,
-     "min": 299950,
+     "min": 259990,
      "max": 299950,
-     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/h-100/2.6d/28795472"
+     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/h-100/2.6d/28898047"
     },
     "i20": {
-     "count": 5,
-     "autos": 4,
-     "min": 194990,
-     "max": 299990,
+     "count": 4,
+     "autos": 3,
+     "min": 249990,
+     "max": 297880,
      "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/i20/n-line/28884685"
     },
     "venue": {
      "count": 3,
-     "autos": 0,
-     "min": 189900,
-     "max": 219999,
+     "autos": 1,
+     "min": 199000,
+     "max": 235000,
      "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/venue/motion/28879621"
+    },
+    "grand-creta": {
+     "count": 1,
+     "autos": 0,
+     "min": 269990,
+     "max": 269990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/grand-creta/executive/28825973"
     },
     "creta": {
      "count": 1,
      "autos": 1,
-     "min": 260900,
-     "max": 260900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28320991"
+     "min": 279880,
+     "max": 279880,
+     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28127836"
     },
-    "exter": {
-     "count": 3,
-     "autos": 2,
-     "min": 224900,
-     "max": 239900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/exter/1.2/28074277"
+    "tucson": {
+     "count": 1,
+     "autos": 1,
+     "min": 239990,
+     "max": 239990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/tucson/2.0/28900321"
     }
    }
   },
   "isuzu": {
    "kznTotal": 11,
    "models": {
-    "d-max-gen-6": {
-     "count": 1,
-     "autos": 0,
-     "min": 299990,
-     "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/isuzu/d-max-gen-6/250c/28842672"
-    },
     "d-max": {
-     "count": 10,
+     "count": 9,
      "autos": 0,
      "min": 254990,
      "max": 299999,
-     "sample": "https://www.autotrader.co.za/car-for-sale/isuzu/d-max/250/28759151"
+     "sample": "https://www.autotrader.co.za/car-for-sale/isuzu/d-max/250/28594775"
+    },
+    "d-max-gen-6": {
+     "count": 2,
+     "autos": 0,
+     "min": 289990,
+     "max": 299990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/isuzu/d-max-gen-6/250/28900632"
     }
    }
   },
@@ -361,7 +382,7 @@
     "renegade": {
      "count": 2,
      "autos": 2,
-     "min": 269990,
+     "min": 259990,
      "max": 289990,
      "sample": "https://www.autotrader.co.za/car-for-sale/jeep/renegade/1.4/28395419"
     }
@@ -380,28 +401,35 @@
    }
   },
   "kia": {
-   "kznTotal": 199,
+   "kznTotal": 208,
    "models": {
     "sonet": {
-     "count": 9,
-     "autos": 4,
+     "count": 5,
+     "autos": 2,
      "min": 239990,
-     "max": 285995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/kia/sonet/1.0/28821430"
+     "max": 295995,
+     "sample": "https://www.autotrader.co.za/car-for-sale/kia/sonet/1.5/28798999"
     },
     "pegas": {
-     "count": 9,
-     "autos": 1,
+     "count": 13,
+     "autos": 2,
      "min": 189990,
-     "max": 259990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/kia/pegas/lx/28876331"
+     "max": 259800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/kia/pegas/ex/28591084"
     },
     "picanto": {
-     "count": 7,
-     "autos": 4,
-     "min": 149999,
+     "count": 8,
+     "autos": 6,
+     "min": 169800,
      "max": 245500,
      "sample": "https://www.autotrader.co.za/car-for-sale/kia/picanto/1-l/28887755"
+    },
+    "rio": {
+     "count": 1,
+     "autos": 1,
+     "min": 229995,
+     "max": 229995,
+     "sample": "https://www.autotrader.co.za/car-for-sale/kia/rio/1.4/28900027"
     },
     "seltos": {
      "count": 1,
@@ -413,42 +441,35 @@
    }
   },
   "mahindra": {
-   "kznTotal": 61,
+   "kznTotal": 65,
    "models": {
     "xuv-3xo": {
-     "count": 11,
+     "count": 13,
      "autos": 5,
      "min": 189800,
-     "max": 299900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/xuv-3xo/1.2/28594951"
-    },
-    "pik-up": {
-     "count": 7,
-     "autos": 0,
-     "min": 169990,
-     "max": 300000,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/pik-up/2.2/28878506"
-    },
-    "bolero": {
-     "count": 2,
-     "autos": 0,
-     "min": 189990,
-     "max": 199995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/bolero/2.5/28883342"
+     "max": 289900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/xuv-3xo/1.2/28614094"
     },
     "xuv300": {
-     "count": 3,
+     "count": 4,
      "autos": 0,
-     "min": 159800,
+     "min": 159999,
      "max": 199800,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/xuv300/w8/28785649"
+     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/xuv300/w6/28862935"
     },
-    "scorpio": {
+    "pik-up": {
+     "count": 6,
+     "autos": 0,
+     "min": 249000,
+     "max": 300000,
+     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/pik-up/2.2/28891516"
+    },
+    "bolero": {
      "count": 1,
      "autos": 0,
-     "min": 299995,
-     "max": 299995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/scorpio/2.2crde/28866448"
+     "min": 189990,
+     "max": 189990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/bolero/2.5/28883342"
     },
     "scorpio-pik-up": {
      "count": 1,
@@ -464,24 +485,24 @@
    "models": {
     "mazda2": {
      "count": 6,
-     "autos": 2,
-     "min": 249990,
+     "autos": 3,
+     "min": 219990,
      "max": 285990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mazda/mazda2/dynamic/26800451"
+     "sample": "https://www.autotrader.co.za/car-for-sale/mazda/mazda2/dynamic/28860926"
     },
     "cx-5": {
-     "count": 4,
-     "autos": 2,
+     "count": 3,
+     "autos": 1,
      "min": 279990,
      "max": 299950,
      "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-5/active/28820169"
     },
     "cx-3": {
-     "count": 5,
-     "autos": 3,
-     "min": 234890,
+     "count": 6,
+     "autos": 4,
+     "min": 229890,
      "max": 299995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-3/active/28859973"
+     "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-3/dynamic/28899213"
     },
     "mazda3": {
      "count": 3,
@@ -493,39 +514,32 @@
    }
   },
   "mg": {
-   "kznTotal": 50,
+   "kznTotal": 51,
    "models": {
-    "zs": {
-     "count": 6,
-     "autos": 6,
-     "min": 239900,
-     "max": 299900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mg/zs/1.5/28711221"
-    },
     "mg3": {
-     "count": 19,
+     "count": 18,
      "autos": 7,
      "min": 199890,
      "max": 299900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mg/mg3/1.5/28817686"
+     "sample": "https://www.autotrader.co.za/car-for-sale/mg/mg3/1.5/28771841"
+    },
+    "zs": {
+     "count": 7,
+     "autos": 7,
+     "min": 239900,
+     "max": 299900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/mg/zs/1.5/28872792"
     }
    }
   },
   "mitsubishi": {
    "kznTotal": 14,
    "models": {
-    "xpander": {
-     "count": 1,
-     "autos": 0,
-     "min": 289800,
-     "max": 289800,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/xpander/1.5/28883039"
-    },
     "eclipse-cross": {
      "count": 6,
      "autos": 6,
      "min": 264995,
-     "max": 289990,
+     "max": 299990,
      "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/eclipse-cross/gls/28860905"
     },
     "asx": {
@@ -533,26 +547,40 @@
      "autos": 7,
      "min": 239000,
      "max": 272995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/asx/2-l/27813149"
+     "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/asx/2-l/28853766"
+    },
+    "xpander": {
+     "count": 1,
+     "autos": 0,
+     "min": 289800,
+     "max": 289800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/xpander/1.5/28883039"
     }
    }
   },
   "nissan": {
-   "kznTotal": 138,
+   "kznTotal": 131,
    "models": {
     "magnite": {
      "count": 19,
-     "autos": 10,
+     "autos": 9,
      "min": 159900,
      "max": 279890,
-     "sample": "https://www.autotrader.co.za/car-for-sale/nissan/magnite/1-l/28738810"
+     "sample": "https://www.autotrader.co.za/car-for-sale/nissan/magnite/1-l/28858295"
     },
     "np200": {
-     "count": 4,
+     "count": 5,
      "autos": 0,
-     "min": 229999,
+     "min": 199990,
      "max": 249999,
-     "sample": "https://www.autotrader.co.za/car-for-sale/nissan/np200/1.6/28837142"
+     "sample": "https://www.autotrader.co.za/car-for-sale/nissan/np200/1.6/28901183"
+    },
+    "almera": {
+     "count": 2,
+     "autos": 0,
+     "min": 169900,
+     "max": 199990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/nissan/almera/1.5/28892086"
     },
     "x-trail": {
      "count": 2,
@@ -560,30 +588,23 @@
      "min": 219990,
      "max": 249990,
      "sample": "https://www.autotrader.co.za/car-for-sale/nissan/x-trail/1.6/28881174"
-    },
-    "micra": {
-     "count": 1,
-     "autos": 0,
-     "min": 166990,
-     "max": 166990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/nissan/micra/66kw/28887518"
     }
    }
   },
   "omoda": {
-   "kznTotal": 18,
+   "kznTotal": 25,
    "models": {
     "c5": {
-     "count": 18,
-     "autos": 18,
+     "count": 25,
+     "autos": 25,
      "min": 259890,
      "max": 299995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/omoda/c5/style/28871018"
+     "sample": "https://www.autotrader.co.za/car-for-sale/omoda/c5/street-and/28828704"
     }
    }
   },
   "opel": {
-   "kznTotal": 10,
+   "kznTotal": 9,
    "models": {
     "mokka": {
      "count": 2,
@@ -595,16 +616,16 @@
     "crossland": {
      "count": 3,
      "autos": 3,
-     "min": 199950,
-     "max": 219900,
+     "min": 199900,
+     "max": 219000,
      "sample": "https://www.autotrader.co.za/car-for-sale/opel/crossland/1.2/28246581"
     },
-    "grandland-x": {
-     "count": 2,
-     "autos": 2,
-     "min": 199990,
-     "max": 249990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/opel/grandland-x/turbo/28884815"
+    "adam": {
+     "count": 1,
+     "autos": 0,
+     "min": 129990,
+     "max": 129990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/opel/adam/1-l/28366983"
     },
     "grandland": {
      "count": 2,
@@ -613,24 +634,24 @@
      "max": 294990,
      "sample": "https://www.autotrader.co.za/car-for-sale/opel/grandland/1.6/28889846"
     },
-    "adam": {
+    "grandland-x": {
      "count": 1,
-     "autos": 0,
-     "min": 129990,
-     "max": 129990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/opel/adam/1-l/28366983"
+     "autos": 1,
+     "min": 249990,
+     "max": 249990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/opel/grandland-x/cosmo/28731095"
     }
    }
   },
   "peugeot": {
-   "kznTotal": 10,
+   "kznTotal": 11,
    "models": {
     "208": {
-     "count": 4,
-     "autos": 1,
+     "count": 5,
+     "autos": 2,
      "min": 179900,
      "max": 199990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/peugeot/208/active/28700605"
+     "sample": "https://www.autotrader.co.za/car-for-sale/peugeot/208/gt/28902023"
     },
     "308": {
      "count": 1,
@@ -644,7 +665,7 @@
      "autos": 3,
      "min": 219950,
      "max": 249950,
-     "sample": "https://www.autotrader.co.za/car-for-sale/peugeot/2008/active/28339967"
+     "sample": "https://www.autotrader.co.za/car-for-sale/peugeot/2008/allure/28789628"
     },
     "3008": {
      "count": 1,
@@ -663,230 +684,223 @@
    }
   },
   "proton": {
-   "kznTotal": 28,
+   "kznTotal": 27,
    "models": {
     "saga": {
-     "count": 7,
-     "autos": 7,
-     "min": 129990,
-     "max": 189900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/proton/saga/1.3/28801703"
-    },
-    "x50": {
-     "count": 10,
-     "autos": 10,
-     "min": 199990,
-     "max": 299990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/proton/x50/standard/28825405"
-    },
-    "x70": {
      "count": 8,
      "autos": 8,
+     "min": 129990,
+     "max": 189900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/proton/saga/1.3/28895705"
+    },
+    "x70": {
+     "count": 7,
+     "autos": 7,
      "min": 205990,
      "max": 254990,
      "sample": "https://www.autotrader.co.za/car-for-sale/proton/x70/premium/28604114"
+    },
+    "x50": {
+     "count": 9,
+     "autos": 9,
+     "min": 199900,
+     "max": 299990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/proton/x50/standard/28825405"
+    },
+    "x90": {
+     "count": 1,
+     "autos": 1,
+     "min": 239990,
+     "max": 239990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/proton/x90/executive/27873977"
     }
    }
   },
   "renault": {
-   "kznTotal": 341,
+   "kznTotal": 348,
    "models": {
-    "duster": {
-     "count": 3,
-     "autos": 1,
-     "min": 219990,
-     "max": 239990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/renault/duster/techroad/28879343"
-    },
-    "captur": {
-     "count": 2,
-     "autos": 1,
-     "min": 186900,
-     "max": 279990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/renault/captur/dynamique/28846140"
-    },
     "triber": {
      "count": 12,
      "autos": 1,
      "min": 159990,
-     "max": 249990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/renault/triber/techno/28583206"
+     "max": 219995,
+     "sample": "https://www.autotrader.co.za/car-for-sale/renault/triber/life/28509209"
+    },
+    "duster": {
+     "count": 3,
+     "autos": 1,
+     "min": 189990,
+     "max": 239990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/renault/duster/expression/28839413"
+    },
+    "kiger": {
+     "count": 6,
+     "autos": 3,
+     "min": 169990,
+     "max": 234990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/renault/kiger/zen/28401409"
     },
     "kwid": {
      "count": 7,
-     "autos": 2,
-     "min": 105990,
-     "max": 159990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/renault/kwid/climber/28879883"
+     "autos": 3,
+     "min": 129995,
+     "max": 179990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/renault/kwid/climber/28902279"
     },
-    "kiger": {
-     "count": 4,
+    "captur": {
+     "count": 1,
      "autos": 1,
-     "min": 169990,
-     "max": 199990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/renault/kiger/zen/28880158"
+     "min": 279990,
+     "max": 279990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/renault/captur/intens/28865799"
     }
    }
   },
   "suzuki": {
-   "kznTotal": 477,
+   "kznTotal": 473,
    "models": {
-    "dzire": {
-     "count": 2,
-     "autos": 0,
-     "min": 229999,
-     "max": 249990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/dzire/ga/28839291"
-    },
-    "fronx": {
-     "count": 4,
-     "autos": 3,
-     "min": 289000,
-     "max": 299999,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/fronx/1.5/28886831"
-    },
-    "s-presso": {
-     "count": 4,
-     "autos": 1,
-     "min": 149950,
-     "max": 159999,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/s-presso/gl/28839083"
+    "baleno": {
+     "count": 3,
+     "autos": 2,
+     "min": 242900,
+     "max": 289500,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/baleno/1.5/28887919"
     },
     "swift": {
-     "count": 11,
-     "autos": 3,
-     "min": 129990,
-     "max": 239900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/swift/1.2/28872876"
+     "count": 8,
+     "autos": 4,
+     "min": 179900,
+     "max": 289800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/swift/1.2/28875708"
+    },
+    "vitara-brezza": {
+     "count": 1,
+     "autos": 0,
+     "min": 219900,
+     "max": 219900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/vitara-brezza/glx/28902507"
+    },
+    "eeco": {
+     "count": 2,
+     "autos": 0,
+     "min": 189995,
+     "max": 209800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/eeco/1.2/28901479"
+    },
+    "s-presso": {
+     "count": 1,
+     "autos": 0,
+     "min": 144995,
+     "max": 144995,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/s-presso/gl/28902048"
+    },
+    "ciaz": {
+     "count": 3,
+     "autos": 0,
+     "min": 239800,
+     "max": 239800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/ciaz/1.5/28900842"
+    },
+    "fronx": {
+     "count": 1,
+     "autos": 0,
+     "min": 281890,
+     "max": 281890,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/fronx/1.5/28892301"
+    },
+    "dzire": {
+     "count": 8,
+     "autos": 7,
+     "min": 209995,
+     "max": 259800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/dzire/gl/28901474"
     },
     "ignis": {
      "count": 1,
      "autos": 0,
-     "min": 169900,
-     "max": 169900,
+     "min": 159900,
+     "max": 159900,
      "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/ignis/1.2/28883967"
-    },
-    "baleno": {
-     "count": 5,
-     "autos": 4,
-     "min": 229500,
-     "max": 244400,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/baleno/1.5/28885206"
-    },
-    "celerio": {
-     "count": 2,
-     "autos": 0,
-     "min": 189800,
-     "max": 189990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/celerio/1.0-l/28882097"
-    },
-    "ertiga": {
-     "count": 1,
-     "autos": 0,
-     "min": 249990,
-     "max": 249990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/ertiga/ga/28863797"
-    },
-    "ciaz": {
-     "count": 1,
-     "autos": 0,
-     "min": 229900,
-     "max": 229900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/ciaz/1.5/28870673"
     }
    }
   },
   "toyota": {
-   "kznTotal": 259,
+   "kznTotal": 249,
    "models": {
-    "corolla-quest": {
-     "count": 3,
+    "urban-cruiser": {
+     "count": 6,
      "autos": 1,
-     "min": 219950,
-     "max": 269995,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-quest/1.8/28533979"
-    },
-    "starlet": {
-     "count": 8,
-     "autos": 5,
-     "min": 199990,
-     "max": 298000,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet/1.5/28817267"
+     "min": 249900,
+     "max": 299900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/urban-cruiser/xs/28705022"
     },
     "vitz": {
      "count": 5,
      "autos": 1,
-     "min": 172900,
+     "min": 172400,
      "max": 229999,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/vitz/1.0/28607139"
+     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/vitz/1.0/28848769"
     },
-    "urban-cruiser": {
-     "count": 8,
-     "autos": 4,
-     "min": 229000,
-     "max": 296900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/urban-cruiser/xs/28890485"
+    "starlet": {
+     "count": 12,
+     "autos": 6,
+     "min": 169990,
+     "max": 279900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet/1.5/28898519"
     },
-    "corolla-cross": {
+    "corolla-quest": {
      "count": 3,
-     "autos": 3,
-     "min": 289900,
-     "max": 297600,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-cross/xs/28879978"
+     "autos": 1,
+     "min": 219000,
+     "max": 269995,
+     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-quest/prestige/28810751"
     },
     "hilux": {
-     "count": 1,
+     "count": 2,
      "autos": 0,
-     "min": 259790,
-     "max": 259790,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/hilux/2.0-l/28886192"
+     "min": 289800,
+     "max": 299800,
+     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/hilux/2.0-l/28862520"
     },
     "starlet-cross": {
-     "count": 1,
-     "autos": 0,
-     "min": 259990,
-     "max": 259990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet-cross/1.5/28886144"
+     "count": 3,
+     "autos": 2,
+     "min": 259800,
+     "max": 299900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet-cross/1.5/28883740"
     }
    }
   },
   "volkswagen": {
-   "kznTotal": 421,
+   "kznTotal": 419,
    "models": {
     "polo-vivo": {
-     "count": 19,
-     "autos": 7,
+     "count": 17,
+     "autos": 4,
      "min": 189990,
-     "max": 289990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo-vivo/1.6/28699659"
-    },
-    "t-cross": {
-     "count": 4,
-     "autos": 2,
-     "min": 239995,
-     "max": 279990,
-     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/t-cross/1.0tsi/28821440"
+     "max": 284990,
+     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo-vivo/1.4/28899694"
     },
     "polo": {
-     "count": 4,
+     "count": 8,
+     "autos": 2,
+     "min": 209700,
+     "max": 299900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo/1.0tsi/28800196"
+    },
+    "t-cross": {
+     "count": 2,
+     "autos": 0,
+     "min": 234990,
+     "max": 254900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/t-cross/1.0tsi/28900836"
+    },
+    "t-roc": {
+     "count": 1,
      "autos": 1,
-     "min": 229990,
-     "max": 289500,
-     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo/1.0tsi/28887677"
-    },
-    "golf": {
-     "count": 1,
-     "autos": 0,
-     "min": 279900,
-     "max": 279900,
-     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/golf/1.0tsi/28890108"
-    },
-    "caddy": {
-     "count": 1,
-     "autos": 0,
-     "min": 299999,
-     "max": 299999,
-     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/caddy/1.6/28872550"
+     "min": 289900,
+     "max": 289900,
+     "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/t-roc/1.4tsi/28788357"
     }
    }
   }
@@ -896,11 +910,11 @@
    "key": "omoda/c5",
    "make": "omoda",
    "model": "c5",
-   "count": 18,
-   "autos": 18,
+   "count": 25,
+   "autos": 25,
    "min": 259890,
    "max": 299995,
-   "sample": "https://www.autotrader.co.za/car-for-sale/omoda/c5/style/28871018",
+   "sample": "https://www.autotrader.co.za/car-for-sale/omoda/c5/street-and/28828704",
    "boot": "378 (442 for 2025+ X Series)"
   },
   {
@@ -911,7 +925,7 @@
    "autos": 16,
    "min": 224900,
    "max": 299990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/haval/jolion/super-luxury/28417537",
+   "sample": "https://www.autotrader.co.za/car-for-sale/haval/jolion/city-plus/28790450",
    "boot": "337 SA (430 overseas, Pro 291)"
   },
   {
@@ -919,66 +933,55 @@
    "make": "nissan",
    "model": "magnite",
    "count": 19,
-   "autos": 10,
+   "autos": 9,
    "min": 159900,
    "max": 279890,
-   "sample": "https://www.autotrader.co.za/car-for-sale/nissan/magnite/1-l/28738810",
+   "sample": "https://www.autotrader.co.za/car-for-sale/nissan/magnite/1-l/28858295",
    "boot": "336 (392 facelift)"
   },
   {
-   "key": "baic/beijing-x55",
-   "make": "baic",
-   "model": "beijing-x55",
+   "key": "proton/saga",
+   "make": "proton",
+   "model": "saga",
    "count": 8,
    "autos": 8,
-   "min": 239990,
-   "max": 299990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/baic/beijing-x55/1.5/28883994",
-   "boot": 350
-  },
-  {
-   "key": "volkswagen/polo-vivo",
-   "make": "volkswagen",
-   "model": "polo-vivo",
-   "count": 19,
-   "autos": 7,
-   "min": 189990,
-   "max": 289990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo-vivo/1.6/28699659",
-   "boot": 280
+   "min": 129990,
+   "max": 189900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/proton/saga/1.3/28895705",
+   "boot": "420 (sedan)"
   },
   {
    "key": "mg/mg3",
    "make": "mg",
    "model": "mg3",
-   "count": 19,
+   "count": 18,
    "autos": 7,
    "min": 199890,
    "max": 299900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/mg/mg3/1.5/28817686",
+   "sample": "https://www.autotrader.co.za/car-for-sale/mg/mg3/1.5/28771841",
    "boot": 293
   },
   {
    "key": "citroen/c3",
    "make": "citroen",
    "model": "c3",
-   "count": 15,
+   "count": 14,
    "autos": 7,
    "min": 159950,
-   "max": 279990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/citroen/c3/max/28641813",
+   "max": 249990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/citroen/c3/max/28726424",
    "boot": 300
   },
   {
-   "key": "ford/ecosport",
-   "make": "ford",
-   "model": "ecosport",
-   "count": 11,
+   "key": "changan/alsvin",
+   "make": "changan",
+   "model": "alsvin",
+   "count": 10,
    "autos": 7,
-   "min": 179900,
-   "max": 269900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/ford/ecosport/trend/27971970",
-   "boot": 333
+   "min": 199500,
+   "max": 247900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/changan/alsvin/1.5/28892310",
+   "boot": 390
   },
   {
    "key": "citroen/aircross",
@@ -987,20 +990,20 @@
    "count": 9,
    "autos": 7,
    "min": 199950,
-   "max": 299900,
+   "max": 299990,
    "sample": "https://www.autotrader.co.za/car-for-sale/citroen/aircross/plus/28641865",
    "boot": "444 (SA brochure)"
   },
   {
-   "key": "proton/saga",
-   "make": "proton",
-   "model": "saga",
-   "count": 7,
+   "key": "suzuki/dzire",
+   "make": "suzuki",
+   "model": "dzire",
+   "count": 8,
    "autos": 7,
-   "min": 129990,
-   "max": 189900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/proton/saga/1.3/28801703",
-   "boot": "420 (sedan)"
+   "min": 209995,
+   "max": 259800,
+   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/dzire/gl/28901474",
+   "boot": "378 (sedan)"
   },
   {
    "key": "mitsubishi/asx",
@@ -1010,19 +1013,41 @@
    "autos": 7,
    "min": 239000,
    "max": 272995,
-   "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/asx/2-l/27813149",
+   "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/asx/2-l/28853766",
    "boot": "358-393"
   },
   {
-   "key": "changan/alsvin",
-   "make": "changan",
-   "model": "alsvin",
-   "count": 9,
+   "key": "toyota/starlet",
+   "make": "toyota",
+   "model": "starlet",
+   "count": 12,
    "autos": 6,
-   "min": 199500,
-   "max": 247900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/changan/alsvin/1.4/28758877",
-   "boot": 390
+   "min": 169990,
+   "max": 279900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet/1.5/28898519",
+   "boot": 342
+  },
+  {
+   "key": "ford/ecosport",
+   "make": "ford",
+   "model": "ecosport",
+   "count": 10,
+   "autos": 6,
+   "min": 179880,
+   "max": 269900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/ford/ecosport/titanium/28769055",
+   "boot": 333
+  },
+  {
+   "key": "kia/picanto",
+   "make": "kia",
+   "model": "picanto",
+   "count": 8,
+   "autos": 6,
+   "min": 169800,
+   "max": 245500,
+   "sample": "https://www.autotrader.co.za/car-for-sale/kia/picanto/1-l/28887755",
+   "boot": 255
   },
   {
    "key": "mitsubishi/eclipse-cross",
@@ -1031,141 +1056,141 @@
    "count": 6,
    "autos": 6,
    "min": 264995,
-   "max": 289990,
+   "max": 299990,
    "sample": "https://www.autotrader.co.za/car-for-sale/mitsubishi/eclipse-cross/gls/28860905",
    "boot": 437
   },
   {
-   "key": "mahindra/xuv-3xo",
-   "make": "mahindra",
-   "model": "xuv-3xo",
-   "count": 11,
-   "autos": 5,
-   "min": 189800,
-   "max": 299900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/xuv-3xo/1.2/28594951",
-   "boot": "240-300"
-  },
-  {
-   "key": "toyota/starlet",
-   "make": "toyota",
-   "model": "starlet",
-   "count": 8,
-   "autos": 5,
-   "min": 199990,
-   "max": 298000,
-   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet/1.5/28817267",
-   "boot": 342
-  },
-  {
-   "key": "chery/tiggo-cross",
-   "make": "chery",
-   "model": "tiggo-cross",
+   "key": "baic/beijing-x55",
+   "make": "baic",
+   "model": "beijing-x55",
    "count": 6,
-   "autos": 5,
-   "min": 264900,
-   "max": 299995,
-   "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-cross/lit/28562799",
-   "boot": 340
+   "autos": 6,
+   "min": 269990,
+   "max": 299990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/baic/beijing-x55/1.5/28883994",
+   "boot": 350
   },
   {
    "key": "hyundai/grand-i10",
    "make": "hyundai",
    "model": "grand-i10",
-   "count": 17,
-   "autos": 4,
+   "count": 14,
+   "autos": 5,
    "min": 159990,
-   "max": 249900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/grand-i10/premium/28746709",
+   "max": 249890,
+   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/grand-i10/motion/28809418",
    "boot": "360 (402 sedan)"
   },
   {
-   "key": "kia/sonet",
-   "make": "kia",
-   "model": "sonet",
-   "count": 9,
-   "autos": 4,
-   "min": 239990,
-   "max": 285995,
-   "sample": "https://www.autotrader.co.za/car-for-sale/kia/sonet/1.0/28821430",
-   "boot": 352
+   "key": "mahindra/xuv-3xo",
+   "make": "mahindra",
+   "model": "xuv-3xo",
+   "count": 13,
+   "autos": 5,
+   "min": 189800,
+   "max": 289900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/mahindra/xuv-3xo/1.2/28614094",
+   "boot": "240-300"
   },
   {
-   "key": "toyota/urban-cruiser",
-   "make": "toyota",
-   "model": "urban-cruiser",
-   "count": 8,
+   "key": "volkswagen/polo-vivo",
+   "make": "volkswagen",
+   "model": "polo-vivo",
+   "count": 17,
    "autos": 4,
-   "min": 229000,
-   "max": 296900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/urban-cruiser/xs/28890485",
-   "boot": 328
-  },
-  {
-   "key": "kia/picanto",
-   "make": "kia",
-   "model": "picanto",
-   "count": 7,
-   "autos": 4,
-   "min": 149999,
-   "max": 245500,
-   "sample": "https://www.autotrader.co.za/car-for-sale/kia/picanto/1-l/28887755",
-   "boot": 255
-  },
-  {
-   "key": "hyundai/i20",
-   "make": "hyundai",
-   "model": "i20",
-   "count": 5,
-   "autos": 4,
-   "min": 194990,
-   "max": 299990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/i20/n-line/28884685",
-   "boot": 351
-  },
-  {
-   "key": "suzuki/baleno",
-   "make": "suzuki",
-   "model": "baleno",
-   "count": 5,
-   "autos": 4,
-   "min": 229500,
-   "max": 244400,
-   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/baleno/1.5/28885206",
-   "boot": 318
+   "min": 189990,
+   "max": 284990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo-vivo/1.4/28899694",
+   "boot": 280
   },
   {
    "key": "suzuki/swift",
    "make": "suzuki",
    "model": "swift",
-   "count": 11,
-   "autos": 3,
-   "min": 129990,
-   "max": 239900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/swift/1.2/28872876",
+   "count": 8,
+   "autos": 4,
+   "min": 179900,
+   "max": 289800,
+   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/swift/1.2/28875708",
    "boot": 268
   },
   {
    "key": "mazda/cx-3",
    "make": "mazda",
    "model": "cx-3",
-   "count": 5,
-   "autos": 3,
-   "min": 234890,
+   "count": 6,
+   "autos": 4,
+   "min": 229890,
    "max": 299995,
-   "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-3/active/28859973",
+   "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-3/dynamic/28899213",
    "boot": 264
   },
   {
-   "key": "suzuki/fronx",
-   "make": "suzuki",
-   "model": "fronx",
+   "key": "renault/kwid",
+   "make": "renault",
+   "model": "kwid",
+   "count": 7,
+   "autos": 3,
+   "min": 129995,
+   "max": 179990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/renault/kwid/climber/28902279",
+   "boot": 279
+  },
+  {
+   "key": "ford/figo",
+   "make": "ford",
+   "model": "figo",
+   "count": 6,
+   "autos": 3,
+   "min": 149900,
+   "max": 199900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/ford/figo/trend/28757336",
+   "boot": "unknown — verify"
+  },
+  {
+   "key": "renault/kiger",
+   "make": "renault",
+   "model": "kiger",
+   "count": 6,
+   "autos": 3,
+   "min": 169990,
+   "max": 234990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/renault/kiger/zen/28401409",
+   "boot": 405
+  },
+  {
+   "key": "mazda/mazda2",
+   "make": "mazda",
+   "model": "mazda2",
+   "count": 6,
+   "autos": 3,
+   "min": 219990,
+   "max": 285990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/mazda/mazda2/dynamic/28860926",
+   "boot": "280 (hatch)"
+  },
+  {
+   "key": "hyundai/i20",
+   "make": "hyundai",
+   "model": "i20",
    "count": 4,
    "autos": 3,
-   "min": 289000,
-   "max": 299999,
-   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/fronx/1.5/28886831",
-   "boot": 304
+   "min": 249990,
+   "max": 297880,
+   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/i20/n-line/28884685",
+   "boot": 351
+  },
+  {
+   "key": "chery/tiggo-cross",
+   "make": "chery",
+   "model": "tiggo-cross",
+   "count": 4,
+   "autos": 3,
+   "min": 264900,
+   "max": 288995,
+   "sample": "https://www.autotrader.co.za/car-for-sale/chery/tiggo-cross/lit/28761778",
+   "boot": 340
   },
   {
    "key": "honda/fit",
@@ -1175,7 +1200,7 @@
    "autos": 3,
    "min": 249990,
    "max": 299800,
-   "sample": "https://www.autotrader.co.za/car-for-sale/honda/fit/elegance/28865731",
+   "sample": "https://www.autotrader.co.za/car-for-sale/honda/fit/comfort/28703089",
    "boot": "unknown — verify"
   },
   {
@@ -1186,8 +1211,19 @@
    "autos": 3,
    "min": 299950,
    "max": 299950,
-   "sample": "https://www.autotrader.co.za/car-for-sale/citroen/basalt/max/28833761",
+   "sample": "https://www.autotrader.co.za/car-for-sale/citroen/basalt/max/28803313",
    "boot": "470 (unverified)"
+  },
+  {
+   "key": "kia/pegas",
+   "make": "kia",
+   "model": "pegas",
+   "count": 13,
+   "autos": 2,
+   "min": 189990,
+   "max": 259800,
+   "sample": "https://www.autotrader.co.za/car-for-sale/kia/pegas/ex/28591084",
+   "boot": "475 (sedan)"
   },
   {
    "key": "honda/amaze",
@@ -1195,49 +1231,49 @@
    "model": "amaze",
    "count": 9,
    "autos": 2,
-   "min": 189900,
+   "min": 199990,
    "max": 259900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/honda/amaze/1.2/28703086",
+   "sample": "https://www.autotrader.co.za/car-for-sale/honda/amaze/1.2/28875578",
    "boot": "420 (sedan)"
   },
   {
-   "key": "renault/kwid",
-   "make": "renault",
-   "model": "kwid",
-   "count": 7,
+   "key": "volkswagen/polo",
+   "make": "volkswagen",
+   "model": "polo",
+   "count": 8,
    "autos": 2,
-   "min": 105990,
-   "max": 159990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/renault/kwid/climber/28879883",
-   "boot": 279
+   "min": 209700,
+   "max": 299900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo/1.0tsi/28800196",
+   "boot": "280-351 (Vivo 280)"
   },
   {
-   "key": "ford/figo",
-   "make": "ford",
-   "model": "figo",
-   "count": 6,
+   "key": "peugeot/208",
+   "make": "peugeot",
+   "model": "208",
+   "count": 5,
    "autos": 2,
-   "min": 149900,
-   "max": 169990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/ford/figo/ambiente/28710795",
-   "boot": "unknown — verify"
+   "min": 179900,
+   "max": 199990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/peugeot/208/gt/28902023",
+   "boot": "285-311"
   },
   {
-   "key": "mazda/mazda2",
-   "make": "mazda",
-   "model": "mazda2",
-   "count": 6,
+   "key": "kia/sonet",
+   "make": "kia",
+   "model": "sonet",
+   "count": 5,
    "autos": 2,
-   "min": 249990,
-   "max": 285990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/mazda/mazda2/dynamic/26800451",
-   "boot": "280 (hatch)"
+   "min": 239990,
+   "max": 295995,
+   "sample": "https://www.autotrader.co.za/car-for-sale/kia/sonet/1.5/28798999",
+   "boot": 352
   },
   {
    "key": "ford/fiesta",
    "make": "ford",
    "model": "fiesta",
-   "count": 4,
+   "count": 3,
    "autos": 2,
    "min": 149900,
    "max": 229990,
@@ -1245,37 +1281,26 @@
    "boot": "292"
   },
   {
-   "key": "volkswagen/t-cross",
-   "make": "volkswagen",
-   "model": "t-cross",
-   "count": 4,
-   "autos": 2,
-   "min": 239995,
-   "max": 279990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/t-cross/1.0tsi/28821440",
-   "boot": "unknown — verify"
-  },
-  {
-   "key": "mazda/cx-5",
-   "make": "mazda",
-   "model": "cx-5",
-   "count": 4,
-   "autos": 2,
-   "min": 279990,
-   "max": 299950,
-   "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-5/active/28820169",
-   "boot": 407
-  },
-  {
-   "key": "hyundai/exter",
-   "make": "hyundai",
-   "model": "exter",
+   "key": "suzuki/baleno",
+   "make": "suzuki",
+   "model": "baleno",
    "count": 3,
    "autos": 2,
-   "min": 224900,
-   "max": 239900,
-   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/exter/1.2/28074277",
-   "boot": 290
+   "min": 242900,
+   "max": 289500,
+   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/baleno/1.5/28887919",
+   "boot": 318
+  },
+  {
+   "key": "toyota/starlet-cross",
+   "make": "toyota",
+   "model": "starlet-cross",
+   "count": 3,
+   "autos": 2,
+   "min": 259800,
+   "max": 299900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/starlet-cross/1.5/28883740",
+   "boot": "unknown — verify"
   },
   {
    "key": "mazda/mazda3",
@@ -1311,17 +1336,6 @@
    "boot": "unknown — verify"
   },
   {
-   "key": "opel/grandland-x",
-   "make": "opel",
-   "model": "grandland-x",
-   "count": 2,
-   "autos": 2,
-   "min": 199990,
-   "max": 249990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/opel/grandland-x/turbo/28884815",
-   "boot": "414-514"
-  },
-  {
    "key": "honda/ballade",
    "make": "honda",
    "model": "ballade",
@@ -1329,8 +1343,19 @@
    "autos": 2,
    "min": 259990,
    "max": 269990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/honda/ballade/rs/28773760",
+   "sample": "https://www.autotrader.co.za/car-for-sale/honda/ballade/rs/28855370",
    "boot": "unknown — verify"
+  },
+  {
+   "key": "jeep/renegade",
+   "make": "jeep",
+   "model": "renegade",
+   "count": 2,
+   "autos": 2,
+   "min": 259990,
+   "max": 289990,
+   "sample": "https://www.autotrader.co.za/car-for-sale/jeep/renegade/1.4/28395419",
+   "boot": 351
   },
   {
    "key": "opel/grandland",
@@ -1342,17 +1367,6 @@
    "max": 294990,
    "sample": "https://www.autotrader.co.za/car-for-sale/opel/grandland/1.6/28889846",
    "boot": "550 (new gen; 514 X)"
-  },
-  {
-   "key": "jeep/renegade",
-   "make": "jeep",
-   "model": "renegade",
-   "count": 2,
-   "autos": 2,
-   "min": 269990,
-   "max": 289990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/jeep/renegade/1.4/28395419",
-   "boot": 351
   },
   {
    "key": "opel/mokka",
@@ -1372,20 +1386,20 @@
    "count": 12,
    "autos": 1,
    "min": 159990,
-   "max": 249990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/renault/triber/techno/28583206",
+   "max": 219995,
+   "sample": "https://www.autotrader.co.za/car-for-sale/renault/triber/life/28509209",
    "boot": "625 (5-seat) / 84 (7-seat)"
   },
   {
-   "key": "kia/pegas",
-   "make": "kia",
-   "model": "pegas",
-   "count": 9,
+   "key": "toyota/urban-cruiser",
+   "make": "toyota",
+   "model": "urban-cruiser",
+   "count": 6,
    "autos": 1,
-   "min": 189990,
-   "max": 259990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/kia/pegas/lx/28876331",
-   "boot": "475 (sedan)"
+   "min": 249900,
+   "max": 299900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/urban-cruiser/xs/28705022",
+   "boot": 328
   },
   {
    "key": "toyota/vitz",
@@ -1393,43 +1407,10 @@
    "model": "vitz",
    "count": 5,
    "autos": 1,
-   "min": 172900,
+   "min": 172400,
    "max": 229999,
-   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/vitz/1.0/28607139",
+   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/vitz/1.0/28848769",
    "boot": 295
-  },
-  {
-   "key": "suzuki/s-presso",
-   "make": "suzuki",
-   "model": "s-presso",
-   "count": 4,
-   "autos": 1,
-   "min": 149950,
-   "max": 159999,
-   "sample": "https://www.autotrader.co.za/car-for-sale/suzuki/s-presso/gl/28839083",
-   "boot": 214
-  },
-  {
-   "key": "renault/kiger",
-   "make": "renault",
-   "model": "kiger",
-   "count": 4,
-   "autos": 1,
-   "min": 169990,
-   "max": 199990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/renault/kiger/zen/28880158",
-   "boot": 405
-  },
-  {
-   "key": "peugeot/208",
-   "make": "peugeot",
-   "model": "208",
-   "count": 4,
-   "autos": 1,
-   "min": 179900,
-   "max": 199990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/peugeot/208/active/28700605",
-   "boot": "285-311"
   },
   {
    "key": "fiat/500x",
@@ -1439,19 +1420,30 @@
    "autos": 1,
    "min": 189900,
    "max": 299990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/fiat/500x/sport/28872810",
+   "sample": "https://www.autotrader.co.za/car-for-sale/fiat/500x/cult/28698742",
    "boot": 350
   },
   {
-   "key": "volkswagen/polo",
-   "make": "volkswagen",
-   "model": "polo",
-   "count": 4,
+   "key": "hyundai/exter",
+   "make": "hyundai",
+   "model": "exter",
+   "count": 3,
    "autos": 1,
-   "min": 229990,
-   "max": 289500,
-   "sample": "https://www.autotrader.co.za/car-for-sale/volkswagen/polo/1.0tsi/28887677",
-   "boot": "280-351 (Vivo 280)"
+   "min": 199000,
+   "max": 229900,
+   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/exter/1.2/28375092",
+   "boot": 290
+  },
+  {
+   "key": "hyundai/venue",
+   "make": "hyundai",
+   "model": "venue",
+   "count": 3,
+   "autos": 1,
+   "min": 199000,
+   "max": 235000,
+   "sample": "https://www.autotrader.co.za/car-for-sale/hyundai/venue/motion/28879621",
+   "boot": 368
   },
   {
    "key": "toyota/corolla-quest",
@@ -1459,32 +1451,21 @@
    "model": "corolla-quest",
    "count": 3,
    "autos": 1,
-   "min": 219950,
+   "min": 219000,
    "max": 269995,
-   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-quest/1.8/28533979",
+   "sample": "https://www.autotrader.co.za/car-for-sale/toyota/corolla-quest/prestige/28810751",
    "boot": "471 (sedan)"
   },
   {
-   "key": "honda/elevate",
-   "make": "honda",
-   "model": "elevate",
+   "key": "mazda/cx-5",
+   "make": "mazda",
+   "model": "cx-5",
    "count": 3,
    "autos": 1,
-   "min": 289800,
-   "max": 295949,
-   "sample": "https://www.autotrader.co.za/car-for-sale/honda/elevate/1.5/28885742",
-   "boot": "unknown — verify"
-  },
-  {
-   "key": "renault/captur",
-   "make": "renault",
-   "model": "captur",
-   "count": 2,
-   "autos": 1,
-   "min": 186900,
-   "max": 279990,
-   "sample": "https://www.autotrader.co.za/car-for-sale/renault/captur/dynamique/28846140",
-   "boot": "unknown — verify"
+   "min": 279990,
+   "max": 299950,
+   "sample": "https://www.autotrader.co.za/car-for-sale/mazda/cx-5/active/28820169",
+   "boot": 407
   }
  ]
 }
