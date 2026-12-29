@@ -1,25 +1,22 @@
-- **[Renault Duster] DROP** R219 900 → R209 900 — [2023 1.5dCi Zen · Durban Multifranchise - kia](https://www.autotrader.co.za/car-for-sale/renault/duster/zen/28728171)
-- **[Renault Duster] DROP** R269 900 → R249 900 — [2023 1.5dCi Zen Auto · Durban Multifranchise - kia](https://www.autotrader.co.za/car-for-sale/renault/duster/zen/28745083)
-- **[Chery Tiggo 7 Pro] DROP** R298 500 → R288 500 — [2022 1.5T Executive · SMG BMW Ballito](https://www.autotrader.co.za/car-for-sale/chery/tiggo-7-pro/executive/28777018)
-- **[Kia Seltos] DROP** R299 900 → R269 900 — [2022 1.4T-GDI GT Line · KIA Umhlanga](https://www.autotrader.co.za/car-for-sale/kia/seltos/gt-line/28792116)
-- **[Kia Seltos] DROP** R274 900 → R249 998 — [2021 1.6 EX Auto · Renault Pinetown](https://www.autotrader.co.za/car-for-sale/kia/seltos/ex/28696048)
-- **[Kia Seltos] DROP** R259 999 → R254 999 — [2022 1.6 EX Auto · Renault Pinetown](https://www.autotrader.co.za/car-for-sale/kia/seltos/ex/28733299)
-- **[Hyundai Creta] NEW** · [2023 1.5 Executive — R279 990 · 57 500 km · Bidvest McCarthy Nissan Gateway](https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28782717)
-- **[Hyundai Creta] NEW** · [2021 1.5D Executive — R269 990 · 97 409 km · Team Cars](https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28850793)
-- **[Hyundai Creta] DROP** R299 880 → R279 880 — [2022 1.5 Executive · Autotique](https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28127836)
+- **[Renault Duster] DROP** R261 500 → R256 900 — [2022 1.5dCi Intens · Renault Pietermaritzburg](https://www.autotrader.co.za/car-for-sale/renault/duster/intens/28822140)
+- **[Renault Duster] GONE** 2019 1.5dCi Dynamique 4WD — R219 990 · Hyundai Durban Central
+- **[Corolla Cross] NEW** · [2023 1.8 XS — R299 990 · 86 300 km · Hyundai Ethekwini](https://www.autotrader.co.za/car-for-sale/toyota/corolla-cross/xs/28714304)
+- **[Chery Tiggo 7 Pro] GONE** 2024 1.5T Distinction — R269 900 · Bidvest McCarthy VW Umhlanga
+- **[Chery Tiggo 7 Pro] GONE** 2024 1.5T Executive — R299 900 · Suzuki Salt Rock and Chery Ballito
 - **[Hyundai Creta] DROP** R269 995 → R249 995 — [2019 1.6 Executive Limited Edition Auto · Aksonsicar & Ashok Leyland PMB](https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28242355)
 - **[Hyundai Creta] DROP** R299 990 → R279 990 — [2023 1.5 Executive · Bidvest McCarthy Nissan Gateway](https://www.autotrader.co.za/car-for-sale/hyundai/creta/executive/28782717)
-- **[MG ZS] DROP** R289 900 → R279 990 — [2025 1.5 Luxury · MG Amanzimtoti](https://www.autotrader.co.za/car-for-sale/mg/zs/1.5/28709642)
-- **[MG ZS] UP** R228 990 → R279 990 — [2025 1.5 Luxury · CMH Mazda Umhlanga](https://www.autotrader.co.za/car-for-sale/mg/zs/1.5/28846437)
+- **[Hyundai Creta] GONE** 2021 1.5D Executive — R279 990 · Hyundai Amanzimtoti
+- **[Hyundai Creta] GONE** 2023 1.5 Premium Manual — R279 140 · NTT Nissan Ladysmith
 - **[Proton X70] UP** R239 900 → R239 990 — [2023 1.5T Executive AWD · CMH Multifranchise Pinetown](https://www.autotrader.co.za/car-for-sale/proton/x70/executive/28049099)
-- **[Chery Tiggo 4 Pro] NEW** · [2023 1.5 Comfort — R199 800 · 52 000 km · Heyhalfway Hillcrest](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/comfort/28898230)
-- **[Chery Tiggo 4 Pro] NEW** · [2022 1.5T Elite Auto — R200 500 · 68 000 km · Motor Barn](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28901020) · ≈R29k under
-- **[Chery Tiggo 4 Pro] NEW** · [2022 1.5T Elite Manual — R199 995 · 80 607 km · Stucky Select Newcastle](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28900038)
-- **[Chery Tiggo 4 Pro] NEW** · [2023 1.5T Elite SE — R249 900 · 28 200 km · Haval Durban](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28899336)
-- **[Chery Tiggo 4 Pro] DROP** R249 990 → R229 990 — [2022 1.5T Elite Auto (CVT) · SMG Chery Umhlanga](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28508638)
-- **[Chery Tiggo 4 Pro] DROP** R209 999 → R189 999 — [2023 1.5 Comfort · Umlazi Toyota](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/comfort/28829991)
-- **[Chery Tiggo 4 Pro] DROP** R209 990 → R199 990 — [2023 1.5T Elite Manual · SMG Chery Umhlanga](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28883545)
-- **[Chery Tiggo 4 Pro] GONE** 2025 1.5T LiT DCT Auto — R239 000 · Mercedes-Benz Empangeni
-- **[Chery Tiggo 4 Pro] GONE** 2025 1.5 LiT Manual — R209 990 · SMG Chery Umhlanga
+- **[Nissan X-Trail] GONE** 2020 2.5 4x4 Acenta — R249 990 · Hyundai Pinetown
+- **[Opel Crossland] DROP** R219 000 → R217 999 — [2023 1.2T GS Line · ](https://www.autotrader.co.za/car-for-sale/opel/crossland/1.2/28246581)
+- **[Chery Tiggo 4 Pro] NEW** · [2025 1.5T LiT DCT Auto — R239 000 · 26 000 km · Other](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/lit/28857996) · ≈R11k under
+- **[Chery Tiggo 4 Pro] DROP** R239 890 → R234 890 — [2023 1.5T Elite Auto (CVT) · Halfway Ford Port Shepstone](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/elite/28871119)
+- **[Chery Tiggo 4 Pro] UP** R172 990 → R179 990 — [2023 1.5 Comfort · Hyundai Ballito](https://www.autotrader.co.za/car-for-sale/chery/tiggo-4-pro/comfort/28838107)
+- **[Chery Tiggo 4 Pro] GONE** 2025 1.5 LiT Manual — R229 900 · East Toyota
+- **[Chery Tiggo 4 Pro] GONE** 2025 1.5 LiT Manual — R229 900 · Suzuki Salt Rock and Chery Ballito
+- **[Chery Tiggo 4 Pro] GONE** 2025 1.5 LiT Manual — R229 900 · Ford & Suzuki Eshowe
+- **[Chery Tiggo 4 Pro] GONE** 2022 1.5 Comfort — R194 000 · Mercedes-Benz Empangeni
+- **[Chery Tiggo 4 Pro] GONE** 2023 1.5 Comfort — R229 990 · Icaur Pinetown
 - **[Proton X50] UP** R239 990 → R249 990 — [2023 1.5T Executive · CMH Multifranchise Pinetown](https://www.autotrader.co.za/car-for-sale/proton/x50/executive/28541370)
-- **[VW Caddy] DROP** R299 999 → R294 999 — [2022 Cargo 1.6 Panel Van · Kloof Car Sales](https://www.autotrader.co.za/car-for-sale/volkswagen/caddy/1.6/28872550)
+- **[Suzuki Jimny] GONE** 2022 1.5 GL Allgrip Auto — R289 800 · Hoopers Volkswagen Durban
