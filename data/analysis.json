@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-30T10:47:54.935Z",
+ "generatedAt": "2026-12-30T16:54:44.741Z",
  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
  "searches": {
   "duster": {
-   "headline": "Strong buyer's market; 2020 TechRoad Auto at R189k is standout diesel-auto value.",
+   "headline": "Strong value in 2020 diesel autos; 2023 Zen manuals offer exceptional spec/price but wrong transmission.",
    "shortlist": [
     {
      "id": "28644243",
-     "note": "2020 1.5dCi TechRoad Auto, 98.7k km, R29.4k under model — best diesel-auto value."
+     "note": "2020 1.5dCi TechRoad Auto, 98.7k km, R29.4k under model — best diesel auto value."
     },
     {
      "id": "28547722",
@@ -15,362 +15,366 @@
     },
     {
      "id": "28727695",
-     "note": "2019 1.5dCi TechRoad Auto, 99k km, R3k under — older but fair price."
+     "note": "2019 1.5dCi TechRoad Auto, 99k km, R3k under — decent if budget tight."
     }
    ],
    "alerts": [
     {
-     "id": "28644243",
-     "line": "Act fast — median 20-day sell rate; multi-franchise dealer aids trade-in."
+     "id": "28879343",
+     "line": "2019 TechRoad Auto, 60k km but R13.6k overpriced — avoid."
     }
    ]
   },
   "corolla-cross": {
-   "headline": "Tight market, prices flat; 2021 XS at R270k leads value despite higher km.",
+   "headline": "Market stable, fast turnover; 2021-23 XS models best value, watch for rare hybrid.",
    "shortlist": [
     {
      "id": "28892677",
-     "note": "2021 1.8 XS, 75.3k km, R9.7k under — cheapest XS, strong resale badge."
+     "note": "2021 1.8 XS, 75k km, R9.7k under — cheapest solid XS."
     },
     {
      "id": "28893081",
-     "note": "2023 1.8 XS, 83k km, R11.9k under — newer, better km-value balance."
+     "note": "2023 1.8 XS, 83k km, R11.9k under — newer, good value."
     },
     {
      "id": "28517783",
-     "note": "2023 1.8 XS, 27.5k km, R7.2k under — lowest km, near-new condition."
+     "note": "2023 1.8 XS, 27.5k km, R7.2k under — lowest km, near-new."
     }
    ],
    "alerts": [
     {
-     "id": "28892677",
-     "line": "Fast movers (17.6d median); verify Xi vs XS spec on cheaper units."
+     "id": "28884874",
+     "line": "2023 Xi at XS price (88k km) — base spec, verify equipment."
     }
    ]
   },
   "haval-h6": {
-   "headline": "Thin inventory; 2022 2.0T Premium at R270k only viable auto — warranty likely active.",
+   "headline": "Thin inventory, slow turnover; 2022-23 2.0T DCT autos only viable options, warranty likely active.",
    "shortlist": [
     {
      "id": "28877702",
-     "note": "2022 2.0T Premium Auto, 64.5k km — sole 2.0T auto near budget, 5yr/100k warranty probable."
-    },
-    {
-     "id": "28892559",
-     "note": "2022 2.0T Premium Auto, 76.9k km — Hillcrest dealer, multi-franchise trade partner."
+     "note": "2022 2.0T Premium Auto, 64.5k km — cheapest proper spec auto."
     },
     {
      "id": "28893564",
-     "note": "2023 2.0T Premium Auto, 43.9k km — lowest km, newest, R300k."
+     "note": "2023 2.0T Premium Auto, 43.9k km — lower km, newer."
+    },
+    {
+     "id": "28502503",
+     "note": "2023 2.0T Luxury Auto, 64k km — top spec, likely warranty."
     }
    ],
    "alerts": [
     {
-     "id": "28877702",
-     "line": "Only 0.8/wk flow — test drive & trade quote urgently at Haval Durban."
+     "id": "28522952",
+     "line": "2019 1.5T Manual — wrong spec, ignore."
     }
    ]
   },
   "tiggo-5-pro": {
-   "headline": "Zero listings — market absent in KZN currently.",
+   "headline": "No current listings — market inactive or absent in KZN.",
    "shortlist": [],
    "alerts": [
     {
      "id": null,
-     "line": "No stock — expand search radius or switch to Tiggo 7 Pro."
+     "line": "Zero stock — monitor for new entries."
     }
    ]
   },
   "tiggo-7-pro": {
-   "headline": "Fast turnover (13d); 2024 Distinction at R280k (30k km) is best value.",
+   "headline": "Fastest turnover (13d); 2024 Distinction at Pinetown VW dealer offers R10.7k value.",
    "shortlist": [
     {
      "id": "28884709",
-     "note": "2024 1.5T Distinction Auto, 30k km, R10.7k under — newest, lowest km, VW dealer."
+     "note": "2024 1.5T Distinction Auto, 30k km, R10.7k under — best value, multi-franchise dealer."
     },
     {
      "id": "28779782",
-     "note": "2023 1.5T Executive Auto, 59.2k km, R6.8k under — well-priced mid-spec."
+     "note": "2023 1.5T Executive Auto, 59k km, R6.8k under — solid mid-spec."
     },
     {
      "id": "28777018",
-     "note": "2022 1.5T Executive Auto, 29.7k km, R0.3k under — lowest km, BMW dealer."
+     "note": "2022 1.5T Executive Auto, 29.7k km, near fair price — low km."
     }
    ],
    "alerts": [
     {
-     "id": "28884709",
-     "line": "Gone in 13 days median — inspect 2024 Distinction at Alpine VW Pinetown ASAP."
+     "id": "28753855",
+     "line": "2024 Distinction 35k km but R9.7k overpriced — skip."
     }
    ]
   },
   "seltos": {
-   "headline": "Slow market (-2.8% asks); 2021 1.6 EX Auto at 100k km is standout value.",
+   "headline": "Market softening (-2.8% median); 2021 1.6 EX Auto at R209.9k is standout value.",
    "shortlist": [
     {
      "id": "28564368",
-     "note": "R17.7k under, 100k km, multi-franchise Renault Pinetown good for Duster trade."
+     "note": "2021 1.6 EX Auto, 100k km, R209.9k, +R17.7k value"
     },
     {
      "id": "28696048",
-     "note": "R19.4k under, only 65.5k km, Renault Pinetown dealer assists trade-in."
+     "note": "2021 1.6 EX Auto, 65.5k km, R250k, +R19.4k value, Renault dealer"
     },
     {
-     "id": "28733299",
-     "note": "R9.1k under, 2022 model, 78.7k km, same multi-franchise dealer."
+     "id": "28706134",
+     "note": "2021 1.5CRDi EX+ Auto, 65k km, R265k, +R5k value, Kia dealer"
     }
    ],
    "alerts": [
     {
      "id": "28564368",
-     "line": "Best value: R17.7k under, multi-franchise dealer for trade."
+     "line": "Best value auto; high km but priced R17.7k under model"
     }
    ]
   },
   "creta": {
-   "headline": "Fast turnover (13d); 2021 1.6D Executive at 98k km is exceptional diesel value.",
+   "headline": "Fast market (13d median); 2021 1.6D Executive at R210k is exceptional diesel value.",
    "shortlist": [
     {
      "id": "28479041",
-     "note": "R54k under, 1.6D auto, 98k km, Hyundai Ballito franchise dealer."
+     "note": "2021 1.6D Executive Auto, 98k km, R210k, +R54k value"
     },
     {
      "id": "28246606",
-     "note": "R40k under, 1.5D auto, only 40k km, gen2 diesel auto standout."
+     "note": "2021 1.5D Executive Auto, 40k km, R230k, +R40k value, low km"
     },
     {
      "id": "28864216",
-     "note": "R25.4k under, 2021 1.5 Executive auto, 84k km, Just Cars dealer."
+     "note": "2021 1.5 Executive Auto, 84k km, R240k, +R25k value, petrol"
     }
    ],
    "alerts": [
     {
      "id": "28479041",
-     "line": "Top pick: R54k under, diesel auto, franchise dealer."
+     "line": "Gen2 diesel auto, R54k under model; highest value in search"
     }
    ]
   },
   "hr-v": {
-   "headline": "Only 2 listings; 2022 model is new gen (304L boot), 2020 old gen (448L) preferred.",
+   "headline": "Stagnant market (0.1/wk flow); only 2 listings, both gen2 hybrid (304L boot).",
    "shortlist": [
     {
+     "id": "28872525",
+     "note": "2022 1.5 Comfort CVT, 74.9k km, R259.9k, gen2 hybrid"
+    },
+    {
      "id": "28803864",
-     "note": "2020 1.8 Elegance CVT, 50k km, old gen 448L boot + Magic Seats."
+     "note": "2020 1.8 Elegance CVT, 50k km, R298.9k, gen1 448L boot"
     }
    ],
    "alerts": [
     {
      "id": "28803864",
-     "line": "Only old-gen (448L boot) option; verify service history."
+     "line": "Only gen1 with Magic Seats/448L boot; VW dealer may take Duster trade"
     }
    ]
   },
   "mg-zs": {
-   "headline": "All 2025/26 facelift models (443L boot); new-car pricing, unproven resale.",
+   "headline": "New facelift stock (2025/26); 2026 Comfort at R239.9k best value, but resale unproven.",
    "shortlist": [
     {
      "id": "28469130",
-     "note": "R16.9k under, 2026 1.5 Comfort, 15.8k km, Halfway Ford multi-franchise."
+     "note": "2026 1.5 Comfort Auto, 15.8k km, R239.9k, +R16.9k value"
     },
     {
      "id": "28863874",
-     "note": "R26.4k under, 2025 1.5 Luxury, 30.5k km, Halfway Ford Waterfall."
+     "note": "2025 1.5 Luxury Auto, 30.5k km, R239.9k, +R26.4k value, Ford dealer"
     },
     {
      "id": "28872446",
-     "note": "R5k under, 2026 1.5 Comfort, 5.3k km, CMH Suzuki Pinetown multi-franchise."
+     "note": "2026 1.5 Comfort Auto, 5.3k km, R254.9k, +R5k value, Suzuki dealer"
     }
    ],
    "alerts": [
     {
-     "id": "28469130",
-     "line": "Best value used facelift; multi-franchise dealer for trade."
+     "id": "28863874",
+     "line": "Highest estUnder (+R26.4k); Ford dealer may accept Duster trade-in"
     }
    ]
   },
   "peugeot-2008": {
-   "headline": "Only 3 listings, all 2024/25 gen2 1.2T 6AT; wet-belt needs full service proof.",
+   "headline": "Thin market (0 new/9wk); 2024 Active at R219.9k only option, verify PureTech belt history.",
    "shortlist": [
     {
      "id": "28193582",
-     "note": "2024 1.2T Active, 45k km, cheapest entry; demand wet-belt service records."
+     "note": "2024 1.2T Active Auto, 45k km, R219.9k, gen2 434L boot"
     },
     {
      "id": "28339967",
-     "note": "2025 1.2T Active, 41.5k km, newer; same dealer, verify belt history."
+     "note": "2025 1.2T Active Auto, 41.5k km, R239.9k, newer but +R20k"
     },
     {
      "id": "28789628",
-     "note": "2024 1.2T Allure, 51k km, higher spec; critical to confirm wet-belt service."
+     "note": "2024 1.2T Allure Auto, 51k km, R249.9k, higher spec"
     }
    ],
    "alerts": [
     {
      "id": "28193582",
-     "line": "Cheapest gen2; insist on documented wet-belt service history."
+     "line": "Cheapest gen2 auto; demand wet-belt service proof before viewing"
     }
    ]
   },
   "proton-x70": {
-   "headline": "Slow market, prices falling; 2023 Standard at R206k (68k km) is best value.",
+   "headline": "Market stable; 2023 Standard at R206k (68k km) is best value with R23k estUnder.",
    "shortlist": [
     {
      "id": "28118381",
-     "note": "R205,990, 2023, 68,100 km, R22.9k under model — CMH dealer."
+     "note": "R205,990, 68,100 km, R22,880 estUnder, CMH dealer"
     },
     {
      "id": "28503411",
-     "note": "R229,990, 2023, 67,175 km, slight positive value — CMH Pinetown."
+     "note": "R229,990, 67,175 km, R575 estUnder, CMH dealer"
     },
     {
      "id": "28029154",
-     "note": "R219,900, 2023 AWD, 76,863 km, R4.4k under — Executive spec."
+     "note": "R219,900, 76,863 km, AWD, R4,400 estUnder"
     }
    ],
    "alerts": [
     {
      "id": "28118381",
-     "line": "Cheapest X70, big model discount, CMH trade-in ready."
+     "line": "Cheapest 2023 Standard; strong value metric"
     }
    ]
   },
   "x-trail": {
-   "headline": "Thin inventory, prices dropping 10.7%; older high-km units only.",
+   "headline": "Thin market, prices falling 10.7%; only two older high-km units listed.",
    "shortlist": [
-    {
-     "id": "28894089",
-     "note": "R262,775, 2019 2.5 Auto 4x4, 84,040 km — CMH Hillcrest."
-    },
     {
      "id": "28881174",
-     "note": "R249,990, 2019 1.6dCi Manual 4x4, 80,600 km — non-CMH."
-    }
-   ],
-   "alerts": [
+     "note": "R249,990, 2019, 80,600 km, 1.6dCi 4x4 Manual"
+    },
     {
      "id": "28894089",
-     "line": "Only auto 4x4; CMH dealer eases Duster trade."
-    }
-   ]
-  },
-  "crossland": {
-   "headline": "Stale market, no new stock; 2024 Edition at R199.9k (39k km) leads.",
-   "shortlist": [
-    {
-     "id": "28769386",
-     "note": "R199,900, 2024, 39,000 km — lowest price/km."
-    },
-    {
-     "id": "28339829",
-     "note": "R199,950, 2024, 47,000 km — similar price, more km."
-    },
-    {
-     "id": "28246581",
-     "note": "R217,999, 2023 GS Line, 60,000 km — R18k dearer."
-    }
-   ],
-   "alerts": [
-    {
-     "id": "28769386",
-     "line": "Cheapest viable step-down; verify wet-belt service history."
-    }
-   ]
-  },
-  "tiggo-4-pro": {
-   "headline": "Fast turnover, prices firm; 2023 Comfort auto at R180k (99k km) best value.",
-   "shortlist": [
-    {
-     "id": "28838107",
-     "note": "R179,990, 2023 1.5 Comfort Auto, 99,620 km, R13.8k under."
-    },
-    {
-     "id": "28829991",
-     "note": "R189,999, 2023 1.5 Comfort Auto, 51,890 km, R15.9k under."
-    },
-    {
-     "id": "28901020",
-     "note": "R200,500, 2022 1.5T Elite Auto, 68,000 km, R26.8k under — top spec."
-    }
-   ],
-   "alerts": [
-    {
-     "id": "28838107",
-     "line": "Lowest price, biggest model discount; high km needs check."
-    }
-   ]
-  },
-  "proton-x50": {
-   "headline": "Quiet market, prices soft; 2023 Standard at R199.9k (59k km) is the buy.",
-   "shortlist": [
-    {
-     "id": "27761920",
-     "note": "R199,900, 2023, 59,120 km — CMH Pietermaritzburg."
-    },
-    {
-     "id": "28277540",
-     "note": "R199,990, 2022, 39,426 km — CMH Pinetown, lower km."
-    },
-    {
-     "id": "28825405",
-     "note": "R219,990, 2023, 64,000 km — R20k more for similar km."
-    }
-   ],
-   "alerts": [
-    {
-     "id": "27761920",
-     "line": "Cheapest X50; CMH dealer simplifies Duster trade-in."
-    }
-   ]
-  },
-  "caddy": {
-   "headline": "Market heating (+13%/6wk, 5-day turns); 2018 Crew Bus best value, verify 2022 panel vans near km cap.",
-   "shortlist": [
-    {
-     "id": "28889915",
-     "note": "2018 Crew Bus, 75k km, R239,990 — cheapest viable, lowest km in budget."
-    },
-    {
-     "id": "28858276",
-     "note": "2020 Crew Bus, 75k km, R269,790 — newer, same km, R30k premium."
-    },
-    {
-     "id": "28872550",
-     "note": "2022 Panel Van, 92.8k km, R294,999 — newest but 7.2k km from cap."
-    }
-   ],
-   "alerts": [
-    {
-     "id": "28872550",
-     "line": "2022 vans at 93-94k km — verify service history before cap breach."
-    }
-   ]
-  },
-  "jimny": {
-   "headline": "Tight supply (0.9 new vs 1.1 gone/wk); only two 3-door GLX manuals listed, both near R300k.",
-   "shortlist": [
-    {
-     "id": "28687163",
-     "note": "2021 GLX manual, 25k km, R295,995 — lowest km, manual, best value."
-    },
-    {
-     "id": "28778401",
-     "note": "2022 GLX auto, 57k km, R299,990 — newer but auto, double km, R4k more."
+     "note": "R262,775, 2019, 84,040 km, 2.5 4x4 Auto, CMH dealer"
     }
    ],
    "alerts": [
     {
      "id": null,
-     "line": "No 5-door models listed; both units are 3-door as preferred."
+     "line": "Inventory too thin; monitor for newer stock"
+    }
+   ]
+  },
+  "crossland": {
+   "headline": "Prices dropping 8.7%; 2024 Edition at R199.9k (39k km) is cheapest viable.",
+   "shortlist": [
+    {
+     "id": "28769386",
+     "note": "R199,900, 2024, 39,000 km, lowest price/km"
+    },
+    {
+     "id": "28339829",
+     "note": "R199,950, 2024, 47,000 km, similar spec"
+    },
+    {
+     "id": "28246581",
+     "note": "R217,999, 2023, 60,000 km, GS Line trim"
+    }
+   ],
+   "alerts": [
+    {
+     "id": "28769386",
+     "line": "Verify PureTech wet-belt service history"
+    }
+   ]
+  },
+  "tiggo-4-pro": {
+   "headline": "Fast market (10d median); 2023 Comfort auto at R180k (100k km) leads value.",
+   "shortlist": [
+    {
+     "id": "28838107",
+     "note": "R179,990, 2023, 99,620 km, Auto, R13,798 estUnder"
+    },
+    {
+     "id": "28829991",
+     "note": "R189,999, 2023, 51,890 km, Auto, R15,911 estUnder"
+    },
+    {
+     "id": "28901020",
+     "note": "R200,500, 2022, 68,000 km, 1.5T Elite Auto, R26,791 estUnder"
+    }
+   ],
+   "alerts": [
+    {
+     "id": "28838107",
+     "line": "High km; confirm mechanical condition"
+    }
+   ]
+  },
+  "proton-x50": {
+   "headline": "Quiet market; 2022 Standard at R200k (39k km) best low-km value.",
+   "shortlist": [
+    {
+     "id": "28277540",
+     "note": "R199,990, 2022, 39,426 km, CMH dealer"
+    },
+    {
+     "id": "27761920",
+     "note": "R199,900, 2023, 59,120 km, CMH dealer"
+    },
+    {
+     "id": "27917429",
+     "note": "R219,990, 2025, 16,061 km, CMH dealer"
+    }
+   ],
+   "alerts": [
+    {
+     "id": "28277540",
+     "line": "Lowest km at sub-R200k; test DCT in traffic"
+    }
+   ]
+  },
+  "caddy": {
+   "headline": "Market heating (+13%/6wk, 5d sell-rate); 2018 Crew Bus best value, verify 2022 panel vans at km limit.",
+   "shortlist": [
+    {
+     "id": "28889915",
+     "note": "2018 Crew Bus, 75k km, R239 990 — cheapest viable, lowest km in budget."
+    },
+    {
+     "id": "28858276",
+     "note": "2020 Crew Bus, 75k km, R269 790 — newer, same km, R30k premium."
+    },
+    {
+     "id": "28872550",
+     "note": "2022 Panel Van, 92.8k km, R294 999 — newest but near 100k km cap."
+    }
+   ],
+   "alerts": [
+    {
+     "id": "28872550",
+     "line": "92.8k km — verify service history before 100k service."
+    }
+   ]
+  },
+  "jimny": {
+   "headline": "Tight supply (sell > new), prices firm; both 3-door GLX, manual R295 995 best value.",
+   "shortlist": [
+    {
+     "id": "28687163",
+     "note": "2021 3-dr GLX manual, 25k km, R295 995 — lowest km, preferred spec."
+    },
+    {
+     "id": "28778401",
+     "note": "2022 3-dr GLX auto, 57k km, R299 990 — newer but auto, double km."
+    }
+   ],
+   "alerts": [
+    {
+     "id": null,
+     "line": "No 5-door models in current results."
     }
    ]
   }
  },
  "discovery": {
-  "headline": "Only Eclipse Cross meets boot spec; others fall short or lack reliability pedigree.",
+  "headline": "Only Eclipse Cross meets boot spec; Chinese brands lack dealer depth.",
   "shortlist": [
    {
     "id": "mitsubishi/eclipse-cross",
-    "note": "437 L boot, all-auto stock, strong dealer network, proven reliability."
+    "note": "437 L boot, full auto stock, proven dealer network, reliable CVT."
    }
   ]
  }
