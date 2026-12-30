@@ -1,29 +1,21 @@
 {
- "generatedAt": "2026-12-29T14:12:58.063Z",
- "total": 22,
+ "generatedAt": "2026-12-30T10:47:38.557Z",
+ "total": 10,
  "searches": {
   "duster": {
-   "total": 2,
+   "total": 1,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28822140",
-     "from": 261500,
-     "to": 256900
-    }
-   ],
+   "dropped": [],
    "increased": [],
    "gone": [
-    "28466968"
+    "28764732"
    ]
   },
   "corolla-cross": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28714304"
-   ],
+   "new": [],
    "dropped": [],
    "increased": [],
    "gone": []
@@ -45,14 +37,13 @@
    "gone": []
   },
   "tiggo-7-pro": {
-   "total": 2,
+   "total": 1,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
    "gone": [
-    "28798303",
-    "28841984"
+    "28736041"
    ]
   },
   "seltos": {
@@ -64,7 +55,7 @@
    "gone": []
   },
   "creta": {
-   "total": 4,
+   "total": 2,
    "baseline": false,
    "new": [],
    "dropped": [
@@ -80,10 +71,7 @@
     }
    ],
    "increased": [],
-   "gone": [
-    "28825400",
-    "28853105"
-   ]
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -130,50 +118,27 @@
    "dropped": [],
    "increased": [],
    "gone": [
-    "28796120"
+    "28763131"
    ]
   },
   "crossland": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
-   "dropped": [
-    {
-     "id": "28246581",
-     "from": 219000,
-     "to": 217999
-    }
-   ],
+   "dropped": [],
    "increased": [],
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 8,
+   "total": 2,
    "baseline": false,
    "new": [
-    "28857996"
+    "28904300",
+    "28904004"
    ],
-   "dropped": [
-    {
-     "id": "28871119",
-     "from": 239890,
-     "to": 234890
-    }
-   ],
-   "increased": [
-    {
-     "id": "28838107",
-     "from": 172990,
-     "to": 179990
-    }
-   ],
-   "gone": [
-    "28767468",
-    "28769624",
-    "28828659",
-    "28833814",
-    "28840033"
-   ]
+   "dropped": [],
+   "increased": [],
+   "gone": []
   },
   "proton-x50": {
    "total": 1,
@@ -204,7 +169,7 @@
    "dropped": [],
    "increased": [],
    "gone": [
-    "28859295"
+    "28864967"
    ]
   }
  }
