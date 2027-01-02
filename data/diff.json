@@ -1,27 +1,24 @@
 {
- "generatedAt": "2027-01-02T07:53:03.202Z",
- "total": 15,
+ "generatedAt": "2027-01-02T18:15:07.154Z",
+ "total": 6,
  "searches": {
   "duster": {
-   "total": 2,
-   "baseline": false,
-   "new": [],
-   "dropped": [],
-   "increased": [],
-   "gone": [
-    "28804442",
-    "28839413"
-   ]
-  },
-  "corolla-cross": {
    "total": 1,
    "baseline": false,
+   "new": [
+    "28839413"
+   ],
+   "dropped": [],
+   "increased": [],
+   "gone": []
+  },
+  "corolla-cross": {
+   "total": 0,
+   "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28517783"
-   ]
+   "gone": []
   },
   "haval-h6": {
    "total": 0,
@@ -56,9 +53,11 @@
    "gone": []
   },
   "creta": {
-   "total": 5,
+   "total": 3,
    "baseline": false,
-   "new": [],
+   "new": [
+    "28770421"
+   ],
    "dropped": [
     {
      "id": "28242355",
@@ -69,18 +68,10 @@
      "id": "28782717",
      "from": 299990,
      "to": 279990
-    },
-    {
-     "id": "28856943",
-     "from": 269900,
-     "to": 264900
     }
    ],
    "increased": [],
-   "gone": [
-    "28770421",
-    "28895496"
-   ]
+   "gone": []
   },
   "hr-v": {
    "total": 0,
@@ -137,18 +128,12 @@
    "gone": []
   },
   "tiggo-4-pro": {
-   "total": 4,
+   "total": 0,
    "baseline": false,
-   "new": [
-    "28631637"
-   ],
+   "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28891332",
-    "28901020",
-    "28904300"
-   ]
+   "gone": []
   },
   "proton-x50": {
    "total": 1,
@@ -173,14 +158,12 @@
    "gone": []
   },
   "jimny": {
-   "total": 1,
+   "total": 0,
    "baseline": false,
    "new": [],
    "dropped": [],
    "increased": [],
-   "gone": [
-    "28687163"
-   ]
+   "gone": []
   }
  }
 }
